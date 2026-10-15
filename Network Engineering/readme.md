@@ -98,5 +98,5 @@ Tracks hands-on labs and topology files completed at Corvit Systems.
 ## 🏆 Practical Engineering Assessments & Milestones
 
 *   [Test Lab 01: CCNA Mid-Term Comprehensive Practical Skills Examination](./Test-lab-01/)
-    *   **Description:** A rigorous, independent capstone evaluation reviewing and consolidating all technical network competencies from Labs 01 to 15. Integrated enterprise wireless topologies (WLC/LAP), a multi-hop OSPF link-state routing backbone, dynamic NAT/PAT perimeter obfuscation, HSRP high-availability gateways, Router-on-a-Stick subinterface grouping matrices, and access layer switch port-security/PortFast hardening on a singular converged deployment.
+    *   **Description:** A rigorous, independent capstone evaluation reviewing and consolidating all technical network competencies from Labs 01 to 10, 12 to 15. Integrated enterprise wireless topologies (WLC/LAP), a multi-hop OSPF link-state routing backbone, dynamic NAT/PAT perimeter obfuscation, HSRP high-availability gateways, Router-on-a-Stick subinterface grouping matrices, and access layer switch port-security/PortFast hardening on a singular converged deployment.
     *   **Included Assets:** Cisco `.pkz` configuration archive, multi-hop topology mapping diagram, and full end-to-end interface lookup validation counters.

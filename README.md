@@ -52,7 +52,7 @@ Focuses on core infrastructure routing, switching environments, and automated en
 ## 💻 Primary Technical Toolkit
 
 *   **Emulation & OS:** Cisco Packet Tracer, Cisco IOS CLI
-*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), DHCP, ICMP Diagnostics
+*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing & Link-Local Signatures, DHCP, ICMP Diagnostics
 
 ---
 *“Security is a journey, not a destination.”*

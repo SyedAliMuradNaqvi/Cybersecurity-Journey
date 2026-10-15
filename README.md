@@ -1,2 +1,56 @@
-# Cybersecurity-Journey
-Tech Portfolio
+# 🛡️ Cybersecurity Journey Portfolio
+
+Welcome to my cybersecurity repository. This portfolio documents my theoretical knowledge, practical skills, and hands-on laboratory exercises in infrastructure configuration, vulnerability identification, and defensive security.
+
+---
+
+## 👤 About This Portfolio
+My name is **Syed Ali Murad Naqvi**, and this repository serves as the definitive engineering journal for my transition into the cybersecurity sector. 
+
+Rather than focusing solely on theoretical models, this portfolio stands as a practical testament to my hands-on configuration skills. Every directory represents fully validated labs developed through rigorous technical instruction at **Corvit Systems**.
+
+### 🎯 Key Objectives
+*   **Infrastructure Mastery:** Architecting, routing, and securing local and enterprise subnetworks.
+*   **Defensive Alignment:** Building structural network baselines to effectively identify and mitigate systemic vulnerabilities.
+*   **Verifiable Execution:** Maintaining accessible, production-grade documentation alongside functional Cisco simulation archives.
+
+---
+
+## 🗺️ Portfolio Architecture & Modules
+
+### 🌐 [Track 01: Network Engineering](./Network%20Engineering/)
+Focuses on core infrastructure routing, switching environments, and automated enterprise network security services.
+
+| Module / Category | Lab | Focus & Key Technologies |
+| :--- | :--- | :--- |
+| **🛠️ Core Routing & Infrastructure Fundamentals** | [Lab 01](./Network%20Engineering/01-static-routing-2r/) | Static Routing (Two Routers, Class B/C path mappings) |
+| | [Lab 02](./Network%20Engineering/02-router-dhcp-server/) | Router as a DHCP Server (Dynamic IP distribution) |
+| | [Lab 03](./Network%20Engineering/03-wlc-wireless-lan/) | Centralized WLAN Architecture (Cisco 2504 WLC, WPA2-PSK) |
+| | [Lab 04](./Network%20Engineering/04-static-routing-3r/) | Advanced Static Routing (Three Routers, Multi-hop transit) |
+| | [Lab 05](./Network%20Engineering/05-rip-routing-3r/) | Dynamic Routing via RIP (Autonomous topology discovery) |
+| | [Lab 06](./Network%20Engineering/06-ospf-routing-3r/) | Single-Area OSPF (Process 1, Area 1 link-state distribution) |
+| | [Lab 07](./Network%20Engineering/07-multi-area-ospf-3r/) | Multi-Area OSPF (Hierarchical backbone Area 0 boundaries) |
+| | [Lab 08](./Network%20Engineering/08-ospf-dr-bdr-election/) | OSPF DR/BDR Tuning (Interface weights, process resets) |
+| **🛡️ Network Layer Firewalls & Perimeter Security** | [Lab 09](./Network%20Engineering/09-standard-extended-acls/) | Network Layer Firewalls (Standard & Extended ACLs, Port 23 blocks) |
+| | [Lab 10](./Network%20Engineering/10-static-dynamic-nat-pat/) | Edge Perimeter Hardening (Static & Dynamic NAT / PAT address masking) |
+| | [Lab 11](./Network%20Engineering/11-hsrp-gateway-redundancy/) | High-Availability Gateway Security (Hot Standby Router Protocol, multi-homed active/standby clusters, virtual IP mapping perimeters, preemptive path recovery controls) |
+| **🔌 Layer-2 Switching Security & Loop Optimization** | [Lab 12](./Network%20Engineering/12-vlan-segmentation-portfast/) | Layer-2 Switching Security (VLAN broadcast containment, rapid STP PortFast) |
+| | [Lab 13](./Network%20Engineering/12-inter-vlan-routing-3560/) | Layer-3 Switching Security (Inter-VLAN SVI routing, multi-zone core segment isolation) |
+| | [Lab 14](./Network%20Engineering/13-vlan-trunking-3560/) | Layer-2 Core Security (Hierarchical 802.1Q trunk encapsulation, backbone multiplexing) |
+| | [Lab 15](./Network%20Engineering/14-port-security-hardening/) | Layer-2 Access Hardening (Port Security, Global interface purge baseline, Static manual MAC white-listing, Error-disabled cache clear recovery, PortFast access acceleration) |
+| | [Lab 16](./Network%20Engineering/15-rapid-stp-priority-tuning/) | Layer-2 Path Engineering (IEEE 802.1w Rapid STP migration, bridge priority tuning, port priority manipulation, custom cost path selection) |
+| | [Lab 17](./Network%20Engineering/16-vtp-domain-hardening/) | Layer-2 Infrastructure Hardening (Centralized VTP database automation, role constraints, MD5 domain authentication, transparent boundary sandboxing) |
+| **🏆 Practical Engineering Assessments** | [Test Lab 01](./Network%20Engineering/Test-lab-01/) | **Comprehensive Mid-Term Examination (Review of Labs 01-14)**: Full integration assessment combining WLC wireless layout, OSPF multi-node backbone core, dynamic NAT/PAT, Router-on-a-Stick subinterfaces, and hardened access layer port security profiles. |
+
+*   **Track 02: Linux & Systems Security *(Placeholder)***: Focuses on environment hardening, user permissions, and log auditing.
+*   **Track 03: Ethical Hacking & Defensive Labs *(Placeholder)***: Covers penetration testing, Wireshark traffic analysis, and firewall rules.
+
+---
+
+## 💻 Primary Technical Toolkit
+
+*   **Emulation & OS:** Cisco Packet Tracer, Cisco IOS CLI
+*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), DHCP, ICMP Diagnostics
+
+---
+*“Security is a journey, not a destination.”*

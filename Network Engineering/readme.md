@@ -88,6 +88,13 @@ Tracks hands-on labs and topology files completed at Corvit Systems.
 
 ---
 
+## 🌐 Next-Generation Routing Architecture
+
+*   [Lab 19: Multi-Hop Transit Infrastructure and Network Navigation via IPv6 Static Routing](./19-ipv6-static-routing-multi-hop/)
+    *   **Description:** Migrating infrastructure architecture to next-generation addressing principles. Activated global IPv6 unicast routing engines across three interconnected routers, manually engineered static route profiles to span intermediate transit boundaries, and verified end-to-end multi-hop data forwarding via cross-network ICMPv6 diagnostics.
+    *   **Included Assets:** Cisco `.pkz` dynamic simulation file, verified multi-subnet ICMPv6 completion screenshots, and advanced next-hop routing lookups.
+
+
 ## 🏆 Practical Engineering Assessments & Milestones
 
 *   [Test Lab 01: CCNA Mid-Term Comprehensive Practical Skills Examination](./Test-lab-01/)

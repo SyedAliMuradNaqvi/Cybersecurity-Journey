@@ -35,11 +35,11 @@ Focuses on core infrastructure routing, switching environments, and automated en
 | | [Lab 10](./Network%20Engineering/10-static-dynamic-nat-pat/) | Edge Perimeter Hardening (Static & Dynamic NAT / PAT address masking) |
 | | [Lab 11](./Network%20Engineering/11-hsrp-gateway-redundancy/) | High-Availability Gateway Security (Hot Standby Router Protocol, multi-homed active/standby clusters, virtual IP mapping perimeters, preemptive path recovery controls) |
 | **🔌 Layer-2 Switching Security & Loop Optimization** | [Lab 12](./Network%20Engineering/12-vlan-segmentation-portfast/) | Layer-2 Switching Security (VLAN broadcast containment, rapid STP PortFast) |
-| | [Lab 13](./Network%20Engineering/12-inter-vlan-routing-3560/) | Layer-3 Switching Security (Inter-VLAN SVI routing, multi-zone core segment isolation) |
-| | [Lab 14](./Network%20Engineering/13-vlan-trunking-3560/) | Layer-2 Core Security (Hierarchical 802.1Q trunk encapsulation, backbone multiplexing) |
-| | [Lab 15](./Network%20Engineering/14-port-security-hardening/) | Layer-2 Access Hardening (Port Security, Global interface purge baseline, Static manual MAC white-listing, Error-disabled cache clear recovery, PortFast access acceleration) |
-| | [Lab 16](./Network%20Engineering/15-rapid-stp-priority-tuning/) | Layer-2 Path Engineering (IEEE 802.1w Rapid STP migration, bridge priority tuning, port priority manipulation, custom cost path selection) |
-| | [Lab 17](./Network%20Engineering/16-vtp-domain-hardening/) | Layer-2 Infrastructure Hardening (Centralized VTP database automation, role constraints, MD5 domain authentication, transparent boundary sandboxing) |
+| | [Lab 13](./Network%20Engineering/13-inter-vlan-routing-3560/) | Layer-3 Switching Security (Inter-VLAN SVI routing, multi-zone core segment isolation) |
+| | [Lab 14](./Network%20Engineering/14-vlan-trunking-3560/) | Layer-2 Core Security (Hierarchical 802.1Q trunk encapsulation, backbone multiplexing) |
+| | [Lab 15](./Network%20Engineering/15-port-security-hardening/) | Layer-2 Access Hardening (Port Security, Global interface purge baseline, Static manual MAC white-listing, Error-disabled cache clear recovery, PortFast access acceleration) |
+| | [Lab 16](./Network%20Engineering/16-rapid-stp-priority-tuning/) | Layer-2 Path Engineering (IEEE 802.1w Rapid STP migration, bridge priority tuning, port priority manipulation, custom cost path selection) |
+| | [Lab 17](./Network%20Engineering/17-vtp-domain-hardening/) | Layer-2 Infrastructure Hardening (Centralized VTP database automation, role constraints, MD5 domain authentication, transparent boundary sandboxing) |
 | **🏆 Practical Engineering Assessments** | [Test Lab 01](./Network%20Engineering/Test-lab-01/) | **Comprehensive Mid-Term Examination (Review of Labs 01-14)**: Full integration assessment combining WLC wireless layout, OSPF multi-node backbone core, dynamic NAT/PAT, Router-on-a-Stick subinterfaces, and hardened access layer port security profiles. |
 
 *   **Track 02: Linux & Systems Security *(Placeholder)***: Focuses on environment hardening, user permissions, and log auditing.

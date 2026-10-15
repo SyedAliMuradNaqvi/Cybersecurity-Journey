@@ -82,8 +82,14 @@ Tracks hands-on labs and topology files completed at Corvit Systems.
     *   **Description:** Securing dynamic database automation protocols across a multi-switch backbone environment. Established explicit domain MD5 authentication parameters and systematically evaluated Server, Client role constraints, and Transparent isolation states to protect database revisions from external disruption.
     *   **Included Assets:** Cisco `.pkz` configuration package, localized database verification maps, and complete VTP diagnostic state logs.
 
+*   [Lab 18: High-Availability Link Aggregation and Interface Bundling via EtherChannel](./18-etherchannel-link-aggregation/)
+    *   **Description:** Engineering logical high-bandwidth trunk pathways using Cisco EtherChannel technologies. Configured dynamic link aggregation across redundant physical ports using Link Aggregation Control Protocol (LACP), established path load-balancing parameters, and analyzed loop-free logical bundle behaviors in a multi-switch distribution fabric.
+    *   **Included Assets:** Cisco `.pkz` channel-group simulation file, dynamic trunk aggregation verification screenshots, and operational etherchannel summary CLI logs.
+
 ---
 
 ## 🏆 Practical Engineering Assessments & Milestones
 
 *   [Test Lab 01: CCNA Mid-Term Comprehensive Practical Skills Examination](./Test-lab-01/)
+    *   **Description:** A rigorous, independent capstone evaluation reviewing and consolidating all technical network competencies from Labs 01 to 15. Integrated enterprise wireless topologies (WLC/LAP), a multi-hop OSPF link-state routing backbone, dynamic NAT/PAT perimeter obfuscation, HSRP high-availability gateways, Router-on-a-Stick subinterface grouping matrices, and access layer switch port-security/PortFast hardening on a singular converged deployment.
+    *   **Included Assets:** Cisco `.pkz` configuration archive, multi-hop topology mapping diagram, and full end-to-end interface lookup validation counters.

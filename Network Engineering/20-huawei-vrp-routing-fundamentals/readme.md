@@ -1,5 +1,7 @@
 # 🇨🇳 Lab 20: Cross-Vendor Command Translation and Infrastructure Navigation via Huawei VRP
 
+![Case 01 Topology: Static Routing](./topology1.png)
+
 ## 📝 Lab Description
 This laboratory exercise documents the deployment of enterprise routing infrastructures within the Huawei eNSP (Enterprise Network Simulation Platform) ecosystem. To establish cross-vendor network engineering fluency, a two-router topology was sequentially configured using three distinct routing methodologies: Manual Static Routing, RIP Dynamic Routing, and Single-Area OSPF link-state routing.
 
@@ -58,8 +60,6 @@ The network path lookups were evaluated through three distinct routing methods t
 
 #### 🛣️ Case 01: Static Routing
 Manual next-hop definitions injected directly into the routing engine to reach remote segments.
-
-![Case 01 Topology: Static Routing](./topology1.png)
 
 ```huawei
 # On R1: Map path to PC2 network via R2 interface

@@ -94,6 +94,13 @@ Tracks hands-on labs and topology files completed at Corvit Systems.
     *   **Description:** Migrating infrastructure architecture to next-generation addressing principles. Activated global IPv6 unicast routing engines across three interconnected routers, manually engineered static route profiles to span intermediate transit boundaries, and verified end-to-end multi-hop data forwarding via cross-network ICMPv6 diagnostics.
     *   **Included Assets:** Cisco `.pkz` dynamic simulation file, verified multi-subnet ICMPv6 completion screenshots, and advanced next-hop routing lookups.
 
+##🇨🇳 Huawei Enterprise Networking (eNSP)
+
+• Lab 20: Cross-Vendor Command Translation and Infrastructure Navigation via Huawei VRP
+	• Description: Adapting infrastructure engineering methodologies to the Huawei Versatile Routing Platform (VRP) environment within the eNSP simulation ecosystem. Initialized system-view controls, managed platform privilege levels, mapped interface IP parameters, and documented cross-vendor command matrices to establish baseline management compatibility.
+	• Included Assets: Huawei eNSP .topo network emulation layout file, operational topology screenshots, and verified display routing matrix diagnostic outputs.
+
+---
 
 ## 🏆 Practical Engineering Assessments & Milestones
 

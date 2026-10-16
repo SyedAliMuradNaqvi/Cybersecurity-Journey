@@ -104,6 +104,12 @@ Tracks hands-on labs and topology files completed at Corvit Systems.
       
 ---
 
+*   [Lab 21: Infrastructure Access Control Hardening via Local Privilege Tiers, Customized RBAC, and Line Authentication Mappings](./21-privilege-levels-rbac-hardening/)
+    *   **Description:** Enforcing the cryptographic Principle of Least Privilege over device management planes. Provisioned distinct localized user database profiles, isolated administrative access bounds across explicit custom privilege tiers, and restricted operational command sets per user profile to protect the core infrastructure control planes from unauthorized configuration actions.
+    *   **Included Assets:** Cisco IOS `.pkz` secure access archive, privilege tier verification diagrams, and local AAA line authentication logs.
+
+---
+
 ## 🏆 Practical Engineering Assessments & Milestones
 
 *   [Test Lab 01: CCNA Mid-Term Comprehensive Practical Skills Examination](./Test-lab-01/)

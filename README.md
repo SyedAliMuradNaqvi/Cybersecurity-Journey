@@ -42,7 +42,8 @@ Focuses on core infrastructure routing, switching environments, and automated en
 | | [Lab 17](./Network%20Engineering/17-vtp-domain-hardening/) | Layer-2 Infrastructure Hardening (Centralized VTP database automation, role constraints, MD5 domain authentication, transparent boundary sandboxing) |
 | | [Lab 18](./Network%20Engineering/18-etherchannel-link-aggregation/) | High-Availability Link Aggregation via EtherChannel (LACP/PAgP bundling, load balancing, logical bundle isolation) |
 | **🌐 Next-Generation Routing Architecture** | [Lab 19](./Network%20Engineering/19-ipv6-static-routing-multi-hop/) | Next-Generation Transit Mappings (IPv6 Unicast Routing activation, multi-hop static paths) |
-| **🏆 Practical Engineering Assessments** | [Test Lab 01](./Network%20Engineering/Test-lab-01/) | **Comprehensive Mid-Term Examination (Review of Labs 01-10,12-15)**: Full integration assessment combining WLC wireless layout, OSPF multi-node backbone core, dynamic NAT/PAT, Router-on-a-Stick subinterfaces, and hardened access layer port security profiles. |
+| **🇨🇳 Multi-Vendor Enterprise Integration (Huawei VRP)** | [Lab 20](./Network%20Engineering/20-huawei-vrp-routing-fundamentals/) | Huawei Versatile Routing Platform (VRP architecture, system-view navigation, multi-vendor CLI translation) |
+| **🏆 Practical Engineering Assessments** | [Test Lab 01](./Network%20Engineering/Test-lab-01/) | **Comprehensive Mid-Term Examination (Review of Labs 01-20)**: Full integration assessment combining WLC wireless layout, OSPF multi-node backbone core, dynamic NAT/PAT, HSRP gateway resiliency, Router-on-a-Stick subinterfaces, and hardened access layer port security profiles. |
 
 *   **Track 02: Linux & Systems Security *(Placeholder)***: Focuses on environment hardening, user permissions, and log auditing.
 *   **Track 03: Ethical Hacking & Defensive Labs *(Placeholder)***: Covers penetration testing, Wireshark traffic analysis, and firewall rules.

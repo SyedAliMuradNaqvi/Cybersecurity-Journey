@@ -43,6 +43,7 @@ Focuses on core infrastructure routing, switching environments, and automated en
 | | [Lab 18](./Network%20Engineering/18-etherchannel-link-aggregation/) | High-Availability Link Aggregation via EtherChannel (LACP/PAgP bundling, load balancing, logical bundle isolation) |
 | **🌐 Next-Generation Routing Architecture** | [Lab 19](./Network%20Engineering/19-ipv6-static-routing-multi-hop/) | Next-Generation Transit Mappings (IPv6 Unicast Routing activation, multi-hop static paths) |
 | **🇨🇳 Multi-Vendor Enterprise Integration (Huawei VRP)** | [Lab 20](./Network%20Engineering/20-huawei-vrp-routing-fundamentals/) | Huawei Versatile Routing Platform (VRP architecture, system-view navigation, multi-vendor CLI translation) |
+| **🛡️ Administrative Plane Hardening & Access Control** | [Lab 21](./Network%20Engineering/21-privilege-levels-rbac-hardening/) | Infrastructure Access Control (Role-Based Access Control, custom localized privilege level boundaries, command-set parsing restrictions, line authorization mappings) |
 | **🏆 Practical Engineering Assessments** | [Test Lab 01](./Network%20Engineering/Test-lab-01/) | **Comprehensive Mid-Term Examination (Review of Labs 01-20)**: Full integration assessment combining WLC wireless layout, OSPF multi-node backbone core, dynamic NAT/PAT, HSRP gateway resiliency, Router-on-a-Stick subinterfaces, and hardened access layer port security profiles. |
 
 *   **Track 02: Linux & Systems Security *(Placeholder)***: Focuses on environment hardening, user permissions, and log auditing.

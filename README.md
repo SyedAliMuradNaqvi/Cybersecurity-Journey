@@ -7,11 +7,12 @@ Welcome to my cybersecurity repository. This portfolio documents my theoretical 
 ## 👤 About This Portfolio
 My name is **Syed Ali Murad Naqvi**, and this repository serves as the definitive engineering journal for my transition into the cybersecurity sector. 
 
-Rather than focusing solely on theoretical models, this portfolio stands as a practical testament to my hands-on configuration skills. Every directory represents fully validated labs developed through rigorous technical instruction at **Corvit Systems**.
+Rather than focusing solely on theoretical models, this portfolio stands as a practical testament to my hands-on configuration skills. Every directory represents fully validated labs developed through rigorous technical instruction at **Corvit Systems**, supplemented by advanced global security governance frameworks.
 
 ### 🎯 Key Objectives
 *   **Infrastructure Mastery:** Architecting, routing, and securing local and enterprise subnetworks.
 *   **Defensive Alignment:** Building structural network baselines to effectively identify and mitigate systemic vulnerabilities.
+*   **Emerging Threat Governance:** Aligning enterprise infrastructure with modern AI risk management and compliance architectures.
 *   **Verifiable Execution:** Maintaining accessible, production-grade documentation alongside functional Cisco simulation archives.
 
 ---
@@ -49,11 +50,21 @@ Focuses on core infrastructure routing, switching environments, and automated en
 *   **Track 02: Linux & Systems Security *(Placeholder)***: Focuses on environment hardening, user permissions, and log auditing.
 *   **Track 03: Ethical Hacking & Defensive Labs *(Placeholder)***: Covers penetration testing, Wireshark traffic analysis, and firewall rules.
 
+### 🤖 [Track 04: AI Cybersecurity & Governance — Columbia Engineering](./AI-Cybersecurity-Governance/)
+Focuses on evaluating corporate threat landscapes, mitigating generative AI vulnerabilities, and auditing secure AI infrastructure pipelines.
+
+| Module / Case Study | Resource | Core Focus & Strategic Frameworks |
+| :--- | :--- | :--- |
+| **🧠 Generative & Agentic AI Attack Surfaces** | [Threat Blueprint](./AI-Cybersecurity-Governance/01-generative-ai-threats.md) | Defensive mapping against Prompt Injection, Model Extraction, and shadow-deployed Agentic system API flaws. |
+| **🏢 Enterprise Risk & Data Breach Case Studies** | [Case Studies](./AI-Cybersecurity-Governance/02-corporate-breach-analysis.md) | Historical evaluation of systemic entry points and lateral data movement vectors (Target, JP Morgan Chase). |
+| **📜 Global Policy & Regulatory Compliance** | [Governance Frameworks](./AI-Cybersecurity-Governance/03-compliance-frameworks.md) | Structural compliance auditing using **ISO 42001**, Google's **Secure AI Framework (SAIF)**, and **AIUC-1** boundaries. |
+
 ---
 
 ## 💻 Primary Technical Toolkit
-*   **Emulation & OS:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI
-*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing & Link-Local Signatures, Role-Based Access Control (RBAC), DHCP, ICMP Diagnostics
+*   **Emulation, OS & Tools:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI
+*   **Governance & Threat Frameworks:** ISO 42001, Google Secure AI Framework (SAIF), AIUC-1, MITRE ATLAS
+*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing & Link-Local Signatures, Role-Based Access Control (RBAC), DHCP, ICMP Diagnostics, Threat Surface Mapping, Shadow AI Detection.
 
 ---
 *“Security is a journey, not a destination.”*

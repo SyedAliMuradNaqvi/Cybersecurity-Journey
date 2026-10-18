@@ -12,7 +12,7 @@ Rather than focusing solely on theoretical models, this portfolio stands as a pr
 ### 🎯 Key Objectives
 *   **Infrastructure Mastery:** Architecting, routing, and securing local and enterprise subnetworks.
 *   **Defensive Alignment:** Building structural network baselines to effectively identify and mitigate systemic vulnerabilities.
-*   **Emerging Threat Governance:** Aligning enterprise infrastructure with modern risk management, compliance architectures, and algorithmic AI safety metrics.
+*   **Emerging Threat Governance:** Aligning enterprise infrastructure with modern risk management, compliance architectures, and secure orchestration guidelines (MCP, A2A).
 *   **Verifiable Execution:** Maintaining accessible, production-grade documentation alongside functional Cisco simulation archives.
 
 ---
@@ -57,13 +57,14 @@ Strategic study notes and forensic threat models evaluating enterprise infrastru
 | :--- | :--- | :--- |
 | **🛡️ Module 1** | [Cybersecurity Primer & Mega-Breach Patterns](./AI-Cybersecurity-Governance/01-cybersecurity-primer-and-mega-breaches.md) | Managerial vs. technical root causes, supply chain attacks (Target, SolarWinds), authentication failures (JPM Chase, Colonial Pipeline), nation-states, and double-extortion ransomware. |
 | **🧠 Module 2** | [AI Primer: Foundations, Capabilities, & Risks](./AI-Cybersecurity-Governance/02-ai-primer-capabilities-and-risks.md) | AI history milestones, technical architecture of neural networks, activation function profiles (Step, Sigmoid, tanh, ReLU), backpropagation loops, and threat modeling the AI Pyramid. |
+| **⚡ Module 3** | [Multimodal GenAI & Agentic AI Attack Surfaces](./AI-Cybersecurity-Governance/03-multimodal-genai-and-agentic-risks.md) | Multimodal media threats, deepfakes, chronological analysis of LLM hallucinations (2022-2024), physical adversarial exploits (STOP sign anomaly), Anthropic MCP, and Google A2A protocol suites. |
 
 ---
 
 ## 💻 Primary Technical Toolkit
 *   **Emulation, OS & Tools:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI
-*   **Incident & Algorithmic Risk Frameworks:** Post-Incident Profiling, Technical vs. Managerial Root Cause Analysis, Double-Extortion Ransomware Mitigation, Supply Chain Threat Models, Neural Network Mathematical Analysis, The Pyramid of AI Capability Mapping (Traditional ML, GenAI, Agentic AI)
-*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing, Role-Based Access Control (RBAC), Forensic Kill-Chain Isolation, Network-Layer Incident Remediation, AI Pipeline Data Poisoning/Exfiltration Perimeter Defense.
+*   **Incident & Algorithmic Risk Frameworks:** Post-Incident Profiling, Technical vs. Managerial Root Cause Analysis, Double-Extortion Ransomware Mitigation, Supply Chain Threat Models, Neural Network Mathematical Analysis, The Pyramid of AI Capability Mapping, Model Context Protocol (MCP) Topology, Agent-to-Agent (A2A) Interface Control.
+*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing, Role-Based Access Control (RBAC), Forensic Kill-Chain Isolation, Network-Layer Incident Remediation, AI Pipeline Data Poisoning/Exfiltration Perimeter Defense, Human-in-the-Loop (HITL) Policy Enforcement, Orchestration Daemon Subnet Isolation.
 
 ---
 *“Security is a journey, not a destination.”*

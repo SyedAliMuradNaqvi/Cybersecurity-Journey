@@ -51,18 +51,18 @@ Focuses on core infrastructure routing, switching environments, and automated en
 *   **Track 03: Ethical Hacking & Defensive Labs *(Placeholder)***: Covers penetration testing, Wireshark traffic analysis, and firewall rules.
 
 ### 🤖 [Track 04: AI Cybersecurity & Governance — Columbia Engineering](./AI-Cybersecurity-Governance/)
-Strategic study notes and post-incident forensic frameworks evaluating enterprise data risks across core academic modules.
+Strategic study notes and forensic threat models evaluating enterprise infrastructure vulnerabilities across core academic modules.
 
 | Course Modules | Target Blueprint / Resource | Focus & Strategic Frameworks |
 | :--- | :--- | :--- |
-| **🛡️ Module 1** | [Cybersecurity Primer & Mega-Breach Patterns](./AI-Cybersecurity-Governance/01-cybersecurity-primer-and-mega-breaches.md) | Root cause breach methodologies, enterprise infrastructure failure point profiling, tech industry vector audits, nation-state operations, and ransomware extortion lifecycles. |
+| **🛡️ Module 1** | [Cybersecurity Primer & Mega-Breach Patterns](./AI-Cybersecurity-Governance/01-cybersecurity-primer-and-mega-breaches.md) | Managerial vs. technical root causes, supply chain attacks (Target, SolarWinds), authentication failures (JPM Chase, Colonial Pipeline), nation-states, and double-extortion ransomware. |
 
 ---
 
 ## 💻 Primary Technical Toolkit
 *   **Emulation, OS & Tools:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI
-*   **Incident Analysis Frameworks:** Post-Incident Incident Profiling, Root Cause Analysis Controls, Ransomware Lifecycle Tracking, Threat Actor Identification
-*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing, Role-Based Access Control (RBAC), Forensic Kill-Chain Mapping, Network-Layer Incident Remediation.
+*   **Incident Analysis Frameworks:** Post-Incident Profiling, Technical vs. Managerial Root Cause Analysis, Double-Extortion Ransomware Mitigation, Supply Chain Threat Models
+*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing, Role-Based Access Control (RBAC), Infrastructure Kill-Chain Isolation, Network-Layer Incident Remediation.
 
 ---
 *“Security is a journey, not a destination.”*

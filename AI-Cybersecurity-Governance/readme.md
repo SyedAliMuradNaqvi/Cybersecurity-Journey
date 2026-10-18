@@ -1,4 +1,4 @@
-# 🤖 Track 04: AI Cybersecurity & Governance
+# 🤖 AI Cybersecurity & Governance Track
 
 This module documents my executive-level training in artificial intelligence security threat surfaces, administrative vulnerability mapping, and international regulatory frameworks completed via **Columbia Engineering (Columbia+)**. 
 

@@ -12,7 +12,7 @@ Rather than focusing solely on theoretical models, this portfolio stands as a pr
 ### 🎯 Key Objectives
 *   **Infrastructure Mastery:** Architecting, routing, and securing local and enterprise subnetworks.
 *   **Defensive Alignment:** Building structural network baselines to effectively identify and mitigate systemic vulnerabilities.
-*   **Emerging Threat Governance:** Aligning enterprise infrastructure with modern AI risk management and compliance architectures.
+*   **Emerging Threat Governance:** Aligning enterprise infrastructure with modern risk management and compliance architectures.
 *   **Verifiable Execution:** Maintaining accessible, production-grade documentation alongside functional Cisco simulation archives.
 
 ---
@@ -51,20 +51,18 @@ Focuses on core infrastructure routing, switching environments, and automated en
 *   **Track 03: Ethical Hacking & Defensive Labs *(Placeholder)***: Covers penetration testing, Wireshark traffic analysis, and firewall rules.
 
 ### 🤖 [Track 04: AI Cybersecurity & Governance — Columbia Engineering](./AI-Cybersecurity-Governance/)
-Strategic study notes and technical framework mappings establishing enterprise-level AI defense criteria across 6 structured academic modules.
+Strategic study notes and post-incident forensic frameworks evaluating enterprise data risks across core academic modules.
 
 | Course Modules | Target Blueprint / Resource | Focus & Strategic Frameworks |
 | :--- | :--- | :--- |
-| **🔒 Modules 1 & 2** | [Cybersecurity & AI Primers](./AI-Cybersecurity-Governance/01-cybersecurity-and-ai-primers.md) | Operational security baselines, Threat Actor landscapes, CIA Triad, Neural Networks, and LLM transformer mechanics. |
-| **⚡ Modules 3 & 4** | [Multimodal GenAI & Agentic AI Risks](./AI-Cybersecurity-Governance/02-multimodal-genai-and-agentic-risks.md) | Defensive mapping against Prompt Injection, Model Extraction, Shadow AI data exfiltration, and Autonomous Agentic privilege leaks. |
-| **📜 Modules 5 & 6** | [Breaches & AI Governance](./AI-Cybersecurity-Governance/03-breaches-and-ai-governance.md) | Post-Incident analysis of corporate breaches (Target, JP Morgan Chase) aligned with **ISO 42001**, Google **SAIF**, and **AIUC-1** compliance boundaries. |
+| **🛡️ Module 1** | [Cybersecurity Primer & Mega-Breach Patterns](./AI-Cybersecurity-Governance/01-cybersecurity-primer-and-mega-breaches.md) | Root cause breach methodologies, enterprise infrastructure failure point profiling, tech industry vector audits, nation-state operations, and ransomware extortion lifecycles. |
 
 ---
 
 ## 💻 Primary Technical Toolkit
 *   **Emulation, OS & Tools:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI
-*   **AI Threat & Governance Frameworks:** ISO/IEC 42001, Google Secure AI Framework (SAIF), AIUC-1 Metric Boundaries, CIA Triad Threat Models
-*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing & Link-Local Signatures, Role-Based Access Control (RBAC), DHCP, ICMP Diagnostics, Threat Surface Mapping, Shadow AI Perimeter Mitigation.
+*   **Incident Analysis Frameworks:** Post-Incident Incident Profiling, Root Cause Analysis Controls, Ransomware Lifecycle Tracking, Threat Actor Identification
+*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing, Role-Based Access Control (RBAC), Forensic Kill-Chain Mapping, Network-Layer Incident Remediation.
 
 ---
 *“Security is a journey, not a destination.”*

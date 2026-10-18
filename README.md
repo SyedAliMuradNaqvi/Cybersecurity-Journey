@@ -51,20 +51,20 @@ Focuses on core infrastructure routing, switching environments, and automated en
 *   **Track 03: Ethical Hacking & Defensive Labs *(Placeholder)***: Covers penetration testing, Wireshark traffic analysis, and firewall rules.
 
 ### 🤖 [Track 04: AI Cybersecurity & Governance — Columbia Engineering](./AI-Cybersecurity-Governance/)
-Focuses on evaluating corporate threat landscapes, mitigating generative AI vulnerabilities, and auditing secure AI infrastructure pipelines.
+Strategic study notes and technical framework mappings establishing enterprise-level AI defense criteria across 6 structured academic modules.
 
-| Module / Case Study | Resource | Core Focus & Strategic Frameworks |
+| Course Modules | Target Blueprint / Resource | Focus & Strategic Frameworks |
 | :--- | :--- | :--- |
-| **🧠 Generative & Agentic AI Attack Surfaces** | [Threat Blueprint](./AI-Cybersecurity-Governance/01-generative-ai-threats.md) | Defensive mapping against Prompt Injection, Model Extraction, and shadow-deployed Agentic system API flaws. |
-| **🏢 Enterprise Risk & Data Breach Case Studies** | [Case Studies](./AI-Cybersecurity-Governance/02-corporate-breach-analysis.md) | Historical evaluation of systemic entry points and lateral data movement vectors (Target, JP Morgan Chase). |
-| **📜 Global Policy & Regulatory Compliance** | [Governance Frameworks](./AI-Cybersecurity-Governance/03-compliance-frameworks.md) | Structural compliance auditing using **ISO 42001**, Google's **Secure AI Framework (SAIF)**, and **AIUC-1** boundaries. |
+| **🔒 Modules 1 & 2** | [Cybersecurity & AI Primers](./AI-Cybersecurity-Governance/01-cybersecurity-and-ai-primers.md) | Operational security baselines, Threat Actor landscapes, CIA Triad, Neural Networks, and LLM transformer mechanics. |
+| **⚡ Modules 3 & 4** | [Multimodal GenAI & Agentic AI Risks](./AI-Cybersecurity-Governance/02-multimodal-genai-and-agentic-risks.md) | Defensive mapping against Prompt Injection, Model Extraction, Shadow AI data exfiltration, and Autonomous Agentic privilege leaks. |
+| **📜 Modules 5 & 6** | [Breaches & AI Governance](./AI-Cybersecurity-Governance/03-breaches-and-ai-governance.md) | Post-Incident analysis of corporate breaches (Target, JP Morgan Chase) aligned with **ISO 42001**, Google **SAIF**, and **AIUC-1** compliance boundaries. |
 
 ---
 
 ## 💻 Primary Technical Toolkit
 *   **Emulation, OS & Tools:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI
-*   **Governance & Threat Frameworks:** ISO 42001, Google Secure AI Framework (SAIF), AIUC-1, MITRE ATLAS
-*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing & Link-Local Signatures, Role-Based Access Control (RBAC), DHCP, ICMP Diagnostics, Threat Surface Mapping, Shadow AI Detection.
+*   **AI Threat & Governance Frameworks:** ISO/IEC 42001, Google Secure AI Framework (SAIF), AIUC-1 Metric Boundaries, CIA Triad Threat Models
+*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing & Link-Local Signatures, Role-Based Access Control (RBAC), DHCP, ICMP Diagnostics, Threat Surface Mapping, Shadow AI Perimeter Mitigation.
 
 ---
 *“Security is a journey, not a destination.”*

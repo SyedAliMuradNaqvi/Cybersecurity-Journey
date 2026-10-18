@@ -19,6 +19,3 @@ Rather than focusing on software coding, this track bridges network engineering 
 ### 📂 [03: Breaches & AI Governance (Modules 5 & 6)](./03-breaches-and-ai-governance.md)
 *   **Module 5: Breaches on and with AI:** Analysis of corporate data breaches using AI vectors and attacks targeting internal AI models (Target, JP Morgan Chase).
 *   **Module 6: AI Governance and Regulation:** Implementing administrative blueprints including **ISO 42001**, Google's **Secure AI Framework (SAIF)**, and global compliance models.
-
----
-[⬅️ Return to Master Portfolio](../README.md)

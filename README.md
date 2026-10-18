@@ -12,7 +12,7 @@ Rather than focusing solely on theoretical models, this portfolio stands as a pr
 ### 🎯 Key Objectives
 *   **Infrastructure Mastery:** Architecting, routing, and securing local and enterprise subnetworks.
 *   **Defensive Alignment:** Building structural network baselines to effectively identify and mitigate systemic vulnerabilities.
-*   **Emerging Threat Governance:** Aligning enterprise infrastructure with modern risk management and compliance architectures.
+*   **Emerging Threat Governance:** Aligning enterprise infrastructure with modern risk management, compliance architectures, and algorithmic AI safety metrics.
 *   **Verifiable Execution:** Maintaining accessible, production-grade documentation alongside functional Cisco simulation archives.
 
 ---
@@ -56,13 +56,14 @@ Strategic study notes and forensic threat models evaluating enterprise infrastru
 | Course Modules | Target Blueprint / Resource | Focus & Strategic Frameworks |
 | :--- | :--- | :--- |
 | **🛡️ Module 1** | [Cybersecurity Primer & Mega-Breach Patterns](./AI-Cybersecurity-Governance/01-cybersecurity-primer-and-mega-breaches.md) | Managerial vs. technical root causes, supply chain attacks (Target, SolarWinds), authentication failures (JPM Chase, Colonial Pipeline), nation-states, and double-extortion ransomware. |
+| **🧠 Module 2** | [AI Primer: Foundations, Capabilities, & Risks](./AI-Cybersecurity-Governance/02-ai-primer-capabilities-and-risks.md) | AI history milestones, technical architecture of neural networks, activation function profiles (Step, Sigmoid, tanh, ReLU), backpropagation loops, and threat modeling the AI Pyramid. |
 
 ---
 
 ## 💻 Primary Technical Toolkit
 *   **Emulation, OS & Tools:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI
-*   **Incident Analysis Frameworks:** Post-Incident Profiling, Technical vs. Managerial Root Cause Analysis, Double-Extortion Ransomware Mitigation, Supply Chain Threat Models
-*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing, Role-Based Access Control (RBAC), Infrastructure Kill-Chain Isolation, Network-Layer Incident Remediation.
+*   **Incident & Algorithmic Risk Frameworks:** Post-Incident Profiling, Technical vs. Managerial Root Cause Analysis, Double-Extortion Ransomware Mitigation, Supply Chain Threat Models, Neural Network Mathematical Analysis, The Pyramid of AI Capability Mapping (Traditional ML, GenAI, Agentic AI)
+*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing, Role-Based Access Control (RBAC), Forensic Kill-Chain Isolation, Network-Layer Incident Remediation, AI Pipeline Data Poisoning/Exfiltration Perimeter Defense.
 
 ---
 *“Security is a journey, not a destination.”*

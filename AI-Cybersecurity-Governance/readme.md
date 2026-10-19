@@ -2,7 +2,7 @@
 
 This track documents my specialized training in enterprise threat landscapes, machine learning infrastructures, and global risk management frameworks completed through **Columbia Engineering (Columbia+)**. 
 
-Rather than focusing on software coding, this module bridges structural network engineering with corporate risk architecture, allowing me to align historical breach patterns, mathematical model errors, and multimodal threat vectors with secure infrastructure requirements.
+Rather than focusing on software coding, this module bridges structural network engineering with corporate risk architecture, allowing me to align historical breach patterns, mathematical model errors, multi-format threat vectors, and autonomous labor exploits with secure infrastructure requirements.
 
 ---
 
@@ -17,8 +17,10 @@ Rather than focusing on software coding, this module bridges structural network 
 ### 📂 [03: Multimodal GenAI & Agentic AI Attack Surfaces (Module 3)](./03-multimodal-genai-and-agentic-risks.md)
 *   **Focus:** Core engineering analysis of deepfakes, synthetic media, LLM hallucination chronologies, physical adversarial exploits, and emerging orchestration protocol frameworks (MCP, A2A).
 
+### 📂 [04: Agentic AI Risks, Jailbreaks, & Injection Explolits (Module 4)](./04-agentic-ai-risks-jailbreaks-and-injections.md)
+*   **Focus:** Strategic audit of the OWASP Agentic Top 10, AI-BOM asset tracking architectures, advanced obfuscation/jailbreak mechanics, and direct vs. down-stream indirect prompt injection pathways.
+
 ### ⏳ Future Modules (Placeholders)
-*   **Module 4:** Agentic AI Risks *(In Progress)*
 *   **Module 5:** Breaches on and with AI *(In Progress)*
 *   **Module 6:** AI Governance and Regulation *(In Progress)*
 

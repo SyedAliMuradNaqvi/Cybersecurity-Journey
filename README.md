@@ -45,27 +45,28 @@ Focuses on core infrastructure routing, switching environments, and automated en
 | **🌐 Next-Generation Routing Architecture** | [Lab 19](./Network%20Engineering/19-ipv6-static-routing-multi-hop/) | Next-Generation Transit Mappings (IPv6 Unicast Routing activation, multi-hop static paths) |
 | **🇨🇳 Multi-Vendor Enterprise Integration (Huawei VRP)** | [Lab 20](./Network%20Engineering/20-huawei-vrp-routing-fundamentals/) | Huawei Versatile Routing Platform (VRP architecture, system-view navigation, multi-vendor CLI translation) |
 | **🛡️ Administrative Plane Hardening & Access Control** | [Lab 21](./Network%20Engineering/21-privilege-levels-rbac-hardening/) | Infrastructure Access Control (Role-Based Access Control, custom localized privilege level boundaries, command-set parsing restrictions, line authorization mappings) |
-| **🏆 Practical Engineering Assessments** | [Test Lab 01](./Network%20Engineering/Test-lab-01/) | **Comprehensive Mid-Term Examination (Review of Labs 01-20)**: Full integration assessment combining WLC wireless layout, OSPF multi-node backbone core, dynamic NAT/PAT, HSRP gateway resiliency, Router-on-a-Stick subinterfaces, and hardened access layer port security profiles. |
+| **🛡️ Practical Engineering Assessments** | [Test Lab 01](./Network%20Engineering/Test-lab-01/) | **Comprehensive Mid-Term Examination (Review of Labs 01-20)**: Full integration assessment combining WLC wireless layout, OSPF multi-node backbone core, dynamic NAT/PAT, HSRP gateway resiliency, Router-on-a-Stick subinterfaces, and hardened access layer port security profiles. |
 
 *   **Track 02: Linux & Systems Security *(Placeholder)***: Focuses on environment hardening, user permissions, and log auditing.
 *   **Track 03: Ethical Hacking & Defensive Labs *(Placeholder)***: Covers penetration testing, Wireshark traffic analysis, and firewall rules.
 
 ### 🤖 [Track 04: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)
-Strategic study notes and forensic threat models evaluating enterprise infrastructure vulnerabilities across core academic modules.
+Strategic study notes, framework mappings, and case evaluations aligning enterprise network security with emerging artificial intelligence risk criteria.
 
-| Course Modules | Target Blueprint / Resource | Focus & Strategic Frameworks |
+| Resource Module / Case Study | Target Blueprint / File | Focus & Applied Frameworks |
 | :--- | :--- | :--- |
 | **🛡️ Module 1** | [Cybersecurity Primer & Mega-Breach Patterns](./AI-Cybersecurity-Governance/01-cybersecurity-primer-and-mega-breaches.md) | Managerial vs. technical root causes, supply chain attacks (Target, SolarWinds), authentication failures (JPM Chase, Colonial Pipeline), nation-states, and double-extortion ransomware. |
 | **🧠 Module 2** | [AI Primer: Foundations, Capabilities, & Risks](./AI-Cybersecurity-Governance/02-ai-primer-capabilities-and-risks.md) | AI history milestones, technical architecture of neural networks, activation function profiles (Step, Sigmoid, tanh, ReLU), backpropagation loops, and threat modeling the AI Pyramid. |
 | **⚡ Module 3** | [Multimodal GenAI & Agentic AI Attack Surfaces](./AI-Cybersecurity-Governance/03-multimodal-genai-and-agentic-risks.md) | Multimodal media threats, deepfakes, chronological analysis of LLM hallucinations (2022-2024), physical adversarial exploits (STOP sign anomaly), Anthropic MCP, and Google A2A protocol suites. |
 | **🤖 Module 4** | [Agentic AI Risks, Jailbreaks, & Injection Exploits](./AI-Cybersecurity-Governance/04-agentic-ai-risks-jailbreaks-and-injections.md) | OWASP Agentic Top 10 vulnerabilities, Shadow AI audits, AI-BOM asset configuration ledgers, ArtPrompt ASCII art obfuscation, payload splitting, and direct vs. downstream indirect prompt injection vectors. |
+| **🏆 Applied Project** | [Applied Case Study: Scenario-Based AI Threat Assessment](./AI-Cybersecurity-Governance/optional-scenario-threat-assessment.md) | Cross-scenario modeling and control blueprinting across three core architecture environments: Retail Banking Chatbots, Autonomous MCP Inbox Agents, and Shadow AI Corporate Wire Transfers. |
 
 ---
 
 ## 💻 Primary Technical Toolkit
 *   **Emulation, OS & Tools:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI
-*   **Incident & Algorithmic Risk Frameworks:** Post-Incident Profiling, Technical vs. Managerial Root Cause Analysis, Double-Extortion Ransomware Mitigation, Supply Chain Threat Models, Neural Network Mathematical Analysis, The Pyramid of AI Capability Mapping, Model Context Protocol (MCP) Topology, Agent-to-Agent (A2A) Interface Control, OWASP Agentic Top 10 Vulnerability Mapping, AI Bill of Materials (AI-BOM) Architecture tracking.
-*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing, Role-Based Access Control (RBAC), Forensic Kill-Chain Isolation, Network-Layer Incident Remediation, AI Pipeline Data Poisoning/Exfiltration Perimeter Defense, Human-in-the-Loop (HITL) Policy Enforcement, Orchestration Daemon Subnet Isolation, Shadow AI Network Traffic Fingerprinting, Multi-Agent Blast Radius Segregation.
+*   **Incident & Algorithmic Risk Frameworks:** Post-Incident Profiling, Technical vs. Managerial Root Cause Analysis, Double-Extortion Ransomware Mitigation, Supply Chain Threat Models, Neural Network Mathematical Analysis, The Pyramid of AI Capability Mapping, Model Context Protocol (MCP) Topology, Agent-to-Agent (A2A) Interface Control, OWASP Agentic Top 10 Vulnerability Mapping, AI Bill of Materials (AI-BOM) Architecture Tracking.
+*   **Methodologies:** Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing, Role-Based Access Control (RBAC), Forensic Kill-Chain Isolation, Network-Layer Incident Remediation, AI Pipeline Data Poisoning/Exfiltration Perimeter Defense, Human-in-the-Loop (HITL) Policy Enforcement, Orchestration Daemon Subnet Isolation, Shadow AI Network Traffic Fingerprinting, Multi-Agent Blast Radius Segregation, Trust-Boundary Validation Modeling.
 
 ---
 *“Security is a journey, not a destination.”*

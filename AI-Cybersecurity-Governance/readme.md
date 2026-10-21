@@ -2,7 +2,7 @@
 
 This track documents my specialized training in enterprise threat landscapes, machine learning infrastructures, and global risk management frameworks completed through **Columbia Engineering (Columbia+)**. 
 
-Rather than focusing on software coding, this module bridges structural network engineering with corporate risk architecture, allowing me to align model manipulation parameters, offensive multi-agent vectors, and automated script attacks with secure infrastructure requirements.
+Rather than focusing on software coding, this module bridges structural network engineering with corporate risk architecture, allowing me to align technical model vulnerabilities and multi-agent workflows with international regulatory compliance baselines.
 
 ---
 
@@ -26,8 +26,8 @@ Rather than focusing on software coding, this module bridges structural network 
 ### 📂 [05: Intellectual Property Theft & AI-Orchestrated Attacks (Module 5)](./05-intellectual-property-theft-and-ai-attacks.md)
 *   **Focus:** Auditing model extraction mathematical vectors, weight leakage pipelines, Salesforce ForcedLeak/PipeLeak agent exploits, deepfaked financial engineering, and automated zero-day vulnerability discovery.
 
-### ⏳ Future Modules (Placeholders)
-*   **Module 6:** AI Governance and Regulation *(In Progress)*
+### 📂 [06: AI Governance, Regulations, & Compliance Frameworks (Module 6)](./06-ai-governance-and-regulation.md)
+*   **Focus:** Implementing enterprise governance blueprints (ISO 42001, Google SAIF), cross-checking model threat catalogues (BIML-78, AIUC-1), and auditing infrastructure against global legal boundaries (EU AI Act, FTC, US State laws).
 
 ---
 [⬅️ Return to Master Portfolio](../README.md)

@@ -1,4 +1,4 @@
-# 🤖 Track 04: AI Cybersecurity & Governance
+# 🤖 AI Cybersecurity & Governance Track
 
 This track documents my specialized training in enterprise threat landscapes, machine learning infrastructures, and global risk management frameworks completed through **Columbia Engineering (Columbia+)**. 
 

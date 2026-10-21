@@ -48,6 +48,3 @@ In production environments, rapid innovation and automation are competitive requ
 ### 🛑 Final Thought
 > *"There is no arrival. There is no flying saucer. The technology is already embedded in infrastructure, already answering customer service queries and drafting legal briefs and writing code and conducting espionage campaigns."* 
 > — Dr. Neal Daswani (AI Attacks)
-
----
-[⬅️ Return to Master Portfolio](../README.md)

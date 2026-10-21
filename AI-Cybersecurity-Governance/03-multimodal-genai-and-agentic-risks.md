@@ -61,6 +61,3 @@ To isolate and defend these emerging automation and orchestration pipelines, net
 *   **Isolating Model Context Protocol (MCP) Daemons:** Ensure that servers running MCP connectivity daemons are quarantined on a dedicated management subnetwork using Layer-3 switches, preventing unverified client machines from sending unauthorized transit packets into application-layer connectors (**Lab 13: Inter-VLAN Routing Security**).
 *   **Enforcing HITL Security Zones:** Build precise Extended Access Control Lists (ACLs) that block autonomous AI orchestration triggers from executing changes directly on infrastructure gear without passing through a designated admin confirmation gateway terminal (**Lab 09: Extended ACL Firewalls**).
 *   **Securing Agent-to-Agent (A2A) Perimeter Edges:** Apply stateful Network Address Translation (NAT) and strict zone perimeter filtering policies to protect cross-agent collaboration sockets, dropping unverified external requests at the edge firewall boundary before they hit core application clusters (**Lab 10: Edge Perimeter Hardening**).
-
----
-[⬅️ Back to Track 04 Index](./README.md)

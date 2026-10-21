@@ -91,6 +91,3 @@ To connect this Columbia threat assessment back to the hands-on routing and swit
 *   **Blocking Shadow AI Access Paths:** Deploy strict Web Gateway URL and DNS filtering parameters to drop outbound employee packets destined for unapproved consumer AI endpoints, eliminating the finance exfiltration path (**Lab 10: PAT & Edge Hardening**).
 *   **Quarantining MCP Connection Daemons:** Ensure that all application servers orchestrating Model Context Protocol connections are isolated within restricted server zones using dedicated virtual local area networks, stopping lateral propagation if an inbox agent encounters an indirect injection payload (**Lab 12: VLAN Segmentation** & **Lab 13: Inter-VLAN Routing**).
 *   **Enforcing Privilege Isolation:** Apply rigorous Role-Based Access Control and Extended Access Control Lists to guarantee that autonomous developer tools or orchestration APIs are physically barred from executing configuration commands on administrative routing planes (**Lab 09: Extended ACLs** & **Lab 21: RBAC Hardening**).
-
----
-[⬅️ Back to Track 04 Index](./README.md) | [⬅️ Return to Master Portfolio](../README.md)

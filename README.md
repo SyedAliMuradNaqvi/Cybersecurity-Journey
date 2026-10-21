@@ -71,4 +71,4 @@ Strategic study notes, framework mappings, and case evaluations aligning enterpr
 
 *    Methodologies: Routing Design, Access Control Lists (ACLs), Network Address Translation (NAT/PAT), VLAN Segmentation, Inter-VLAN Subinterface Routing, 802.1Q Trunking, Port Security Controls, Rapid STP (RSTP), VLAN Trunking Protocol (VTP) Hardening, Hot Standby Router Protocol (HSRP), EtherChannel Link Aggregation, IPv6 Unicast Routing, Role-Based Access Control (RBAC), Forensic Kill-Chain Isolation, Network-Layer Incident Remediation, AI Pipeline Data Poisoning/Exfiltration Perimeter Defense, Human-in-the-Loop (HITL) Policy Enforcement, Orchestration Daemon Subnet Isolation, Shadow AI Network Traffic Fingerprinting, Multi-Agent Blast Radius Segregation, Trust-Boundary Validation Modeling, Compliance Auditing Baselines.
 
-    “Security is a journey, not a destination.”
+     Security is a journey, not a destination.”

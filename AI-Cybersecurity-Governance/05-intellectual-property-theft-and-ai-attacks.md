@@ -58,6 +58,3 @@ To isolate model architectures and block advanced orchestration exploits, networ
 *   **Mitigating High-Frequency Extraction Queries:** Deploy strict rate-limiting profiles on edge routers and access layer firewalls to analyze API traffic. Use custom threshold rules to instantly drop connection states from external endpoints generating anomalous, repetitive high-frequency polynomial query distributions (**Lab 10: PAT & Perimeter Hardening**).
 *   **Enforcing Strict Egress Recipients Allowlists:** To block silent agent exfiltration schemes like PipeLeak, configure egress firewall rule objects to drop all outbound mail server transit states (SMTP/Port 25) originating from the agent cluster unless the destination matches a pre-approved corporate recipient domain allowlist (**Lab 09: Extended ACLs**).
 *   **Defending Infrastructure Planes from Autonomous Espionage:** To insulate internal routing gear from AI scanners like Claude Mythos, remove all management planes from general user lanes. Bind SSH, telnet, and administrative HTTP configuration services exclusively to non-routable management interfaces restricted by granular Role-Based Access Control limits (**Lab 21: RBAC Hardening**).
-
----
-[⬅️ Back to Track 04 Index](./README.md) | [⬅️ Return to Master Portfolio](../README.md)

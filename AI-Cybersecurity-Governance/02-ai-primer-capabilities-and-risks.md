@@ -74,5 +74,3 @@ To safeguard neural network pipelines and mitigate risks across the AI pyramid, 
 *   **Defending Tier 2 Models (GenAI Exfiltration Defense):** Build web filter profiles on next-generation edge firewalls to block unverified consumer chatbot APIs, ensuring employees do not feed sensitive config data into unlogged systems (**Lab 10: NAT/PAT Perimeter Hardening**).
 *   **Defending Tier 3 Models (Agentic AI Command Isolation):** Isolate autonomous network agents into non-privileged, sandboxed management environments using dedicated virtual interfaces and strict Role-Based Access Controls to prevent untraceable commands from altering core bridge configurations (**Lab 21: RBAC Hardening**).
 
----
-[⬅️ Back to Track 04 Index](./README.md)

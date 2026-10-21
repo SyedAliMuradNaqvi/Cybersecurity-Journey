@@ -66,5 +66,3 @@ To shrink the blast radius of injection vectors and discover Shadow AI deploymen
 *   **Containing Agentic Blast Radius via Logical Segmentation:** To combat OWASP Tier-4 exploits, never attach an autonomous agent orchestrator to a flat network space. Separate backend databases, corporate client devices, and agent application servers into strictly isolated zones using distinct Layer-2 boundaries to stop lateral exploitation hooks if an agent is pwned via indirect injection (**Lab 12: VLAN Segmentation**).
 *   **Restricting Unauthorized System Action Paths:** Enforce rigid Extended Access Control Lists (ACLs) across infrastructure layers. Ensure that automated scripts or agentic orchestrators can never directly transmit administrative plane commands (such as SSH/Telnet configurations) to core routers without passing through a physical human validation gate terminal (**Lab 09: Extended ACLs** & **Lab 21: RBAC Hardening**).
 
----
-[⬅️ Back to Track 04 Index](./README.md)

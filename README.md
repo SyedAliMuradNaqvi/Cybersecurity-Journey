@@ -5,7 +5,7 @@ Welcome to my cybersecurity repository. This portfolio documents my theoretical 
 ---
 
 ## 👤 About This Portfolio
-My name is **Syed Ali Murad Naqvi**, and this repository serves as the definitive engineering journal for my transition into the cybersecurity sector. 
+My name is **Syed Ali Murad Abbas**, and this repository serves as the definitive engineering journal for my transition into the cybersecurity sector. 
 
 Rather than focusing solely on theoretical models, this portfolio stands as a practical testament to my hands-on configuration skills. Every directory represents fully validated labs developed through rigorous technical instruction at **Corvit Systems**, supplemented by advanced global security governance frameworks from **Columbia Engineering**.
 

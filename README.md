@@ -47,7 +47,14 @@ Focuses on core infrastructure routing, switching environments, and automated en
 | **🛡️ Administrative Plane Hardening & Access Control** | [Lab 21](./Network%20Engineering/21-privilege-levels-rbac-hardening/) | Infrastructure Access Control (Role-Based Access Control, custom localized privilege level boundaries, command-set parsing restrictions, line authorization mappings) |
 | **🛡️ Practical Engineering Assessments** | [Test Lab 01](./Network%20Engineering/Test-lab-01/) | **Comprehensive Mid-Term Examination (Review of Labs 01-20)**: Full integration assessment combining WLC wireless layout, OSPF multi-node backbone core, dynamic NAT/PAT, HSRP gateway resiliency, Router-on-a-Stick subinterfaces, and hardened access layer port security profiles. |
 
-*   **Track 02: Linux & Systems Security *(Placeholder)***: Focuses on environment hardening, user permissions, and log auditing.
+### 🐧 [Track 02: Linux & Systems Security](./Linux-Systems-Security/)
+Focuses on enterprise OS architecture, hypervisor-isolated environments, user access boundaries, and command-line forensics.
+
+| Module / Category | Lab | Focus & Key Technologies |
+| :--- | :--- | :--- |
+| **🛠️ Core System Architecture & Provisioning** | [Lab 01](./Linux-Systems-Security/01-rocky-linux-provisioning/) | Secure OS Provisioning & Baseline Navigation (Rocky Linux, VMware Workstation Pro, VMnet1 Host-Only Isolation, Identity parsing, Privilege boundaries) |
+| | [Lab 02](./Linux-Systems-Security/02-user-privilege-enforcement/) | *Upcoming* (User management, Sudoers configuration, Least Privilege compliance) |
+
 *   **Track 03: Ethical Hacking & Defensive Labs *(Placeholder)***: Covers penetration testing, Wireshark traffic analysis, and firewall rules.
 
 ### 🤖 [Track 04: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)

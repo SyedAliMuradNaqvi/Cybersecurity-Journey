@@ -1,0 +1,14 @@
+whoami   # To see which user I am (Active session identity)
+pwd      # To see present working directory (Current position in filesystem)
+ls       # To list files and directories in the current location
+su -     # Switch user (Elevating privileges to the root administrator)
+whoami   # Verifying identity change (Confirming current user is now root)
+pwd      # Checking present working directory of the root user
+cd /     # Change directory to the absolute root directory (Top-level folder)
+pwd      # Confirming present working directory is now '/'
+ls -l    # Listing files and directories with full detail and permissions
+cd /etc  # Entering the system configuration directory using cd
+pwd      # Verifying present working directory is now '/etc'
+whoami   # Re-verifying identity context inside the system configuration path
+exit     # Logging out of the root user session back to local user
+ip a     # Displaying system network interfaces and current IP configurations

@@ -1,51 +1,41 @@
 # 🎓 Track 05: Harvard CS50 Introduction to Cybersecurity
 
-This directory indexes my implementation files, programmatic laboratory scripts, and conceptual blueprints for Harvard University's CS50 Cybersecurity curriculum. The primary engineering focus centers on balancing adversarial risk/reward metrics against user cost/benefit constraints.
+This directory indexes my implementation files, conceptual summaries, and assignment tracking for Harvard University's CS50 Cybersecurity curriculum. The primary focus centers on exploring how to secure real-world systems while balancing adversarial risk against system usability.
 
 ## 🗂️ Lab Index & Module Manual
 
-### 🔐 Module 00: Securing Accounts
+### 🔐 Module 00: Securing Accounts ✅ Completed
 *   **Directory Location:** `./00-accounts/`
-*   **What to Put in This Module:**
-    *   `notes.md`: Summaries exploring the usability vs. security trade-off curve. Outline NIST SP 800-63B guidelines, focusing on character length over complexity, Unicode support, and eliminating arbitrary periodic password resets.
-    *   `mfa-architecture.puml`: PlantUML or sequence diagrams tracking Multi-Factor Authentication workflows (Knowledge vs. Possession vs. Inherence), TOTP generation mechanisms, and WebAuthn asymmetric passkey registrations.
-    *   `brute-force-calculator.py`: A Python script calculating the geometric growth of password spaces to map out dictionary and credential stuffing vulnerability windows.
+*   **Reference Asset:** [Harvard CS50 Lecture 0 Video](https://youtu.be)
+*   **Completed Deliverables:**
+    *   `README.md`: Personal course notes analyzing the foundations of digital identity. Documents the explicit differences between Authentication and Authorization. Explores password security concepts (Dictionary and Brute-Force attacks), Two-Factor Authentication (2FA) mechanics, and modern corporate alignment with NIST SP 800-63B guidelines. Includes tracking and verification notes for the portal assignment submission.
 
 ### 💾 Module 01: Securing Data
 *   **Directory Location:** `./01-data/`
 *   **What to Put in This Module:**
-    *   `hashing_lab.py`: Python code demonstrating one-way cryptographic hash functions (SHA-256) versus basic checksums. Implement manual salting strings to demonstrate protection against Rainbow Table lookups.
-    *   `asymmetric_crypto.py`: A script generating RSA Public/Private key pairs that programmatically signs a payload with a private key and verifies it using the corresponding public key.
-    *   `forensics_notes.md`: Analysis of secure data destruction techniques (overwriting disk sectors with zero patterns vs. simple file link deletion), Full-Disk Encryption (FDE), and data recovery challenges during ransomware incidents.
+    *   `README.md`: Notes on the world of cryptography, encryption, and securing data at rest and in transit.
 
 ### 🌐 Module 02: Securing Networks
 *   **Directory Location:** `./02-networks/`
 *   **What to Put in This Module:**
-    *   `packet_capture_analysis.md`: Structural breakdowns using Wireshark and Nmap output logs. Contrast the explicit differences between raw HTTP plaintext and TLS/HTTPS encrypted-in-transit transactions.
-    *   `firewall_rules.sh`: Mock iptables or configuration scripts demonstrating the transition from open ports to strict, perimeter-hardened proxies and stateful firewalls.
-    *   `ddos_mitigation_plan.md`: A standard operating procedure mapping out how to identify, trace, and dynamically mitigate Botnet/DDoS volumetric spikes.
+    *   `README.md`: Network infrastructure analysis tracking packet inspection via Chrome DevTools and plaintext leakage over insecure HTTP layers.
 
 ### 🛡️ Module 03: Defensive Security
 *   **Directory Location:** `./03-defensive/`
 *   **What to Put in This Module:**
-    *   `risk_matrix.xlsx` / `risk_assessment.md`: Threat matrices analyzing company assets using the CIA Triad (Confidentiality, Integrity, Availability) and mapping out Defense-In-Depth layers.
-    *   `incident_response.md`: Step-by-step incident response playbook evaluating real-world inspired breach scenarios, phishing vectors, and patch management update policies.
+    *   `README.md`: Risk assessment strategies utilizing the CIA Triad (Confidentiality, Integrity, Availability) and mapping Defense-In-Depth layers.
 
 ### 💻 Module 04: Securing Software
 *   **Directory Location:** `./04-software/`
 *   **What to Put in This Module:**
-    *   `vulnerable.c` / `patched.c`: A code demonstration of a classic Buffer Overflow bug (e.g., using `strcpy` without checking array boundaries) side-by-side with its secure, bounds-checked solution.
-    *   `sqli_lab.py`: A Python/SQL script running an unescaped database query that is easily bypassed with a `' OR '1'='1` string injection, paired with a remediated version utilizing Parameterized Queries.
-    *   `code_audit_checklist.md`: A manual code inspection baseline targeting input parsing flaws, error leaking, and execution privilege tracking.
+    *   `README.md`: Software threat vectors, including input validation errors, Buffer Overflows, and SQL Injection (SQLi) entry mechanisms.
 
 ### 🍪 Module 05: Securing Privacy
 *   **Directory Location:** `./05-privacy/`
 *   **What to Put in This Module:**
-    *   `web_session_audit.md`: Analysis of web browser storage mechanisms—tracking cookies, session token management, and information leakage inside private browsing modes.
-    *   `anonymization_lab.md`: Diagrams mapping network traffic routing through single-hop VPN tunnels versus multi-hop Tor onion routing nodes, focusing on data de-identification limits.
+    *   `README.md`: Deep dive into tracking cookies, web browser session token handling, and anonymization limits.
 
 ### 🚀 Capstone: CS50 Cybersecurity Final Project
 *   **Directory Location:** `./final-project/`
 *   **What to Put in This Module:**
-    *   `project_source_code/`: Your complete, production-grade security asset (e.g., an automated log analysis script, an end-to-end encrypted tool, or a hardened network backup script).
-    *   `README.md`: Exhaustive technical installation guides, functional scope overviews, and architecture maps explaining the direct security problems your project solves.
+    *   `README.md`: Exhaustive project write-up detailing the core architecture, functional scope, and defensive capabilities of your independent final asset.

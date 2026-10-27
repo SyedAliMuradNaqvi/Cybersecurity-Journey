@@ -1,7 +1,7 @@
 # Lab 01: Secure Hypervisor Provisioning & Baseline Linux Navigation
 
 ## 📝 Lab Overview
-This laboratory documents the initial provisioning, network isolation, and structural navigation baseline for enterprise Linux engineering. Using **Rocky Linux** (a stable, enterprise-grade RHEL downstream distribution) hosted on **VMware Workstation Pro**, this exercise establishes a secure sandbox environment, creates granular user identities, and breaks down the core architecture of the Linux Command Line Interface (CLI).
+This laboratory documents the initial provisioning, network isolation, structural navigation, and core filesystem administration boundaries for enterprise Linux engineering. Using **Rocky Linux** (a stable, enterprise-grade RHEL downstream distribution) hosted on **VMware Workstation Pro**, this exercise establishes a secure sandbox environment, details the conceptual anatomy of paths, maps critical directory dependencies, and executes verified hostname alterations using native CLI configuration tools and text editors.
 
 ---
 
@@ -35,7 +35,6 @@ $$\text{\color{cyan}user} \ \mathbf{@} \ \text{\color{green}HOSTserver-name} \ \
 In the Linux Unified Filesystem structure, directory context defines your location relative to the top-level anchor:
 *   `~` (Tilde): Represents the **Home Directory** of the currently authenticated user.
 *   `/` (Forward Slash): Represents the absolute **Root Directory**; the base of the entire operating system paradigm.
-*   `/etc`: The centralized system configuration directory housing core administration files.
 
 ### 2. Privilege Levels
 *   `#` (Hash/Pound): Indicates **Root Privilege**. The shell possesses unrestricted systemic capability.
@@ -49,22 +48,67 @@ A vital engineering requirement is differentiating between the three distinct co
 
 ---
 
+## 🗺️ Pathing Paradigms & Directory Impact Assessment
+
+RHCSA proficiency requires an explicit understanding of file targeting paths and the asset value of standard Linux directories.
+
+### Absolute vs. Relative Paths
+*   **Absolute Path:** Defines a structural link starting explicitly from the root (`/`) baseline. It is globally static regardless of the user's current folder location.
+    *   *Example:* `cat /etc/hostname`
+*   **Relative Path:** Defines a structural link calculated strictly in relation to the current active directory.
+    *   *Example:* When inside `/etc`, reading the file requires only: `cat hostname`
+
+### Critical System Directory Analysis
+*   **`/etc` (Configuration Space):** Houses all global system configuration files, script daemons, and system-wide service settings.
+    *   *Business Impact:* **Critical Assets.** If `/etc` directories are modified incorrectly or deleted, it represents a **severe operational loss**, breaking system startup and daemon initialization.
+*   **`/usr` (Universal System Resources):** Houses compiled user binaries, shared program files, documentation libraries, and supporting read-only program assets.
+*   **User Workspaces:** Compared to the core system structures, individual user files represent local execution assets; their removal does not result in systemic core operating failure.
+
+### Core Security Identity Files
+*   **`/etc/passwd` (User Information Ledger):** A universally readable system configuration file containing essential account metrics, including user IDs, group identifiers, home folder paths, and the default execution shell shell.
+*   **`/etc/shadow` (Cryptographic Password Vault):** A highly restricted system file accessible only by root. It contains the actual encrypted password strings (hashes) and account password expiration constraints.
+
+---
+
 ## 🛠️ Verification & Command Execution Ledger
 
-The following foundational tools were utilized to verify structural navigation and identity parsing on the newly provisioned Rocky Linux node:
+The following foundational tools and options were utilized to explore path structures, read databases, and update the system hostname configuration:
 
-| Command | Technical Purpose | Applied Execution Context |
+| Command & Flags | Technical Purpose & Features | Applied Execution Context |
 | :--- | :--- | :--- |
-| **`whoami`** | Displays the effective user ID of the active shell session. | Verifying identity transition between `ali` and `root`. |
-| **`pwd`** | *Present Working Directory*. Outputs the absolute path of the current directory. | Used to confirm tracking paths when switching between `/`, `~`, and `/etc`. |
-| **`ls`** | Lists directory contents, files, and metadata folders. | Employed to inspect system configurations inside `/etc`. |
-| **`cd [path]`** | *Change Directory*. Migrates the shell context to a specified path target. | e.g., `cd /etc` to navigate out of user home directories. |
-| **`su [user]`** | *Switch User*. Switches the active shell session identity to another user. | Used to elevate permissions from a standard user to superuser (`su -`). |
+| **`man [command]`** | Reference tool used to check the system manual and documentation for any binary. | `man ls` |
+| **`-[flag]` / `--[option]`** | Modifiers added to primary commands to append extended properties or change outputs. | Tuning command output profiles |
+| **`ls -l`** | Enforces the **Long Listing Format** (`-l`) flag to display extended file permissions, sizes, and ownership. | `ls -l /etc` |
+| **`cat [file]`** | *Concatenate*. Streams and displays the raw text contents of a target file directly into the terminal window. | `cat /etc/passwd` |
+| **`nano [file]`** | Initializes the standard terminal visual text buffer to modify internal configuration configurations. | `nano /etc/hostname` |
+| **`[utility]ctl`** | System control software suites (binaries ending in `ctl`) used to make hardware or runtime changes via terminal automation. | `hostnamectl` |
+
+---
+
+## 🔧 Hands-on Case Study: Enterprise Hostname Modification
+
+During this module, the system hostname was altered using two separate enterprise methodologies to observe how values refresh inside the system configurations.
+
+### Methodology A: Automated Binary Abstraction (`hostnamectl`)
+1. Navigated to the configuration plane: `cd /etc`
+2. Executed a targeted control modification to adjust the machine identifier name to `L1`:
+   ```bash
+   hostnamectl hostname L1
+   ```
+3. Verified immediate parameter registration via path concatenation: `cat hostname`
+
+### Methodology B: Direct Text Buffer Manipulation (`nano`)
+1. Checked active configurations using an absolute pathway targeting the text database: `nano /etc/hostname`
+2. Erased the previous entry string, typed out the updated value asset `L2`, and executed an exit write-out command (`Ctrl + X`).
+3. Running a manual log-out and log-in session verified that modifications updated the shell environment completely.
 
 ![Rocky Linux Terminal Shell Prompt Verification Console](rocky-linux-root-terminal-verification.png)
 *Figure 2: Active console terminal window verifying automated parsing of user string context, host identifier, and administrative '#' hash privilege state boundaries.*
 
+![Rocky Linux Hostname Customization Interface Verification](rocky-linux-hostname-modification.png)
+*Figure 3: Active configuration workspace recording hostname adjustment validation strings via automated system controls (`hostnamectl`) paired with visual system text buffer operations.*
+
 ---
 
 ## 🛡️ Portfolio Alignment Summary
-This lab satisfies the core operational baseline for **Track 02 (Linux & Systems Security)**. By establishing a hardened Host-Only virtualization anchor (`Linux-Server-Corvit`), future defensive engineering labs (such as system log parsing, service daemon auditing, and firewall deployment) can execute within a strictly controlled blast radius.
+This lab satisfies the expanded operational baseline for **Track 02 (Linux & Systems Security)**. By establishing a hardened Host-Only virtualization anchor (`Linux-Server-Corvit`) and proving control over path structures and configurations, future engineering labs regarding user auditing, account lockdowns, and services can execute safely.

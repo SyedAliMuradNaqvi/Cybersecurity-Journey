@@ -13,7 +13,8 @@ Establishes the foundational command-line footprint, unified filesystem navigati
 
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
-| **`Lab 01`** | [Secure Hypervisor Provisioning & Baseline Navigation](./01-rocky-linux-provisioning/) | Rocky Linux deployment, VMware VMnet1 Host-Only configuration (`Linux-Server-Corvit`), structural shell prompt parsing (`PS1`), identity evaluation (`whoami`, `su`), and the architectural "Three Faces of Root". | ✅ Deployed |
+| **`Lab 01`** | [Secure Hypervisor Provisioning & Baseline Navigation](./01-rocky-linux-provisioning/) | Rocky Linux deployment, VMware VMnet1 Host-Only configurations (`Linux-Server-Corvit`), structural shell prompt parsing (`PS1`), identity evaluation (`whoami`, `su`), Absolute vs. Relative pathing mechanics, impact assessment of critical directories (`/etc`, `/usr`), user/password identity anchors (`/etc/passwd`, `/etc/shadow`), and system hostname manipulation using `hostnamectl` and `nano`. | ✅ Deployed |
+
 
 ---
 

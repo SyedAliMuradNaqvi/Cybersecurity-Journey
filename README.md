@@ -29,12 +29,12 @@ Focuses on core infrastructure routing, switching environments, and automated en
 | **🔌 Layer-2 Switching Security & Loop Optimization** | [Lab 12-18](./Network%20Engineering/) | VLAN, RSTP Tuning, Inter-VLAN SVI, Port Security Hardening, VTP, LACP |
 | **🌐 Next-Generation Routing Architecture** | [Lab 19-21 + Test](./Network%20Engineering/) | IPv6 Transit Mappings, Huawei VRP CLI, Privilege Levels RBAC, Integrated Exams |
 
-#### 🐧 [Track 02: Linux & Systems Security](./Linux-Systems-Security/)
-Focuses on enterprise OS architecture, hypervisor-isolated environments, user access boundaries, and command-line forensics.
+### 🐧 [Track 02: Linux & Systems Security](./Linux-Systems-Security/)
+Focuses on enterprise operating system deployment, hypervisor isolation planes, administrative account boundaries, and command-line system forensics.
 
 | Module / Category | Lab | Focus & Key Technologies |
 | :--- | :--- | :--- |
-| **🛠️ Core System Architecture & Provisioning** | [Lab 01](./Linux-Systems-Security/01-rocky-linux-provisioning/) | Rocky Linux, VMware Workstation Pro, VMnet1 Host-Only Isolation |
+| **🛠️ System Provisioning & Baseline Linux Navigation** | [Lab 01](./Linux-Systems-Security/01-rocky-linux-provisioning/) | Secure OS Provisioning & Baseline Navigation (Rocky Linux installation, VMware VMnet1 Host-Only network segmentation, shell prompt metrics, absolute vs. relative pathing, folder impact metrics for `/etc`/`/usr`, identity files parsing for `/etc/passwd`/`/etc/shadow`, and hostname configuration via `hostnamectl` and `nano`). |
 | **🔐 User Privilege Enforcement** | [Lab 02](./Linux-Systems-Security/02-user-privilege-enforcement/) | User management, Sudoers configuration, Least Privilege compliance |
 
 #### 🤖 [Track 04: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)

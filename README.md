@@ -29,15 +29,15 @@ Focuses on core infrastructure routing, switching environments, and automated en
 | **🔌 Layer-2 Switching Security & Loop Optimization** | [Lab 12-18](./Network%20Engineering/) | VLAN, RSTP Tuning, Inter-VLAN SVI, Port Security Hardening, VTP, LACP |
 | **🌐 Next-Generation Routing Architecture** | [Lab 19-21 + Test](./Network%20Engineering/) | IPv6 Transit Mappings, Huawei VRP CLI, Privilege Levels RBAC, Integrated Exams |
 
-### 🐧 [Track 02: Linux & Systems Security](./Linux-Systems-Security/)
-Focuses on enterprise operating system deployment, hypervisor isolation planes, administrative account boundaries, and command-line system forensics.
+#### 🐧 [Track 02: Linux & Systems Security](./Linux-Systems-Security/)
+Focuses on enterprise OS architecture, hypervisor-isolated environments, user access boundaries, and command-line forensics.
 
 | Module / Category | Lab | Focus & Key Technologies |
 | :--- | :--- | :--- |
-| **🛠️ System Provisioning & Baseline Linux Navigation** | [Lab 01](./Linux-Systems-Security/01-rocky-linux-provisioning/) | Secure OS Provisioning & Baseline Navigation (Rocky Linux installation, VMware VMnet1 Host-Only network segmentation, shell prompt metrics, absolute vs. relative pathing, folder impact metrics for `/etc`/`/usr`, identity files parsing for `/etc/passwd`/`/etc/shadow`, and hostname configuration via `hostnamectl` and `nano`). |
+| **🛠️ Core System Architecture & Provisioning** | [Lab 01](./Linux-Systems-Security/01-rocky-linux-provisioning/) | Rocky Linux, VMware Workstation Pro, VMnet1 Host-Only Isolation |
 | **🔐 User Privilege Enforcement** | [Lab 02](./Linux-Systems-Security/02-user-privilege-enforcement/) | User management, Sudoers configuration, Least Privilege compliance |
 
-#### 🤖 [Track 04: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)
+#### 🤖 [Track 03: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)
 Strategic study notes, framework mappings, and case evaluations aligning enterprise network security with emerging artificial intelligence risk criteria.
 
 | Resource Module / Case Study | Target Blueprint | Focus & Applied Frameworks |
@@ -45,7 +45,7 @@ Strategic study notes, framework mappings, and case evaluations aligning enterpr
 | **🧠 Algorithmic Attack Surfaces** | [Modules 1-4](./AI-Cybersecurity-Governance/) | Root Cause Analysis, Neural Network Threats, Agentic AI Risks, OWASP Top 10 |
 | **⚔️ Systemic Risk & Controls** | [Modules 5-6 + Project](./AI-Cybersecurity-Governance/) | IP Theft, Model Extraction, Financial Deepfakes, ISO 42001, Google SAIF |
 
-#### 🎓 [Track 05: Introduction to Cybersecurity — Harvard University (CS50)](./CS50-Cybersecurity/)
+#### 🎓 [Track 04: Introduction to Cybersecurity — Harvard University (CS50)](./CS50-Cybersecurity/)
 Programmatic threat analysis, application layer parsing, and cryptographic implementations exploring the trade-offs between relative security risk and system usability.
 
 | Module / Category | Lab / Assignment | Focus & Key Technologies |

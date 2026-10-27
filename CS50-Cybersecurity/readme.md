@@ -1,4 +1,4 @@
-# 🎓 Track 05: Harvard CS50 Introduction to Cybersecurity
+# 🎓 Harvard CS50 Introduction to Cybersecurity Track
 
 This directory indexes my implementation files, conceptual summaries, and assignment tracking for Harvard University's CS50 Cybersecurity curriculum. The primary focus centers on exploring how to secure real-world systems while balancing adversarial risk against system usability.
 

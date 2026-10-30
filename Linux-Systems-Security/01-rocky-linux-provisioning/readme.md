@@ -72,16 +72,27 @@ RHCSA proficiency requires an explicit understanding of file targeting paths and
 
 ## 🛠️ Verification & Command Execution Ledger
 
-The following foundational tools and options were utilized to explore path structures, read databases, and update the system hostname configuration:
+The following foundational tools, configurations, and functional syntax parameters were deployed to construct filesystem hierarchies, audit directory metadata, manage assets, and modify flat-file text buffers:
 
 | Command & Flags | Technical Purpose & Features | Applied Execution Context |
 | :--- | :--- | :--- |
-| **`man [command]`** | Reference tool used to check the system manual and documentation for any binary. | `man ls` |
-| **`-[flag]` / `--[option]`** | Modifiers added to primary commands to append extended properties or change outputs. | Tuning command output profiles |
-| **`ls -l`** | Enforces the **Long Listing Format** (`-l`) flag to display extended file permissions, sizes, and ownership. | `ls -l /etc` |
-| **`cat [file]`** | *Concatenate*. Streams and displays the raw text contents of a target file directly into the terminal window. | `cat /etc/passwd` |
-| **`nano [file]`** | Initializes the standard terminal visual text buffer to modify internal configuration configurations. | `nano /etc/hostname` |
-| **`[utility]ctl`** | System control software suites (binaries ending in `ctl`) used to make hardware or runtime changes via terminal automation. | `hostnamectl` |
+| **`man [command]`** | Reference tool used to check the core system manual and parameter documentation for any binary. | `man ls` |
+| **`-[flag]`** | Structural options added directly to primary commands to append extended operational features. | Tuning command behavior profiles |
+| **`ls -l`** | Enforces the **Long Listing Format** (`-l`) flag to display extended file permissions, sizes, timelines, and ownership tracking data. | `ls -l /etc` |
+| **`ls -ld [directory]`** | Isolates details related strictly to a specific directory node itself (`-d`) instead of mapping out its interior contents. | `ls -ld /data` |
+| **`cat [file]`** | *Concatenate*. Streams and displays the raw text contents of a targeted configuration file directly into the terminal interface. | `cat /etc/passwd` |
+| **`nano [file]`** | Initializes an inline text editor matrix to modify internal configuration flat-files. | `nano /etc/hostname` |
+| **`[utility]ctl`** | Automation tool suites (binaries ending in `ctl`) used to execute hardware, system daemon, or runtime status alterations. | `hostnamectl` |
+| **`mkdir [dir1] [dir2]`** | Instantiates multiple standalone directories simultaneously across specified absolute or relative pathways using space separation. | `mkdir /data abc /Linux /ccna wxyz` |
+| **`touch [files]`** | Programmatically creates blank file stubs instantly or updates the metadata modification timestamps on existing nodes. | `touch myfile Lahore test` |
+| **`cp [source] [dest]`** | Copies and pastes an asset. Automatically handles programmatic target renaming if the destination path string is unique. | `cp /etc/DIR1/file1 /etc/DIR2/file3` |
+| **`mv [source] [dest]`** | Executes a cut-and-paste action by migrating path addresses. Also acts as an absolute file renaming facility. | Moving configuration payloads |
+| **`rm [file]`** | Removes files completely by stripping their pointer entries from the active system reference grids. | `rm /etc/DIR1/file4` |
+| **`tree [directory]`** | Formats and displays the localized asset distribution layout in an easy-to-read tree layout map. | `tree /etc/DIR1 /etc/DIR2` |
+| **`vi [file]`** | Standard screen-oriented visual text parser deploying distinct command-driven execution environments. | `vi /etc/DIR2/file3` |
+| **`Shift + I`** | *(Inside vi)* Command instruction sequence used to transition from command mode into insert mode at the start of the current line. | Initializing document data input |
+| **`Escape`** | *(Inside vi)* Resets operational state back to Command Mode to exit insert mode text typing. | Halting file text writing loops |
+| **`:wq`** | *(Inside vi Command Line)* Core atomic terminal instruction to **Write** active data alterations down to persistent blocks and **Quit** back to shell. | Finalizing asset preservation loops |
 
 ---
 

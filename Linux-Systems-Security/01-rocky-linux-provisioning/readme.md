@@ -110,5 +110,63 @@ During this module, the system hostname was altered using two separate enterpris
 
 ---
 
+## 📂 Hands-on Case Study 2: Filesystem Navigation & Buffer Processing
+
+This objective documents nested path construction, validation verification through custom directories, file replication rules, and string creation via interactive modal editors.
+
+### 1. Hierarchical Directory Mapping
+To analyze structural tracking frameworks, multiple target directories (`DIR1` and `DIR2`) were created, populated with reference files, and audited using the system `tree` utility.
+
+```bash
+tree /etc/DIR1 /etc/DIR2
+```
+
+![Linux Filesystem Tree Topology Layout](image_AqKcPL.png)
+*Figure 4: Terminal console workspace confirming directory structures, verification file parameters, file deletion, and direct input modifications using vi.*
+
+```text
+/etc/DIR1
+└── file1
+/etc/DIR2
+├── file2
+└── file3
+
+2 directories, 3 files
+```
+
+### 2. Operational Transit Scenarios
+*   **File Transfer Validation (`cp`):** Cloned `/etc/DIR1/file1` out into `/etc/DIR2` while simultaneously appending a custom identifier tag, outputting as `file3`.
+    ```bash
+    cp /etc/DIR1/file1 /etc/DIR2/file3
+    ```
+*   **Staging Isolation and Removal (`touch` / `rm`):** Anchored a temporary security tracking file `file4` within `DIR1` and subsequently cleared it to verify proper node destruction capabilities:
+    ```bash
+    touch /etc/DIR1/file4
+    rm /etc/DIR1/file4
+    ```
+
+### 3. Text Editing Modifications via `vi`
+To update configurations or append file parameters within production text areas, the interactive model framework of `vi` was deployed:
+```bash
+vi /etc/DIR2/file3
+```
+
+#### 🔄 Modal State Execution Lifecycle
+[Command Mode] ──( Shift + I )──> [Insert Mode (Write: "HELLO CORVIT")]
+▲                                       │
+└───────────( Escape Key )──────────────┘
+│
+( Input: :wq )
+▼
+[Save Data & Quit to Shell]
+
+1.  **Command Mode Initial Entry:** Initializing the file structure positions the terminal buffer within command interception constraints.
+2.  **Insert Mode Transition:** Issued `Shift + I` to alter execution context, dropping the writing focus line directly to the beginning of the file.
+3.  **Data Payload Entry:** Authored the verification tracking string: `"HELLO CORVIT"`.
+4.  **Escape Protocol:** Clicked the `Escape` key to stop the editing write loop and return to baseline command listening.
+5.  **Persistent Storage Commit:** Input the combined command sequence `:wq` to commit changes down to disk blocks and safely terminate the runtime screen space.
+
+---
+
 ## 🛡️ Portfolio Alignment Summary
 This lab satisfies the expanded operational baseline for **Track 02 (Linux & Systems Security)**. By establishing a hardened Host-Only virtualization anchor (`Linux-Server-Corvit`) and proving control over path structures and configurations, future engineering labs regarding user auditing, account lockdowns, and services can execute safely.

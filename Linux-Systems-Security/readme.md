@@ -13,8 +13,7 @@ Establishes the foundational command-line footprint, unified filesystem navigati
 
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
-| **`Lab 01`** | [Secure Hypervisor Provisioning & Baseline Navigation](./01-rocky-linux-provisioning/) | Rocky Linux deployment, VMware VMnet1 Host-Only configurations (`Linux-Server-Corvit`), structural shell prompt parsing (`PS1`), identity evaluation (`whoami`, `su`), Absolute vs. Relative pathing mechanics, impact assessment of critical directories (`/etc`, `/usr`), user/password identity anchors (`/etc/passwd`, `/etc/shadow`), and system hostname manipulation using `hostnamectl` and `nano`. | ✅ Deployed |
-
+| **`Lab 01`** | [Secure Hypervisor Provisioning & Baseline Navigation](./01-rocky-linux-provisioning/) | Rocky Linux deployment, VMware VMnet1 Host-Only configurations (`Linux-Server-Corvit`), structural shell prompt parsing (`PS1`), identity evaluation (`whoami`, `su`), Absolute vs. Relative pathing mechanics, impact assessment of critical directories (`/etc`, `/usr`), user/password identity anchors (`/etc/passwd`, `/etc/shadow`), programmatically modifying system hostnames, bulk node allocation arrays (`mkdir`, `touch`), metadata directory auditing (`ls -ld`), file migration mechanics (`cp`, `mv`, `rm`), tree topology visualization mapping (`tree`), and visual buffer state adjustments using modal editing constraints (`vi`, `Shift + I`, `:wq`). | ✅ Deployed |
 
 ---
 
@@ -22,6 +21,6 @@ Establishes the foundational command-line footprint, unified filesystem navigati
 *   **Operating Systems:** Rocky Linux (RHEL Downstream Architecture)
 *   **Hypervisors & Infrastructure Integration:** VMware Workstation Pro, Virtual Network Editor (`VMnet` Host-Only adapters)
 *   **Security Mechanisms:** Shell Privilege Segregation (`#` vs `$`), Directory Access Masking, Enterprise Unified Filesystem Layouts (`/`, `/root`, `/etc`)
-
----
-[⬅️ Return to Main Portfolio Repository Window](../README.md)
+*   **Text Buffers & File Node Manipulation:** Visual modal editing tools (`vi`), raw file streams (`cat`), batch directory structures (`mkdir`), allocation markers (`touch`).
+*   **Infrastructure Layout Verification:** Nested filesystem structural mappings (`tree`), directory configuration metadata auditing (`ls -ld`).
+*   **Data Transit Operators:** Node payload replication (`cp`), filesystem tracking pointer migrations (`mv`), reference node deletion mechanisms (`rm`).

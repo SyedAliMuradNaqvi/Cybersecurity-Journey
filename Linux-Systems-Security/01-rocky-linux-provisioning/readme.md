@@ -1,7 +1,7 @@
 # Lab 01: Secure Hypervisor Provisioning & Baseline Linux Navigation
 
 ## 📝 Lab Overview
-This laboratory documents the initial provisioning, network isolation, structural navigation, and core filesystem administration boundaries for enterprise Linux engineering. Using **Rocky Linux** (a stable, enterprise-grade RHEL downstream distribution) hosted on **VMware Workstation Pro**, this exercise establishes a secure sandbox environment, details the conceptual anatomy of paths, maps critical directory dependencies, and executes verified hostname alterations using native CLI configuration tools and text editors.
+This laboratory documents the initial provisioning, network isolation, structural navigation, and core filesystem administration boundaries for enterprise Linux engineering. Using **Rocky Linux** (a stable, enterprise-grade RHEL downstream distribution) hosted on **VMware Workstation Pro**, this exercise establishes a secure sandbox environment, details the conceptual anatomy of paths, maps critical directory dependencies, and executes verified hostname alterations alongside advanced directory structures and terminal text editing operations.
 
 ---
 
@@ -65,50 +65,56 @@ RHCSA proficiency requires an explicit understanding of file targeting paths and
 *   **User Workspaces:** Compared to the core system structures, individual user files represent local execution assets; their removal does not result in systemic core operating failure.
 
 ### Core Security Identity Files
-*   **`/etc/passwd` (User Information Ledger):** A universally readable system configuration file containing essential account metrics, including user IDs, group identifiers, home folder paths, and the default execution shell shell.
+*   **`/etc/passwd` (User Information Ledger):** A universally readable system configuration file containing essential account metrics, including user IDs, group identifiers, home folder paths, and the default execution shell.
 *   **`/etc/shadow` (Cryptographic Password Vault):** A highly restricted system file accessible only by root. It contains the actual encrypted password strings (hashes) and account password expiration constraints.
 
 ---
 
 ## 🛠️ Verification & Command Execution Ledger
 
-The following foundational tools and options were utilized to explore path structures, read databases, and update the system hostname configuration:
+The following foundational tools and options were utilized to explore path structures, generate object files, read databases, and manipulate system parameters:
 
 | Command & Flags | Technical Purpose & Features | Applied Execution Context |
 | :--- | :--- | :--- |
 | **`man [command]`** | Reference tool used to check the system manual and documentation for any binary. | `man ls` |
-| **`-[flag]` / `--[option]`** | Modifiers added to primary commands to append extended properties or change outputs. | Tuning command output profiles |
-| **`ls -l`** | Enforces the **Long Listing Format** (`-l`) flag to display extended file permissions, sizes, and ownership. | `ls -l /etc` |
-| **`cat [file]`** | *Concatenate*. Streams and displays the raw text contents of a target file directly into the terminal window. | `cat /etc/passwd` |
-| **`nano [file]`** | Initializes the standard terminal visual text buffer to modify internal configuration configurations. | `nano /etc/hostname` |
-| **`[utility]ctl`** | System control software suites (binaries ending in `ctl`) used to make hardware or runtime changes via terminal automation. | `hostnamectl` |
+| **`-[flag]` / `--[option]`** | Modifiers appended to primary commands to expand operational capabilities. | Tuning command output profiles |
+| **`ls -ld [dir]`** | Evaluates long-listing attributes targeting the specific directory structure rather than its internal contents. | `ls -ld /etc` |
+| **`mkdir [paths]`** | *Make Directory*. Generates brand new directory nodes. Accepts multiple space-separated targets to spin up distinct structural buckets concurrently. | `mkdir /data abc /Linux /ccna wxyz` |
+| **`touch [files]`** | Generates empty file containers at target locations. Accepts multiple targets simultaneously. | `touch myfile Lahore test` |
+| **`cp [src] [dst]`** | *Copy*. Replicates an object file from a source location to a destination, optionally renaming the asset at the target endpoint. | `cp /etc/DIR1/file1 /etc/DIR2/file3` |
+| **``mv [src] [dst]`** | *Move*. Cuts an object file out of its source vector and pastes it into the destination path, acting as a native renaming mechanism. | Moving and renaming operational assets. |
+| **`rm [target]`** | *Remove*. Permanently deletes targeted files or objects from the file system storage layer. | `rm /etc/DIR1/file4` |
+| **`tree [dir]`** | Renders directories and internal components visually inside a clean, hierarchical tree layout string. | `tree /etc/DIR1 /etc/DIR2` |
+| **`cat [file]`** | *Concatenate*. Streams and displays the raw text contents of a target file directly into the terminal window. | `cat hostname` |
+| **`nano [file]`** | Initializes the standard terminal visual text buffer to modify internal configurations. | `nano hostname` |
+| **`vi [file]`** | Native visual mode text editor used to author, parse, and commit structural changes to text databases. | `vi /etc/DIR2/file3` |
+| **`[utility]ctl`** | System control software suites (binaries ending in `ctl`) used to execute configurations via automated terminal interfaces. | `hostnamectl` |
+
+### 📝 Text Manipulation Workspace Controls
+
+#### Visual Buffer Operations (`nano`)
+*   **`Ctrl + X`** — Halts execution loop and triggers exit sequence prompt to return to primary shell layout.
+*   *Note:* Refreshing active parameters modified inside text layers requires logging out the running user context and establishing a fresh login initialization.
+
+#### Native Mode Editing Operations (`vi`)
+*   **`Shift + I`** — Enforces the editor shell to jump to the beginning of the active line and engage **Insert Mode**, allowing manual data insertion.
+*   **`Esc`** — Terminates the active editing mode and drops the editor back into baseline Command Mode.
+*   **`:wq`** — Writes out active session modifications to disk memory storage layer and safely quits the editor framework (`Write and Quit`).
 
 ---
 
-## 🔧 Hands-on Case Study: Enterprise Hostname Modification
+## 🔧 Hands-on Case Studies
 
+### 1. Enterprise Hostname Modification
 During this module, the system hostname was altered using two separate enterprise methodologies to observe how values refresh inside the system configurations.
+*   **Methodology A:** Navigated to `/etc` and executed `hostnamectl hostname L1`, verifying parameter registration via `cat hostname`.
+*   **Methodology B:** Altered the underlying text database directly by running `nano /etc/hostname`, writing out the string value `L2`, and verifying changes upon a fresh terminal shell initialization.
 
-### Methodology A: Automated Binary Abstraction (`hostnamectl`)
-1. Navigated to the configuration plane: `cd /etc`
-2. Executed a targeted control modification to adjust the machine identifier name to `L1`:
-   ```bash
-   hostnamectl hostname L1
-   ```
-3. Verified immediate parameter registration via path concatenation: `cat hostname`
-
-### Methodology B: Direct Text Buffer Manipulation (`nano`)
-1. Checked active configurations using an absolute pathway targeting the text database: `nano /etc/hostname`
-2. Erased the previous entry string, typed out the updated value asset `L2`, and executed an exit write-out command (`Ctrl + X`).
-3. Running a manual log-out and log-in session verified that modifications updated the shell environment completely.
+### 2. Structural File & Directory Engineering
+To demonstrate complete proficiency over path construction and standard file operations, a multi-stage structural deployment was executed within the `/etc` space:
+1.  **Hierarchical Verification:** Rendered the directory trees of `DIR1` and `DIR2` to verify structural alignments (`2 directories, 3 files`).
+2.  **Object Duplication:** Copied the asset file from `DIR1/file1` over to `DIR2/file3` using explicit absolute pathways.
+3.  **Transient File Creation & Purge:** Provisioned a transient object container via `touch /etc/DIR1/file4` and immediately verified system purge mechanics by running `rm /etc/DIR1/file4`.
+4.  **Terminal Database Customization:** Opened the target file matrix using the native visual interface editor (`vi /etc/DIR2/file3`), engaged insert mode primitives to append the text value string `"HELLO CORVIT"`, and committed changes back to storage via command controls (`:wq`).
 
 ![Rocky Linux Terminal Shell Prompt Verification Console](rocky-linux-root-terminal-verification.png)
-*Figure 2: Active console terminal window verifying automated parsing of user string context, host identifier, and administrative '#' hash privilege state boundaries.*
-
-![Rocky Linux Hostname Customization Interface Verification](rocky-linux-hostname-modification.png)
-*Figure 3: Active configuration workspace recording hostname adjustment validation strings via automated system controls (`hostnamectl`) paired with visual system text buffer operations.*
-
----
-
-## 🛡️ Portfolio Alignment Summary
-This lab satisfies the expanded operational baseline for **Track 02 (Linux & Systems Security)**. By establishing a hardened Host-Only virtualization anchor (`Linux-Server-Corvit`) and proving control over path structures and configurations, future engineering labs regarding user auditing, account lockdowns, and services can execute safely.

@@ -176,8 +176,3 @@ vi /etc/DIR2/file3
 3.  **Data Payload Entry:** Authored the verification tracking string: `"HELLO CORVIT"`.
 4.  **Escape Protocol:** Clicked the `Escape` key to stop the editing write loop and return to baseline command listening.
 5.  **Persistent Storage Commit:** Input the combined command sequence `:wq` to commit changes down to disk blocks and safely terminate the runtime screen space.
-
----
-
-## 🛡️ Portfolio Alignment Summary
-This lab satisfies the expanded operational baseline for **Track 02 (Linux & Systems Security)**. By establishing a hardened Host-Only virtualization anchor (`Linux-Server-Corvit`) and proving control over path structures and configurations, future engineering labs regarding user auditing, account lockdowns, and services can execute safely.

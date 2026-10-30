@@ -121,7 +121,7 @@ To analyze structural tracking frameworks, multiple target directories (`DIR1` a
 tree /etc/DIR1 /etc/DIR2
 ```
 
-![Linux Filesystem Tree Topology Layout](image_AqKcPL.png)
+![Linux Filesystem Tree Topology Layout](rocky-linux-filesystem-engineering.png)
 *Figure 4: Terminal console workspace confirming directory structures, verification file parameters, file deletion, and direct input modifications using vi.*
 
 ```text

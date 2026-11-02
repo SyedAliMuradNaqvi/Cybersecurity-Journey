@@ -251,3 +251,75 @@ ls -al                # see hidden files and directories in long listing format
 | **`head`** | Shows the first ten lines of the file |
 | **`tail`** | Shows the last ten lines of the file |
 | **`nl`** | Shows lines with sequence numbers |
+
+---
+
+## 🧪 Hands-on Case Study 3: Recursive Operations, Hidden Nodes & File Inspection
+
+This objective practices recursive copy, hidden nodes, nested directories, brace expansion, wildcards, and file reading commands inside a safe scratch directory (`~/practice`).
+
+### 1. Nested Directories & Hierarchy
+```bash
+mkdir ~/practice
+cd ~/practice
+mkdir -p a/b/c/d/e
+ls -R
+```
+*   **Verification:** `ls -R` shows `a` containing `b`, `c`, `d`, and `e` in sequence.
+
+### 2. Brace Expansion Batch Generation
+```bash
+mkdir dir
+mkdir dir/{1..10}
+touch dir/{a..h}
+ls dir
+```
+*   **Verification:** `dir` contains 10 directories (`1` to `10`) and 8 files (`a` to `h`).
+
+![Rocky Linux Nested Directories and Brace Expansion Verification](rocky-linux-nested-brace-expansion.png)
+*Figure 5: Terminal console workspace verifying nested directory allocation via `mkdir -p`, recursive hierarchy output via `ls -R`, and batch node generation using brace expansion.*
+
+### 3. Hidden Nodes
+```bash
+mkdir .secretdir
+touch .secretfile
+ls
+ls -a
+ls -al
+```
+*   **Verification:** `ls` hides both nodes, while `ls -a` and `ls -al` reveal them.
+
+![Rocky Linux Hidden Nodes Enumeration](rocky-linux-hidden-nodes.png)
+*Figure 6: Terminal console comparing standard `ls` output against `ls -a` and `ls -al`, revealing hidden directory and file nodes.*
+
+### 4. Recursive Copy & Local Location Utility
+```bash
+mkdir backup backup2
+cp -r dir backup
+cp -r dir/* backup2
+cp .secretfile .
+```
+*   **Verification:** `backup/dir` holds a full copy of `dir`, while `backup2` holds its contents directly.
+*   **Note:** Copying a directory without `-r` returns an error.
+
+### 5. Wildcard Extraction
+```bash
+mkdir confs
+cp /etc/*.conf confs
+ls confs
+```
+*   **Verification:** Only files ending in `.conf` appear in `confs`.
+
+![Rocky Linux Recursive Copy and Wildcard Extraction](rocky-linux-recursive-copy-wildcard.png)
+*Figure 7: Terminal console confirming recursive replication via `cp -r` and wildcard extraction of `.conf` files into the `confs` directory.*
+
+### 6. Reading File Contents
+```bash
+cd ~/practice/confs
+cat passwd
+more passwd
+head passwd
+tail passwd
+nl passwd
+```
+*   **Verification:** `cat` shows the full file, `more` pages it, `head` and `tail` show ten lines each, and `nl` numbers the lines.

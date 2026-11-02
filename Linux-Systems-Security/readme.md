@@ -1,4 +1,4 @@
-# 🐧 Track 02: Linux & Systems Security
+# 🐧 Linux & Systems Security Track
 
 Welcome to the Systems Security track of my engineering portfolio. This module documents my engineering knowledge regarding enterprise-grade Linux distributions, operating system security baselines, and access control models.
 

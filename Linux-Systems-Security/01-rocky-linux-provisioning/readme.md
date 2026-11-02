@@ -93,6 +93,25 @@ The following foundational tools, configurations, and functional syntax paramete
 | **`Shift + I`** | *(Inside vi)* Command instruction sequence used to transition from command mode into insert mode at the start of the current line. | Initializing document data input |
 | **`Escape`** | *(Inside vi)* Resets operational state back to Command Mode to exit insert mode text typing. | Halting file text writing loops |
 | **`:wq`** | *(Inside vi Command Line)* Core atomic terminal instruction to **Write** active data alterations down to persistent blocks and **Quit** back to shell. | Finalizing asset preservation loops |
+| **`cp -r [source] [dest]`** | Recursive replication. The `-r` switch is compulsory whenever directories are copied. | `cp -r /dir/* [destination]` |
+| **`cp [source] .`** | Copies an asset into the current working location using the `.` local-location utility. | `cp source .` |
+| **`rm -r [directory]`** | Removes a non-empty directory recursively, prompting for confirmation on each contained file. | Non-empty directory deletion |
+| **`rm -rf [directory]`** | Forcefully and recursively purges an entire directory tree without prompting for each contained file. | Silent bulk directory purge |
+| **`rm -rf *`** | Wildcard (`*`) variant that deletes everything in the current location. | Wildcard mass deletion |
+| **`mkdir .[directory]`** | Provisions a hidden directory by prefixing the node name with a dot. | Hidden directory provisioning |
+| **`touch .[file]`** | Provisions a hidden file by prefixing the node name with a dot. | Hidden file provisioning |
+| **`ls -a`** | Reveals hidden files and directories within a listing. | Hidden node enumeration |
+| **`ls -al`** | Reveals hidden files and directories in the long listing format. | Hidden node metadata auditing |
+| **`mkdir -p [a/b/c/d/e]`** | Allocates nested directories inside directories in a single command. | `mkdir -p a/b/c/d/e` |
+| **`ls -R`** | Recursively outputs parent-child directory relationships. | Hierarchy relationship listing |
+| **`mkdir /dir/{1..10}`** | Brace expansion that creates ten numbered directories at once. | `mkdir /dir/{1..10}` |
+| **`touch /dir/{a..h}`** | Brace expansion that creates files named `a` through `h` at once. | `touch /dir/{a..h}` |
+| **`cp -r /dir/* [destination]`** | Wildcard replication of everything inside a directory to a destination. | `cp -r /dir/* [destination]` |
+| **`cp -r /etc/*.conf [destination]`** | Wildcard extraction of every file with the `.conf` extension from a directory to a destination. | `cp -r /etc/*.conf [destination]` |
+| **`more [file]`** | Displays file contents in a page-by-page view. | Paged file inspection |
+| **`head [file]`** | Displays the first ten lines of a file. | First-ten-lines inspection |
+| **`tail [file]`** | Displays the last ten lines of a file. | Last-ten-lines inspection |
+| **`nl [file]`** | Displays file contents with sequence-numbered lines. | Numbered line inspection |
 
 ---
 
@@ -103,9 +122,9 @@ During this module, the system hostname was altered using two separate enterpris
 ### Methodology A: Automated Binary Abstraction (`hostnamectl`)
 1. Navigated to the configuration plane: `cd /etc`
 2. Executed a targeted control modification to adjust the machine identifier name to `L1`:
-   ```bash
+```bash
    hostnamectl hostname L1
-   ```
+```
 3. Verified immediate parameter registration via path concatenation: `cat hostname`
 
 ### Methodology B: Direct Text Buffer Manipulation (`nano`)
@@ -147,14 +166,14 @@ tree /etc/DIR1 /etc/DIR2
 
 ### 2. Operational Transit Scenarios
 *   **File Transfer Validation (`cp`):** Cloned `/etc/DIR1/file1` out into `/etc/DIR2` while simultaneously appending a custom identifier tag, outputting as `file3`.
-    ```bash
+```bash
     cp /etc/DIR1/file1 /etc/DIR2/file3
-    ```
+```
 *   **Staging Isolation and Removal (`touch` / `rm`):** Anchored a temporary security tracking file `file4` within `DIR1` and subsequently cleared it to verify proper node destruction capabilities:
-    ```bash
+```bash
     touch /etc/DIR1/file4
     rm /etc/DIR1/file4
-    ```
+```
 
 ### 3. Text Editing Modifications via `vi`
 To update configurations or append file parameters within production text areas, the interactive model framework of `vi` was deployed:
@@ -176,3 +195,59 @@ vi /etc/DIR2/file3
 3.  **Data Payload Entry:** Authored the verification tracking string: `"HELLO CORVIT"`.
 4.  **Escape Protocol:** Clicked the `Escape` key to stop the editing write loop and return to baseline command listening.
 5.  **Persistent Storage Commit:** Input the combined command sequence `:wq` to commit changes down to disk blocks and safely terminate the runtime screen space.
+
+---
+
+## 🗂️ Lecture Notes 3: Recursive Directory Operations, Hidden Nodes & File Content Inspection
+
+This objective documents recursive directory replication and deletion, hidden node provisioning, nested parent-child allocation, brace expansion batch generation, wildcard extraction, and the core utilities used to read file contents.
+
+### 1. Creating, Deleting & Copying Directories
+*   **Recursive Replication (`cp -r`):** The `-r` switch is compulsory when copying directories.
+```bash
+    cp -r [source] [destination]
+```
+*   **Local Location Utility (`.`):** The dot represents the current working location and can be used as a destination.
+```bash
+    cp [source] .
+```
+*   **Non-Empty Directory Deletion (`rm -r`):** Removes a non-empty directory recursively and asks for confirmation on each contained file.
+*   **Forced Recursive Deletion (`rm -rf`):** Deletes the entire directory forcefully and recursively without asking about each file inside it.
+```bash
+    rm -rf [directory]
+```
+*   **Wildcard Mass Deletion (`rm -rf *`):** The `*` wildcard targets everything in the current location.
+```bash
+    rm -rf *
+```
+
+### 2. Hidden Directories & Files
+```bash
+mkdir .[directory]    # make a hidden directory
+touch .[file]         # make a hidden file
+ls -a                 # see hidden files and directories
+ls -al                # see hidden files and directories in long listing format
+```
+
+### 3. Parental Relationships & Batch Generation
+*   **Nested Allocation (`mkdir -p`):** Creates directories inside directories in a single command.
+*   **Hierarchy Output (`ls -R`):** Outputs parent-child directory relationships.
+*   **Brace Expansion:** Generates sequences of directories or files in one command.
+*   **Wildcard Replication (`cp -r`):** Copies everything in a directory, or only files matching an extension, to a destination.
+```bash
+    mkdir -p a/b/c/d/e
+    ls -R
+    mkdir /dir/{1..10}                  # make 10 directories
+    touch /dir/{a..h}                   # make files from a to h
+    cp -r /dir/* [destination]          # copy everything in a directory to destination
+    cp -r /etc/*.conf [destination]     # copy all .conf files in a directory to destination
+```
+
+### 4. Commands to Read Contents of a File
+| Command | Output Behavior |
+| :--- | :--- |
+| **`cat`** | Detail view of the full file |
+| **`more`** | Page-by-page view |
+| **`head`** | Shows the first ten lines of the file |
+| **`tail`** | Shows the last ten lines of the file |
+| **`nl`** | Shows lines with sequence numbers |

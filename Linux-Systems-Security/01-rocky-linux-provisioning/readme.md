@@ -112,6 +112,10 @@ The following foundational tools, configurations, and functional syntax paramete
 | **`head [file]`** | Displays the first ten lines of a file. | First-ten-lines inspection |
 | **`tail [file]`** | Displays the last ten lines of a file. | Last-ten-lines inspection |
 | **`nl [file]`** | Displays file contents with sequence-numbered lines. | Numbered line inspection |
+| **`grep "[pattern]" [file]`** | Searches a file and displays the pattern matches found inside it. | `grep "tcp" passwd` |
+| **`wc [file]`** | Counts the lines, words, and bytes of a file, displayed in that order. | `wc passwd` |
+| **`wc -m [file]`** | Counts the characters in a file. | `wc -m passwd` |
+| **`wc -c [file]`** | Counts the bytes in a file. | `wc -c passwd` |
 
 ---
 
@@ -267,3 +271,21 @@ tail passwd
 nl passwd
 ```
 *   **Verification:** `cat` shows the full file, `more` pages it, `head` and `tail` show ten lines each, and `nl` numbers the lines.
+
+### 7. Pattern Search & Content Counting
+```bash
+mkdir ~/PRACTICE
+cd ~/PRACTICE
+cp /etc/passwd .
+grep "tcp" passwd
+wc passwd
+wc -m passwd
+wc -c passwd
+```
+*   **Verification:** `grep` displays the matching line containing the pattern, `wc` prints the line, word, and byte counts, while `wc -m` and `wc -c` return the character and byte counts of the file.
+*   **Note:** `PRACTICE` is a separate directory from `practice`, since Linux paths are case-sensitive.
+
+![Rocky Linux Pattern Search and Content Counting](rocky-linux-grep-wc-inspection.png)
+*Figure 8: Terminal console demonstrating pattern matching via `grep` and content measurement via `wc`, `wc -m`, and `wc -c` inside the `PRACTICE` directory.*
+![Rocky Linux Pattern Search and Content Counting](rocky-linux-grep-wc-inspection.png)
+*Figure 8: Terminal console demonstrating pattern matching via `grep` and content measurement via `wc`, `wc -m`, and `wc -c`.*

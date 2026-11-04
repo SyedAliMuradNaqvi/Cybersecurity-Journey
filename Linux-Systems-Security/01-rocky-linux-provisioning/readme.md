@@ -74,6 +74,17 @@ RHCSA proficiency requires an explicit understanding of file targeting paths and
 
 The following foundational tools, configurations, and functional syntax parameters were deployed to construct filesystem hierarchies, audit directory metadata, manage assets, and modify flat-file text buffers:
 
+### 🧭 Navigation, Identity & Terminal Utilities
+| Command & Flags | Technical Purpose & Features | Applied Execution Context |
+| :--- | :--- | :--- |
+| **`pwd`** | Prints the absolute path of the current working directory. | `pwd` |
+| **`cd [path]`** | Changes the working directory using absolute or relative pathways. | `cd /etc` |
+| **`ls [directory]`** | Lists the contents of a directory. | `ls /etc` |
+| **`whoami`** | Displays the identity of the currently authenticated user. | `whoami` |
+| **`su [user]`** | Switches the shell to another user identity, such as moving between `root` and `ali`. | Identity switching |
+| **`clear`** | Clears the terminal screen of previous output. | `clear` |
+| **`echo [text]`** | Prints the given text to the terminal. | `echo Hello` |
+
 ### 📖 Reference & Directory Metadata
 | Command & Flags | Technical Purpose & Features | Applied Execution Context |
 | :--- | :--- | :--- |

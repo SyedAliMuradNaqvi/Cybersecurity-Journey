@@ -13,8 +13,8 @@ To ensure defensive isolation from the host machine and external network planes,
 *   **Host-Only Isolation Plane:** `VMnet1` 
 *   **Virtual Network Name:** `Linux-Server-Corvit`
 *   **Access Credentials Deployment (Development Only):**
-    *   **Root Administrator:** `root` (Password: `a` — *Dev environment bypass; strictly prohibited in production environments*).
-    *   **Standard Local User:** `ali` (Password: `a`).
+    *   **Root Administrator:** `root` (Trivial lab-only password — *Dev environment bypass; strictly prohibited in production environments*).
+    *   **Standard Local User:** `ali` (Trivial lab-only password).
 
 ![VMware Hardware Settings Configuration Portfolio Window](rocky-linux-network-topology.png)
 *Figure 1: VMware Workstation Pro hardware runtime alignment displaying dual interface mappings featuring NAT and isolated Custom VMnet1 Host-Only configurations.*
@@ -74,48 +74,52 @@ RHCSA proficiency requires an explicit understanding of file targeting paths and
 
 The following foundational tools, configurations, and functional syntax parameters were deployed to construct filesystem hierarchies, audit directory metadata, manage assets, and modify flat-file text buffers:
 
+### 📖 Reference & Directory Metadata
 | Command & Flags | Technical Purpose & Features | Applied Execution Context |
 | :--- | :--- | :--- |
 | **`man [command]`** | Reference tool used to check the core system manual and parameter documentation for any binary. | `man ls` |
 | **`-[flag]`** | Structural options added directly to primary commands to append extended operational features. | Tuning command behavior profiles |
-| **`ls -l`** | Enforces the **Long Listing Format** (`-l`) flag to display extended file permissions, sizes, timelines, and ownership tracking data. | `ls -l /etc` |
-| **`ls -ld [directory]`** | Isolates details related strictly to a specific directory node itself (`-d`) instead of mapping out its interior contents. | `ls -ld /data` |
-| **`cat [file]`** | *Concatenate*. Streams and displays the raw text contents of a targeted configuration file directly into the terminal interface. | `cat /etc/passwd` |
-| **`nano [file]`** | Initializes an inline text editor matrix to modify internal configuration flat-files. | `nano /etc/hostname` |
-| **`[utility]ctl`** | Automation tool suites (binaries ending in `ctl`) used to execute hardware, system daemon, or runtime status alterations. | `hostnamectl` |
+| **`ls -l` / `ls -ld [directory]`** | Enforces the **Long Listing Format** (`-l`) to display extended file permissions, sizes, timelines, and ownership tracking data, while `-d` isolates details of a specific directory node itself instead of mapping out its interior contents. | `ls -l /etc`, `ls -ld /data` |
+| **`ls -a` / `ls -al`** | Reveals hidden files and directories within a listing, with `-al` adding the long listing format. | Hidden node enumeration and metadata auditing |
+| **`ls -R`** | Recursively outputs parent-child directory relationships. | Hierarchy relationship listing |
+| **`tree [directory]`** | Formats and displays the localized asset distribution layout in an easy-to-read tree layout map. | `tree /etc/DIR1 /etc/DIR2` |
+
+### 🏗️ Node Creation & Allocation
+| Command & Flags | Technical Purpose & Features | Applied Execution Context |
+| :--- | :--- | :--- |
 | **`mkdir [dir1] [dir2]`** | Instantiates multiple standalone directories simultaneously across specified absolute or relative pathways using space separation. | `mkdir /data abc /Linux /ccna wxyz` |
+| **`mkdir -p [a/b/c/d/e]`** | Allocates nested directories inside directories in a single command. | `mkdir -p a/b/c/d/e` |
 | **`touch [files]`** | Programmatically creates blank file stubs instantly or updates the metadata modification timestamps on existing nodes. | `touch myfile Lahore test` |
+| **`mkdir .[directory]` / `touch .[file]`** | Provisions a hidden directory or file by prefixing the node name with a dot. | Hidden node provisioning |
+| **`mkdir /dir/{1..10}` / `touch /dir/{a..h}`** | Brace expansion that creates ten numbered directories, or files named `a` through `h`, at once. | `mkdir /dir/{1..10}`, `touch /dir/{a..h}` |
+
+### 🔄 Replication, Migration & Deletion
+| Command & Flags | Technical Purpose & Features | Applied Execution Context |
+| :--- | :--- | :--- |
 | **`cp [source] [dest]`** | Copies and pastes an asset. Automatically handles programmatic target renaming if the destination path string is unique. | `cp /etc/DIR1/file1 /etc/DIR2/file3` |
+| **`cp -r [source] [dest]`** | Recursive replication. The `-r` switch is compulsory whenever directories are copied, and combined with the `*` wildcard it replicates everything inside a directory. | `cp -r /dir/* [destination]` |
+| **`cp [source] .`** | Copies an asset into the current working location using the `.` local-location utility. | `cp source .` |
+| **`cp -r /etc/*.conf [destination]`** | Wildcard extraction of every file with the `.conf` extension from a directory to a destination. | `cp -r /etc/*.conf [destination]` |
 | **`mv [source] [dest]`** | Executes a cut-and-paste action by migrating path addresses. Also acts as an absolute file renaming facility. | Moving configuration payloads |
 | **`rm [file]`** | Removes files completely by stripping their pointer entries from the active system reference grids. | `rm /etc/DIR1/file4` |
-| **`tree [directory]`** | Formats and displays the localized asset distribution layout in an easy-to-read tree layout map. | `tree /etc/DIR1 /etc/DIR2` |
-| **`vi [file]`** | Standard screen-oriented visual text parser deploying distinct command-driven execution environments. | `vi /etc/DIR2/file3` |
-| **`Shift + I`** | *(Inside vi)* Command instruction sequence used to transition from command mode into insert mode at the start of the current line. | Initializing document data input |
-| **`Escape`** | *(Inside vi)* Resets operational state back to Command Mode to exit insert mode text typing. | Halting file text writing loops |
-| **`:wq`** | *(Inside vi Command Line)* Core atomic terminal instruction to **Write** active data alterations down to persistent blocks and **Quit** back to shell. | Finalizing asset preservation loops |
-| **`cp -r [source] [dest]`** | Recursive replication. The `-r` switch is compulsory whenever directories are copied. | `cp -r /dir/* [destination]` |
-| **`cp [source] .`** | Copies an asset into the current working location using the `.` local-location utility. | `cp source .` |
-| **`rm -r [directory]`** | Removes a non-empty directory recursively, prompting for confirmation on each contained file. | Non-empty directory deletion |
-| **`rm -rf [directory]`** | Forcefully and recursively purges an entire directory tree without prompting for each contained file. | Silent bulk directory purge |
+| **`rm -r` / `rm -rf [directory]`** | Removes a non-empty directory recursively, prompting for confirmation on each contained file, while the `-rf` variant forcefully purges the entire tree without prompting. | Non-empty directory deletion and silent bulk directory purge |
 | **`rm -rf *`** | Wildcard (`*`) variant that deletes everything in the current location. | Wildcard mass deletion |
-| **`mkdir .[directory]`** | Provisions a hidden directory by prefixing the node name with a dot. | Hidden directory provisioning |
-| **`touch .[file]`** | Provisions a hidden file by prefixing the node name with a dot. | Hidden file provisioning |
-| **`ls -a`** | Reveals hidden files and directories within a listing. | Hidden node enumeration |
-| **`ls -al`** | Reveals hidden files and directories in the long listing format. | Hidden node metadata auditing |
-| **`mkdir -p [a/b/c/d/e]`** | Allocates nested directories inside directories in a single command. | `mkdir -p a/b/c/d/e` |
-| **`ls -R`** | Recursively outputs parent-child directory relationships. | Hierarchy relationship listing |
-| **`mkdir /dir/{1..10}`** | Brace expansion that creates ten numbered directories at once. | `mkdir /dir/{1..10}` |
-| **`touch /dir/{a..h}`** | Brace expansion that creates files named `a` through `h` at once. | `touch /dir/{a..h}` |
-| **`cp -r /dir/* [destination]`** | Wildcard replication of everything inside a directory to a destination. | `cp -r /dir/* [destination]` |
-| **`cp -r /etc/*.conf [destination]`** | Wildcard extraction of every file with the `.conf` extension from a directory to a destination. | `cp -r /etc/*.conf [destination]` |
-| **`more [file]`** | Displays file contents in a page-by-page view. | Paged file inspection |
-| **`head [file]`** | Displays the first ten lines of a file. | First-ten-lines inspection |
-| **`tail [file]`** | Displays the last ten lines of a file. | Last-ten-lines inspection |
-| **`nl [file]`** | Displays file contents with sequence-numbered lines. | Numbered line inspection |
+
+### 🔎 Content Inspection & Counting
+| Command & Flags | Technical Purpose & Features | Applied Execution Context |
+| :--- | :--- | :--- |
+| **`cat [file]`** | *Concatenate*. Streams and displays the raw text contents of a targeted configuration file directly into the terminal interface. | `cat /etc/passwd` |
+| **`more` / `head` / `tail` / `nl [file]`** | Displays file contents page by page (`more`), the first ten lines (`head`), the last ten lines (`tail`), or with sequence-numbered lines (`nl`). | Paged, first-ten-lines, last-ten-lines, and numbered line inspection |
 | **`grep "[pattern]" [file]`** | Searches a file and displays the pattern matches found inside it. | `grep "tcp" passwd` |
-| **`wc [file]`** | Counts the lines, words, and bytes of a file, displayed in that order. | `wc passwd` |
-| **`wc -m [file]`** | Counts the characters in a file. | `wc -m passwd` |
-| **`wc -c [file]`** | Counts the bytes in a file. | `wc -c passwd` |
+| **`wc [file]`** | Counts the lines, words, and bytes of a file, displayed in that order. The `-m` flag counts characters and `-c` counts bytes. | `wc passwd`, `wc -m passwd`, `wc -c passwd` |
+
+### ✍️ Text Editors & Configuration Control
+| Command & Flags | Technical Purpose & Features | Applied Execution Context |
+| :--- | :--- | :--- |
+| **`nano [file]`** | Initializes an inline text editor matrix to modify internal configuration flat-files. | `nano /etc/hostname` |
+| **`[utility]ctl`** | Automation tool suites (binaries ending in `ctl`) used to execute hardware, system daemon, or runtime status alterations. | `hostnamectl` |
+| **`vi [file]`** | Standard screen-oriented visual text parser deploying distinct command-driven execution environments. | `vi /etc/DIR2/file3` |
+| **`Shift + I` / `Escape` / `:wq`** | *(Inside vi)* `Shift + I` transitions from command mode into insert mode at the start of the current line, `Escape` resets back to Command Mode, and `:wq` **Writes** active data alterations down to persistent blocks and **Quits** back to shell. | Initializing data input, halting writing loops, and finalizing asset preservation |
 
 ---
 

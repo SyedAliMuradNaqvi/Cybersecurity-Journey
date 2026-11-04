@@ -287,5 +287,3 @@ wc -c passwd
 
 ![Rocky Linux Pattern Search and Content Counting](rocky-linux-grep-wc-inspection.png)
 *Figure 8: Terminal console demonstrating pattern matching via `grep` and content measurement via `wc`, `wc -m`, and `wc -c` inside the `PRACTICE` directory.*
-![Rocky Linux Pattern Search and Content Counting](rocky-linux-grep-wc-inspection.png)
-*Figure 8: Terminal console demonstrating pattern matching via `grep` and content measurement via `wc`, `wc -m`, and `wc -c`.*

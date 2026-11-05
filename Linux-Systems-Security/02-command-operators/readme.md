@@ -84,7 +84,7 @@ ls
 *   **Case 1 (success):** `mkdir` succeeds, then `cd` with no argument returns to the home directory, where `ls` shows the new `dir1`.
 *   **Case 2 (failure):** `ls none` fails with "No such file or directory", but `cd /` still runs and `ls` lists the root directory.
 
-![Rocky Linux Command Separator Behavior](comand%20separator.png)
+![Rocky Linux Command Separator Behavior](command%20separator.png)
 *Figure 2: Terminal console comparing `;` after a successful command and after a failed command, confirming the second command runs in both cases.*
 
 ---

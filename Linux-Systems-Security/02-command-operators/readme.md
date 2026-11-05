@@ -66,7 +66,7 @@ cat log.txt
 *   **Verification:** `>` writes `HELLO CORVIT` into `log.txt`. `>>` adds `HELLO WORLD` beneath it, so the final `cat` shows both lines.
 *   **Note:** `PRACTICE` already exists from Lab 01, so `mkdir` reports that it exists and the redirection still works.
 
-![Rocky Linux Output and Append Redirection](output_redirect___append_redirect.png)
+![Rocky Linux Output and Append Redirection](output%20redirect%20%26%20append%20redirect.png)
 *Figure 1: Terminal console demonstrating output redirection via `>` creating `log.txt`, followed by append redirection via `>>` adding a second line to the same file.*
 
 ---
@@ -84,7 +84,7 @@ ls
 *   **Case 1 (success):** `mkdir` succeeds, then `cd` with no argument returns to the home directory, where `ls` shows the new `dir1`.
 *   **Case 2 (failure):** `ls none` fails with "No such file or directory", but `cd /` still runs and `ls` lists the root directory.
 
-![Rocky Linux Command Separator Behavior](comand_separator.png)
+![Rocky Linux Command Separator Behavior](comand%20separator.png)
 *Figure 2: Terminal console comparing `;` after a successful command and after a failed command, confirming the second command runs in both cases.*
 
 ---
@@ -120,7 +120,7 @@ cat backup1 || cat backup2
 *   **Case 2 (first fails):** after `backup1` is removed, `cat backup1` fails with "No such file or directory", so `cat backup2` runs and prints `hola`.
 *   **Note:** the `rm` confirmation prompt comes from the root shell's `rm -i` alias.
 
-![Rocky Linux Logical OR Backup Fallback](Logical_OR.png)
+![Rocky Linux Logical OR Backup Fallback](Logical%20OR.png)
 *Figure 4: Terminal console showing `||` skipping the second command when the first succeeds, and falling back to the backup file when the first fails.*
 
 ---
@@ -134,5 +134,5 @@ mkdir ALI && cd ALI && touch {1..10} && ls
 ```
 *   **Verification:** the directory is created, entered, and filled with ten files, and `ls` lists `1` to `10`. Each step ran only because the one before it succeeded.
 
-![Rocky Linux Logical AND Workflow Chain](Logical_AND.png)
+![Rocky Linux Logical AND Workflow Chain](Logical%20AND.png)
 *Figure 5: Terminal console chaining `mkdir`, `cd`, `touch`, and `ls` with `&&`, creating the `ALI` directory and ten files in a single conditional workflow.*

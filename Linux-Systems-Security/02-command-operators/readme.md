@@ -98,7 +98,7 @@ ls PRACTICE | grep "log"
 ls NONE | wc -c
 ```
 *   **Case 1 (success):** the file listing from `ls` becomes the input of `grep`, which displays only the `log.txt` line.
-*   **Case 2 (failure):** `ls NONE` fails and its error appears on screen, but `wc -c` still runs and counts `0` bytes of input.
+*   **Case 2 (failure):** `ls NONE` fails and its error appears on screen, but the pipe still runs `wc -c`, which counts `0` bytes because the failed command passed no output through. This confirms that `|` runs command 2 regardless of whether command 1 succeeds.
 
 ![Rocky Linux Pipe Behavior](pipe.png)
 *Figure 3: Terminal console demonstrating `ls` output filtered by `grep` through a pipe, and `wc -c` still running when the first command fails.*

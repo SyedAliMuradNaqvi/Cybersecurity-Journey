@@ -30,14 +30,9 @@ Establishes user identity types, group-based policy, login control, and permissi
 | **`Lab 03`** | [User Privilege Enforcement: Users, Groups & File Permissions](./03-user-privilege-enforcement/) | Root, regular, and system user types with UID ranges, identity verification (`id`, `echo $SHELL`), password management (`passwd`), account lifecycle and expiry policies (`useradd`, `usermod`, `chage`, `userdel`), primary and secondary group membership (`groupadd`, `-g`, `-G`), `/etc/passwd` record structure, login shell blocking (`nologin`), and permission enforcement across user, group, and other levels (`chmod`, `ls -ld`), validated through success and denial comparisons. | ✅ Deployed |
 
 ## 🛠️ Track Technical Toolkit
-*   **Operating Systems:** Rocky Linux (RHEL Downstream Architecture)
-*   **Hypervisors & Infrastructure Integration:** VMware Workstation Pro, Virtual Network Editor (`VMnet` Host-Only adapters)
-*   **Security Mechanisms:** Shell Privilege Segregation (`#` vs `$`), Directory Access Masking, Enterprise Unified Filesystem Layouts (`/`, `/root`, `/etc`)
-*   **Text Buffers & File Node Manipulation:** Visual modal editing tools (`vi`), raw file streams (`cat`), batch directory structures (`mkdir`), allocation markers (`touch`).
-*   **Infrastructure Layout Verification:** Nested filesystem structural mappings (`tree`), directory configuration metadata auditing (`ls -ld`).
-*   **Data Transit Operators:** Node payload replication (`cp`), filesystem tracking pointer migrations (`mv`), reference node deletion mechanisms (`rm`).
-*   **Hidden Node & Parent-Child Hierarchy Operations:** Hidden directory and file provisioning (`mkdir .dir`, `touch .file`), hidden node enumeration (`ls -a`, `ls -al`), nested directory chain allocation (`mkdir -p`), recursive hierarchy listing (`ls -R`), brace expansion batch generation (`{1..10}`, `{a..h}`).
-*   **Recursive & Wildcard Data Operators:** Recursive replication (`cp -r`), recursive and forced purging (`rm -r`, `rm -rf`), wildcard mass operations (`*`, `*.conf`), local location anchor (`.`).
-*   **File Content Stream Readers:** Full detail view (`cat`), page-by-page view (`more`), first ten lines (`head`), last ten lines (`tail`), sequence-numbered lines (`nl`), pattern matching (`grep`), line, word, byte, and character counting (`wc`, `wc -m`, `wc -c`).
-*   **Command Operators & Flow Control:** Output redirect (`>`), append redirect (`>>`), command separator (`;`), pipe (`|`), logical OR (`||`), logical AND (`&&`).
-*   **User, Group & Permission Controls:** Identity verification (`id`), password management (`passwd`), account lifecycle and aging (`useradd`, `usermod`, `chage`, `userdel`), group administration (`groupadd`, `groupmod`, `groupdel`), login shell control (`/sbin/nologin`), permission modification (`chmod`, `ls -ld`).
+*   **Platform:** Rocky Linux (RHEL downstream), VMware Workstation Pro, host-only network isolation (`VMnet1`)
+*   **Filesystem & Navigation:** Unified filesystem layout (`/`, `/root`, `/etc`), `pwd`, `cd`, `ls`, `tree`, hidden files, directory metadata auditing (`ls -ld`)
+*   **File & Directory Operations:** `mkdir`, `touch`, `cp`, `mv`, `rm`, recursive operations, wildcards, brace expansion
+*   **Text Editing, Inspection & Configuration:** `vi`, `nano`, `hostnamectl`, `cat`, `more`, `head`, `tail`, `nl`, `grep`, `wc`
+*   **Command Operators:** Output and append redirection (`>`, `>>`), command separator (`;`), pipe (`|`), logical OR (`||`), logical AND (`&&`)
+*   **Identity & Access Control:** Privilege levels (`#` vs `$`), `id`, `passwd`, `useradd`, `usermod`, `userdel`, `chage`, `groupadd`, login shell control (`nologin`), `chmod`

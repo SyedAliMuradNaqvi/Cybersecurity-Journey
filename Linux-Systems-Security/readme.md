@@ -21,6 +21,13 @@ Establishes output redirection, command chaining, and conditional workflow contr
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
 | **`Lab 02`** | [Command Operators, Redirection & Workflow Control](./02-command-operators/) | Output redirection (`>`), append redirection (`>>`), command separator behavior (`;`), pipe-based text stream chaining (`\|`), logical OR backup fallbacks (`\|\|`), and logical AND conditional workflow chaining (`&&`), validated through success and failure case comparisons. | ✅ Deployed |
+---
+### 🔐 User Privilege Enforcement
+Establishes user identity types, group-based policy, login control, and permission boundaries for standard users.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 03`** | [User Privilege Enforcement: Users, Groups & File Permissions](./03-user-privilege-enforcement/) | Root, regular, and system user types with UID ranges, identity verification (`id`, `echo $SHELL`), password management (`passwd`), account lifecycle and expiry policies (`useradd`, `usermod`, `chage`, `userdel`), primary and secondary group membership (`groupadd`, `-g`, `-G`), `/etc/passwd` record structure, login shell blocking (`nologin`), and permission enforcement across user, group, and other levels (`chmod`, `ls -ld`), validated through success and denial comparisons. | ✅ Deployed |
 
 ## 🛠️ Track Technical Toolkit
 *   **Operating Systems:** Rocky Linux (RHEL Downstream Architecture)
@@ -33,3 +40,4 @@ Establishes output redirection, command chaining, and conditional workflow contr
 *   **Recursive & Wildcard Data Operators:** Recursive replication (`cp -r`), recursive and forced purging (`rm -r`, `rm -rf`), wildcard mass operations (`*`, `*.conf`), local location anchor (`.`).
 *   **File Content Stream Readers:** Full detail view (`cat`), page-by-page view (`more`), first ten lines (`head`), last ten lines (`tail`), sequence-numbered lines (`nl`), pattern matching (`grep`), line, word, byte, and character counting (`wc`, `wc -m`, `wc -c`).
 *   **Command Operators & Flow Control:** Output redirect (`>`), append redirect (`>>`), command separator (`;`), pipe (`|`), logical OR (`||`), logical AND (`&&`).
+*   **User, Group & Permission Controls:** Identity verification (`id`), password management (`passwd`), account lifecycle and aging (`useradd`, `usermod`, `chage`, `userdel`), group administration (`groupadd`, `groupmod`, `groupdel`), login shell control (`/sbin/nologin`), permission modification (`chmod`, `ls -ld`).

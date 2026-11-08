@@ -10,10 +10,10 @@ This directory indexes my implementation files, conceptual summaries, and assign
 *   **Completed Deliverables:**
     *   [README.md](./00-accounts/README.md): Comprehensive security retrospective mapping AuthN/AuthZ boundaries, Dictionary and Brute-Force metrics, NIST standards, cellular infrastructure SIM exploits, social engineering dynamics, and platform controls (SSO, Passkeys, Vault architectures).
 
-### 💾 [Module 01: Securing Data](./01-data/)
+### 💾 [Module 01: Securing Data](./01-data/) ✅ Completed
 *   **Directory Location:** `./01-data/`
-*   **What to Put in This Module:**
-    *   `README.md`: Notes on the world of cryptography, encryption, and securing data at rest and in transit.
+*   **Completed Deliverables:**
+    *   [README.md](./01-data/README.md): Comprehensive cryptography retrospective mapping password hashing, salting, rainbow tables, symmetric and asymmetric encryption, Diffie-Hellman key exchange, digital signatures, passkeys, encryption in transit vs. end-to-end encryption, secure deletion, full-disk encryption, ransomware, and the quantum computing outlook.
 
 ### 🌐 [Module 02: Securing Networks](./02-networks/)
 *   **Directory Location:** `./02-networks/`

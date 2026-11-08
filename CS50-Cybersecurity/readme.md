@@ -15,23 +15,18 @@ This directory indexes my implementation files, conceptual summaries, and assign
 *   **Completed Deliverables:**
     *   [README.md](./01-data/README.md): Comprehensive cryptography retrospective mapping password hashing, salting, rainbow tables, symmetric and asymmetric encryption, Diffie-Hellman key exchange, digital signatures, passkeys, encryption in transit vs. end-to-end encryption, secure deletion, full-disk encryption, ransomware, and the quantum computing outlook.
 
-### 🌐 [Module 02: Securing Networks](./02-networks/)
-*   **Directory Location:** `./02-networks/`
+### 🖥️ [Module 02: Securing Systems](./02-systems/)
+*   **Directory Location:** `./02-systems/`
 *   **What to Put in This Module:**
-    *   `README.md`: Network infrastructure analysis tracking packet inspection via Chrome DevTools and plaintext leakage over insecure HTTP layers.
+    *   `README.md`: Network and system defense analysis tracking packet inspection via Chrome DevTools, plaintext leakage over insecure HTTP layers, Machine-in-the-Middle and session hijacking vectors, TLS certificate trust, VPN and port-level controls, plus risk assessment strategies utilizing the CIA Triad (Confidentiality, Integrity, Availability) and mapping Defense-In-Depth layers.
 
-### 🛡️ [Module 03: Defensive Security](./03-defensive/)
-*   **Directory Location:** `./03-defensive/`
-*   **What to Put in This Module:**
-    *   `README.md`: Risk assessment strategies utilizing the CIA Triad (Confidentiality, Integrity, Availability) and mapping Defense-In-Depth layers.
-
-### 💻 [Module 04: Securing Software](./04-software/)
-*   **Directory Location:** `./04-software/`
+### 💻 [Module 03: Securing Software](./03-software/)
+*   **Directory Location:** `./03-software/`
 *   **What to Put in This Module:**
     *   `README.md`: Software threat vectors, including input validation errors, Buffer Overflows, and SQL Injection (SQLi) entry mechanisms.
 
-### 🍪 [Module 05: Securing Privacy](./05-privacy/)
-*   **Directory Location:** `./05-privacy/`
+### 🍪 [Module 04: Preserving Privacy](./04-privacy/)
+*   **Directory Location:** `./04-privacy/`
 *   **What to Put in This Module:**
     *   `README.md`: Deep dive into tracking cookies, web browser session token handling, and anonymization limits.
 

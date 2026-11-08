@@ -52,7 +52,7 @@ Programmatic threat analysis, application layer parsing, and cryptographic imple
 | Module / Category | Lab / Assignment | Focus & Key Technologies |
 | :--- | :--- | :--- |
 | **🔐 Module 00: Accounts** | [Assignment 0](./CS50-Cybersecurity/00-accounts/) | Authentication Engineering, Brute-Force Math, MFA, Passkeys, NIST SP 800-63B ✅ |
-| **💾 Module 01: Data** | [Assignment 1](./CS50-Cybersecurity/01-data/) | Hashing (SHA-256), Salting, Asymmetric Key Pairs (RSA), Ransomware Forensics |
+| **💾 Module 01: Data** | [Assignment 1](./CS50-Cybersecurity/01-data/) | Hashing (SHA-256), Salting, Asymmetric Key Pairs (RSA), Ransomware Forensics ✅ |
 | **🌐 Module 02: Networks** | [Assignment 2](./CS50-Cybersecurity/02-networks/) | Packet Inspection, Chrome DevTools, HTTP vs. HTTPS Plaintext Analysis, Port Blocking |
 | **🛡️ Module 03: Defensive** | [Assignment 3](./CS50-Cybersecurity/03-defensive/) | CIA Triad Threat Matrices, Risk-Benefit Trade-offs, Defense-In-Depth |
 | **💻 Module 04: Software** | [Assignment 4](./CS50-Cybersecurity/04-software/) | Buffer Overflows, Input Validation, SQL Injection (SQLi), Parameterized Queries |

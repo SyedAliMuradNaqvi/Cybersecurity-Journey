@@ -265,25 +265,13 @@ chmod a+rwx /oracle
 touch /oracle/a
 setfacl -m u:ali:r-x /oracle
 setfacl -m g:it:--- /oracle
-su ali
-cd /oracle
-ls
-touch a
-su root
-su saad
-cd /oracle
-ls
-su root
 getfacl /oracle
 ```
-*   **Verification as `ali`:** `ls` works and lists `a`, but `touch a` fails with "Permission denied", since `ali` has read and execute but no write.
-*   **Verification as `saad`:** `saad` belongs to the `it` group, so both `cd /oracle` and `ls` fail with "Permission denied".
-*   **ACL Review:** `getfacl /oracle` lists `user:ali:r-x` and `group:it:---` next to the base entries, showing that the ACL entries override the open `rwx` permissions for those two targets.
+*   **Setup:** `saad` is placed in the `it` group, and `/oracle` is opened to everyone with `chmod a+rwx` before the ACL exceptions are added.
+*   **ACL Review:** `getfacl /oracle` lists `user:ali:r-x` and `group:it:---` next to the base entries `user::rwx`, `group::rwx`, `mask::rwx`, and `other::rwx`, confirming both exceptions on top of the open permissions.
 
 ![Rocky Linux ACL Exceptions for a User and Group](rocky-linux-acl-user-group-exceptions.png)
-*Figure 7: Terminal console applying `setfacl` to limit `ali` to `r-x` and deny the `it` group on `/oracle`, tested as both users and reviewed with `getfacl`.*
-
----
+*Figure 7: Terminal console applying `setfacl` to limit `ali` to `r-x` and deny the `it` group on `/oracle`, reviewed with `getfacl`.*
 
 ## 🔒 Hands-on Case Study 8: Group-Only Access with ACLs & the Mask
 

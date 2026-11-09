@@ -1,7 +1,7 @@
 # Lab 03: User Privilege Enforcement: Users, Groups & File Permissions
 
 ## 📝 Lab Overview
-This laboratory documents the Linux user types, the full lifecycle of user and group accounts, login shell control, and file permission enforcement. Using the same **Rocky Linux** environment hosted on **VMware Workstation Pro**, this exercise covers password management, account expiry policies, primary and secondary group membership, the `/etc/passwd` record format, and `chmod` permission changes tested by switching between `root` and a standard user.
+This laboratory documents the Linux user types, the full lifecycle of user and group accounts, login shell control, and file permission enforcement. Using the same **Rocky Linux** environment hosted on **VMware Workstation Pro**, this exercise covers password management, account expiry policies, primary and secondary group membership, the `/etc/passwd` record format, and `chmod` permission changes tested by switching between `root` and a standard user, plus ACL-based permission exceptions using `setfacl` and `getfacl`.
 
 ---
 
@@ -45,6 +45,20 @@ A regular user can do anything inside their own home directory, but elsewhere ca
 *   **Three Levels:** each permission is controlled separately for the **user** (file creator and owner), the **group**, and **other** (everyone else on the system).
 *   **Execute First:** on a directory, execute permission has to be granted first, because without it read and write have no practical effect.
 *   **Default Permissions:** a new directory is created as `drwxr-xr-x`, meaning the user has `rwx`, the group has `r-x`, and others have `r-x`.
+
+### 4. Numeric Permissions & ACL Exceptions
+Permissions can also be handled numerically, with one value per permission:
+
+| Value | Permission |
+| :--- | :--- |
+| **`0`** | No permission |
+| **`1`** | Execute |
+| **`2`** | Write |
+| **`4`** | Read |
+
+*   **Adding Values:** the values are added together for each level, so `rwx` is `7`, `r-x` is `5`, and `rw-` is `6`.
+*   **ACL Exceptions:** standard permissions only cover one owner, one group, and everyone else. An ACL adds an exception for a specific user or group without changing the general permissions.
+*   **Mask:** the maximum limit of permissions that can be given through ACL entries.
 
 ---
 
@@ -95,6 +109,11 @@ The following commands were deployed to verify identities, manage accounts and g
 | **`chmod og-r [path]`** | Removes the read permission from group and others. | `chmod og-r /public` |
 | **`chmod a=r-- [path]`** | Sets read-only for all levels, removing every other permission. | `chmod a=r-- /public` |
 | **`su [user]`** | Switches the shell to another user to test permissions. Switching to root asks for the root password. | `su ali`, `su root` |
+| **`chmod a-rwx [path]`** | Removes all permissions for everyone, as a starting point for granting access only through an ACL. | `chmod a-rwx /noc` |
+| **`chmod [###] [path]`** | Sets permissions numerically with one digit each for user, group, and other, where read is `4`, write is `2`, execute is `1`, and `0` is none. | Numeric permission handling |
+| **`setfacl -m u:[user]:[perms] [path]`** | Modifies the ACL to give a specific user exact permissions, overriding the general permissions for that user. | `setfacl -m u:ali:r-x /oracle` |
+| **`setfacl -m g:[group]:[perms] [path]`** | Modifies the ACL to give a specific group exact permissions, overriding the general permissions for that group. | `setfacl -m g:it:--- /oracle`, `setfacl -m g:noc:rwx /noc` |
+| **`getfacl [path]`** | Displays the permissions and ACL entries of a file or directory, including the mask. | `getfacl /noc` |
 
 ---
 
@@ -229,3 +248,58 @@ ls
 
 ![Rocky Linux Removing Read Permission](rocky-linux-permissions-remove-read.png)
 *Figure 6: Terminal console showing `chmod og-r` removing read from group and others, with the standard user unable to list the directory yet still able to create a file in it.*
+
+---
+
+## 🎯 Hands-on Case Study 7: ACL Exceptions for a Specific User & Group
+
+This objective documents restricting one user and one group on a directory that is otherwise open to everyone. `ali` is limited to `r-x`, and the group `it` is denied everything.
+
+```bash
+useradd ali
+useradd saad
+groupadd it
+usermod -g it saad
+mkdir /oracle
+chmod a+rwx /oracle
+touch /oracle/a b c
+setfacl -m u:ali:r-x /oracle
+setfacl -m g:it:--- /oracle
+su ali
+cd /oracle
+ls
+touch a
+su root
+su saad
+cd /oracle
+ls
+su root
+getfacl /oracle
+```
+*   **Verification as `ali`:** `ls` works and lists `a`, but `touch a` fails with "Permission denied", since `ali` has read and execute but no write.
+*   **Verification as `saad`:** `saad` belongs to the `it` group, so both `cd /oracle` and `ls` fail with "Permission denied".
+*   **ACL Review:** `getfacl /oracle` lists `user:ali:r-x` and `group:it:---` next to the base entries, showing that the ACL entries override the open `rwx` permissions for those two targets.
+
+![Rocky Linux ACL Exceptions for a User and Group](rocky-linux-acl-user-group-exceptions.png)
+*Figure 7: Terminal console applying `setfacl` to limit `ali` to `r-x` and deny the `it` group on `/oracle`, tested as both users and reviewed with `getfacl`.*
+
+---
+
+## 🔒 Hands-on Case Study 8: Group-Only Access with ACLs & the Mask
+
+This objective documents making a directory accessible to one group only, by removing every permission first and then granting the group access through an ACL.
+
+```bash
+groupadd noc
+mkdir /noc
+usermod -g noc ali
+chmod a-rwx /noc
+setfacl -m g:noc:rwx /noc
+getfacl /noc
+```
+*   **Verification:** `chmod a-rwx` removes every permission for everyone, then `setfacl -m g:noc:rwx` grants the `noc` group full access. `getfacl /noc` shows `user::---`, `group::---`, `other::---`, and the exception `group:noc:rwx`.
+*   **Mask:** `mask::rwx` is the maximum limit of permissions that can be given, and here it allows the full `rwx` granted to `noc`.
+*   **Membership:** `usermod -g noc ali` makes `noc` the primary group of `ali`, so `ali` is part of the only group that can access `/noc`.
+
+![Rocky Linux Group-Only ACL Access](rocky-linux-acl-group-only-access.png)
+*Figure 8: Terminal console removing all permissions on `/noc`, granting the `noc` group access with `setfacl`, and reviewing the result and mask with `getfacl`.*

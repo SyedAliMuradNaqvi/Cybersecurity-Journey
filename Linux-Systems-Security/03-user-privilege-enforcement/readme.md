@@ -262,7 +262,7 @@ groupadd it
 usermod -g it saad
 mkdir /oracle
 chmod a+rwx /oracle
-touch /oracle/a b c
+touch /oracle/a
 setfacl -m u:ali:r-x /oracle
 setfacl -m g:it:--- /oracle
 su ali

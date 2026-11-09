@@ -30,4 +30,4 @@ Establishes output redirection, command chaining, and conditional workflow contr
 *   **File & Directory Operations:** `mkdir`, `touch`, `cp`, `mv`, `rm`, recursive operations, wildcards, brace expansion
 *   **Text Editing, Inspection & Configuration:** `vi`, `nano`, `hostnamectl`, `cat`, `more`, `head`, `tail`, `nl`, `grep`, `wc`
 *   **Command Operators:** Output and append redirection (`>`, `>>`), command separator (`;`), pipe (`|`), logical OR (`||`), logical AND (`&&`)
-*   **Identity & Access Control:** Privilege levels (`#` vs `$`), `id`, `passwd`, `useradd`, `usermod`, `userdel`, `chage`, `groupadd`, login shell control (`nologin`), `chmod`
+*   **Identity & Access Control:** Privilege levels (`#` vs `$`), `id`, `passwd`, `useradd`, `usermod`, `userdel`, `chage`, `groupadd`, login shell control (`nologin`), `chmod`, ACLs (`setfacl`, `getfacl`)

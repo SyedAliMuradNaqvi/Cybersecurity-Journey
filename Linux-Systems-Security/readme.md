@@ -22,12 +22,7 @@ Establishes output redirection, command chaining, and conditional workflow contr
 | :--- | :--- | :--- | :--- |
 | **`Lab 02`** | [Command Operators, Redirection & Workflow Control](./02-command-operators/) | Output redirection (`>`), append redirection (`>>`), command separator behavior (`;`), pipe-based text stream chaining (`\|`), logical OR backup fallbacks (`\|\|`), and logical AND conditional workflow chaining (`&&`), validated through success and failure case comparisons. | ✅ Deployed |
 ---
-### 🔐 User Privilege Enforcement
-Establishes user identity types, group-based policy, login control, and permission boundaries for standard users.
-
-| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
-| :--- | :--- | :--- | :--- |
-| **`Lab 03`** | [User Privilege Enforcement: Users, Groups & File Permissions](./03-user-privilege-enforcement/) | Root, regular, and system user types with UID ranges, identity verification (`id`, `echo $SHELL`), password management (`passwd`), account lifecycle and expiry policies (`useradd`, `usermod`, `chage`, `userdel`), primary and secondary group membership (`groupadd`, `-g`, `-G`), `/etc/passwd` record structure, login shell blocking (`nologin`), and permission enforcement across user, group, and other levels (`chmod`, `ls -ld`), validated through success and denial comparisons. | ✅ Deployed |
+| **`Lab 03`** | [User Privilege Enforcement: Users, Groups & File Permissions](./03-user-privilege-enforcement/) | Root, regular, and system user types with UID ranges, identity verification (`id`, `echo $SHELL`), password management (`passwd`), account lifecycle and expiry policies (`useradd`, `usermod`, `chage`, `userdel`), primary and secondary group membership (`groupadd`, `-g`, `-G`), `/etc/passwd` record structure, login shell blocking (`nologin`), permission enforcement across user, group, and other levels (`chmod`, `ls -ld`), numeric permission handling, and ACL-based exceptions with mask review (`setfacl`, `getfacl`), validated through success and denial comparisons. | ✅ Deployed |
 
 ## 🛠️ Track Technical Toolkit
 *   **Platform:** Rocky Linux (RHEL downstream), VMware Workstation Pro, host-only network isolation (`VMnet1`)

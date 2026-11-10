@@ -41,6 +41,16 @@ The recovery time and the backup frequency should be defined in a Disaster Recov
 *   **Compression:** reducing the size of a file. `tar` can compress while archiving with `-z` (gzip), `-j` (bzip2), or `-J` (xz).
 *   **bzip2 vs. gzip:** bzip2 gives better compression, while gzip is good but not comparable to bzip2.
 
+### 5. Comparison of Compression Tools
+| Tool | Default Extension | Compression Ratio | Speed | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **gzip** | `.gz` | Medium | Fast | Most common on Linux, single-file only |
+| **bzip2** | `.bz2` | High | Slow | Better compression than gzip |
+| **zip** | `.zip` | Medium | Medium | Cross-platform, supports multi-file archives |
+| **7zip** | `.7z` | Very High | Slowest | Best compression, supports many formats |
+
+*   **Choosing a Tool:** use gzip for speed, bzip2 for better compression, zip for Windows sharing, and 7z for maximum compression.
+
 ---
 
 ## 🛠️ Verification & Command Execution Ledger
@@ -89,6 +99,7 @@ A full system backup uses the same command with the root directory as the source
 tar -cf /backup/linux.tar /*
 ```
 *   **Note:** this command was not executed, because the lab environment did not have enough storage.
+*   **Note:** in real use, `/*` also includes `/backup` itself and virtual directories such as `/proc` and `/sys`, which are normally excluded from a full system backup.
 
 ![Rocky Linux tar Backup and Extraction](rocky-linux-tar-backup-extract.png)
 *Figure 1: Terminal console creating an archive of `/etc` with `tar -cf`, extracting it with `tar -xf`, and the cancelled full system backup command.*

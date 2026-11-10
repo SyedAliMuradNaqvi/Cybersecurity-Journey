@@ -29,6 +29,12 @@ Establishes user identity types, group-based policy, login control, and permissi
 | :--- | :--- | :--- | :--- |
 | **`Lab 03`** | [User Privilege Enforcement: Users, Groups & File Permissions](./03-user-privilege-enforcement/) | Root, regular, and system user types with UID ranges, identity verification (`id`) and active shell checks, password management (`passwd`), account lifecycle and expiry policies (`useradd`, `usermod`, `chage`, `userdel`), primary and secondary group membership (`groupadd`, `-g`, `-G`), `/etc/passwd` record structure, login shell blocking (`nologin`), permission enforcement across user, group, and other levels (`chmod`, `ls -ld`), numeric permission handling, and ACL-based exceptions with mask review (`setfacl`, `getfacl`), validated through success and denial comparisons. | ✅ Deployed |
 
+### 🗄️ Backup & Compression
+Establishes backup strategy, archive creation and extraction, and file compression comparisons.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 04`** | [Backup & Compression](./04-backup-compression/) | Backup strategy (3-2-1 rule), disaster recovery planning concepts, archive creation and extraction (`tar -cf`, `tar -xf`), bzip2 and gzip compression and decompression, file size verification (`du -h`), validated through compression ratio comparison. | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -38,3 +44,4 @@ Establishes user identity types, group-based policy, login control, and permissi
 *   **Text Editing, Inspection & Configuration:** `vi`, `nano`, `hostnamectl`, `cat`, `more`, `head`, `tail`, `nl`, `grep`, `wc`
 *   **Command Operators:** Output and append redirection (`>`, `>>`), command separator (`;`), pipe, logical OR, logical AND (`&&`)
 *   **Identity & Access Control:** Root and standard user privilege levels, `id`, `passwd`, `useradd`, `usermod`, `userdel`, `chage`, `groupadd`, login shell control (`nologin`), `chmod`, ACLs (`setfacl`, `getfacl`)
+*   **Backup & Compression:** 3-2-1 backup rule, `tar`, `bzip2`, `gzip`, `du -h`

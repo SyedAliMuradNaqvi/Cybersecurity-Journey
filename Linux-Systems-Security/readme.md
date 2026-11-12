@@ -52,3 +52,4 @@ Establishes time-based task automation using cron.
 *   **Command Operators:** Output and append redirection (`>`, `>>`), command separator (`;`), pipe, logical OR, logical AND (`&&`)
 *   **Identity & Access Control:** Root and standard user privilege levels, `id`, `passwd`, `useradd`, `usermod`, `userdel`, `chage`, `groupadd`, login shell control (`nologin`), `chmod`, ACLs (`setfacl`, `getfacl`)
 *   **Backup & Compression:** 3-2-1 backup rule, `tar`, `bzip2`, `gzip`, `du -h`
+*   **Task Scheduling:** `crontab -e`, `crontab -l`, `crontab -r`, cron time syntax, `clock`

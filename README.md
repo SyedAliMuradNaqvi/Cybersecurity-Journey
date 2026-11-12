@@ -38,6 +38,7 @@ Focuses on enterprise OS architecture, hypervisor-isolated environments, user ac
 | **⚙️ Command Operators & Workflow Control** | [Lab 02](./Linux-Systems-Security/02-command-operators/) | Output and append redirection (`>`, `>>`), command separators (`;`), pipes (`\|`), logical OR backup fallbacks (`\|\|`), logical AND conditional chaining (`&&`) for deployment pipelines and workflows |
 | **🔐 User Privilege Enforcement** | [Lab 03](./Linux-Systems-Security/03-user-privilege-enforcement/) | User types and UID ranges, account lifecycle and expiry policies (`useradd`, `usermod`, `chage`, `userdel`), primary and secondary group management, shell-based login control (`nologin`), Least Privilege enforcement through file permissions (`chmod`) and ACL-based exceptions (`setfacl`, `getfacl`) |
 | **🗄️ Backup & Compression** | [Lab 04](./Linux-Systems-Security/04-backup-compression/) | Backup strategy (3-2-1 rule) and disaster recovery concepts, archive creation and extraction (`tar`), bzip2 and gzip compression, file size verification (`du -h`) |
+| **⏰ Scheduling System Tasks** | [Lab 05](./Linux-Systems-Security/05-task-scheduling-cron/) | Cron-based task automation (`crontab`), five-field schedule syntax, scheduled `tar` backups, and recurring reboot schedules |
 
 #### 🤖 [Track 03: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)
 Strategic study notes, framework mappings, and case evaluations aligning enterprise network security with emerging artificial intelligence risk criteria.
@@ -64,7 +65,7 @@ Programmatic threat analysis, application layer parsing, and cryptographic imple
 *   **Platforms & Tools:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI, VMware Workstation Pro, Rocky Linux, Python, SQL, C, Chrome DevTools.
 *   **Frameworks & Standards:** NIST SP 800-63B, OWASP Agentic Top 10, ISO 42001, Google SAIF, CIA Triad, Defense-in-Depth, Model Context Protocol (MCP), Agent-to-Agent (A2A).
 *   **Network Engineering:** Routing design (OSPF, RIP), ACLs, NAT/PAT, VLAN segmentation, inter-VLAN routing, 802.1Q trunking, port security, RSTP, VTP hardening, HSRP, EtherChannel, IPv6 routing, RBAC.
-*   **Linux & Systems Administration:** Filesystem navigation, file and directory management, text editing, command operators and pipelines, user and group management, file permission enforcement, backup and compression.
+*   **Linux & Systems Administration:** Filesystem navigation, file and directory management, text editing, command operators and pipelines, user and group management, file permission enforcement, backup and compression, task scheduling with cron.
 *   **Incident Response & AI Security:** Forensic kill-chain isolation, network-layer incident remediation, AI pipeline poisoning and exfiltration defense, human-in-the-loop (HITL) policy enforcement, orchestration subnet isolation, shadow AI traffic fingerprinting, multi-agent blast radius segregation, trust-boundary validation, compliance auditing baselines.
 *   **Application & Cryptographic Security:** Threat matrix risk-usability balancing, parameterized query defenses, secure bounds checking, password-space brute-force modeling, cryptographic hashing and salting.
 

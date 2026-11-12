@@ -35,6 +35,13 @@ Establishes backup strategy, archive creation and extraction, and file compressi
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
 | **`Lab 04`** | [Backup & Compression](./04-backup-compression/) | Backup strategy (3-2-1 rule), disaster recovery planning concepts, archive creation and extraction (`tar -cf`, `tar -xf`), bzip2 and gzip compression and decompression, file size verification (`du -h`), validated through compression ratio comparison. | ✅ Deployed |
+
+### ⏰ Scheduling System Tasks
+Establishes time-based task automation using cron.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 05`** | [Scheduling System Tasks with Cron](./05-task-scheduling-cron/) | Cron daemon concepts, per-user crontab management (`crontab -e`, `crontab -l`, `crontab -r`), five-field time syntax (minute, hour, day, month, weekday), scheduled backups with `tar`, and reboot scheduling patterns using lists and wildcards, validated through hardware clock checks (`clock`). | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit

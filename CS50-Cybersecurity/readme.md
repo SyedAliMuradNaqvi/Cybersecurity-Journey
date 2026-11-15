@@ -15,10 +15,10 @@ This directory indexes my implementation files, conceptual summaries, and assign
 *   **Completed Deliverables:**
     *   [README.md](./01-data/README.md): Comprehensive cryptography retrospective mapping password hashing, salting, rainbow tables, symmetric and asymmetric encryption, Diffie-Hellman key exchange, digital signatures, passkeys, encryption in transit vs. end-to-end encryption, secure deletion, full-disk encryption, ransomware, and the quantum computing outlook.
 
-### 🖥️ [Module 02: Securing Systems](./02-systems/)
+### 🖥️ [Module 02: Securing Systems](./02-systems/) ✅ Completed
 *   **Directory Location:** `./02-systems/`
-*   **What to Put in This Module:**
-    *   `README.md`: Network and system defense analysis tracking packet inspection via Chrome DevTools, plaintext leakage over insecure HTTP layers, Machine-in-the-Middle and session hijacking vectors, TLS certificate trust, VPN and port-level controls, plus risk assessment strategies utilizing the CIA Triad (Confidentiality, Integrity, Availability) and mapping Defense-In-Depth layers.
+*   **Completed Deliverables:**
+    *   [README.md](./02-systems/README.md): Comprehensive systems security retrospective mapping Wi-Fi/WPA, HTTP vs. HTTPS interception, packet sniffing, cookie and session hijacking, TLS certificate trust and CA validation, SSL stripping and HSTS, VPN and SSH tunnels, port scanning, penetration testing, firewalls and proxies, malware families, DoS/DDoS, and layered defense architecture.
 
 ### 💻 [Module 03: Securing Software](./03-software/)
 *   **Directory Location:** `./03-software/`

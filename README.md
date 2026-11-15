@@ -58,7 +58,7 @@ Programmatic threat analysis, application layer parsing, and cryptographic imple
 | **🖥️ Module 02: Systems** | [Assignment 2](./CS50-Cybersecurity/02-systems/) | Packet Inspection, Chrome DevTools, HTTP vs. HTTPS Plaintext Analysis, TLS Certificates, Session Hijacking, VPN Tunnel Topology, Port Blocking, Firewalls, CIA Triad Threat Matrices, Defense-In-Depth ✅ |
 | **💻 Module 03: Software** | [Assignment 3](./CS50-Cybersecurity/03-software/) | Buffer Overflows, Input Validation, SQL Injection (SQLi), Parameterized Queries |
 | **🍪 Module 04: Privacy** | [Assignment 4](./CS50-Cybersecurity/04-privacy/) | Cookie Auditing, Tracking & Anonymization Limits, Tor Onion Routing |
-
+| **🚀 Capstone Implementation** | [Final Project](./CS50-Cybersecurity/final-project/) | End-to-End Secure Software or Automated Infrastructure Defensive Tooling |
 ---
 
 ### 💻 Primary Technical Toolkit

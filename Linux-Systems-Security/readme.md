@@ -42,6 +42,13 @@ Establishes time-based task automation using cron.
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
 | **`Lab 05`** | [Scheduling System Tasks with Cron](./05-task-scheduling-cron/) | Cron daemon concepts, per-user crontab management (`crontab -e`, `crontab -l`, `crontab -r`), five-field time syntax (minute, hour, day, month, weekday), scheduled backups with `tar`, and reboot scheduling patterns using lists and wildcards, validated through hardware clock checks (`clock`). | ✅ Deployed |
+
+### 💽 Disk Management
+Establishes disk partitioning, file system creation, mounting, and persistent mount configuration.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 06`** | [Disk Management](./06-disk-management/) | Disk device naming (`/dev/sda`), cold and hot swappable disks, boot drive selection, disk inspection (`lsblk`, `fdisk -l`, `df -h`), partitioning with `fdisk`, file system creation (`mkfs.ext4`, `mkfs.xfs`), mount points and mounting (`mount`), and persistent mounts through `/etc/fstab`, validated through `lsblk -f` listings. | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -53,3 +60,4 @@ Establishes time-based task automation using cron.
 *   **Identity & Access Control:** Root and standard user privilege levels, `id`, `passwd`, `useradd`, `usermod`, `userdel`, `chage`, `groupadd`, login shell control (`nologin`), `chmod`, ACLs (`setfacl`, `getfacl`)
 *   **Backup & Compression:** 3-2-1 backup rule, `tar`, `bzip2`, `gzip`, `du -h`
 *   **Task Scheduling:** `crontab -e`, `crontab -l`, `crontab -r`, cron time syntax, `clock`
+*   **Disk Management:** `fdisk`, `lsblk`, `df -h`, `mkfs.ext4`, `mkfs.xfs`, `mount`, `/etc/fstab`

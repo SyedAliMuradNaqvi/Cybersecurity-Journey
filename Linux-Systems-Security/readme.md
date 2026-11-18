@@ -49,6 +49,13 @@ Establishes disk partitioning, file system creation, mounting, and persistent mo
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
 | **`Lab 06`** | [Disk Management](./06-disk-management/) | Disk device naming (`/dev/sda`), cold and hot swappable disks, boot drive selection, disk inspection (`lsblk`, `fdisk -l`, `df -h`), partitioning with `fdisk`, file system creation (`mkfs.ext4`, `mkfs.xfs`), mount points and mounting (`mount`), and persistent mounts through `/etc/fstab`, validated through `lsblk -f` listings. | ✅ Deployed |
+
+### 🧩 Logical Volume Management
+Establishes flexible storage pooling and online volume resizing with LVM.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 07`** | [Logical Volume Management (LVM)](./07-logical-volume-management/) | Physical volumes, volume groups, and logical volumes (`pvcreate`, `vgcreate`, `lvcreate`), XFS file system creation and mounting on logical volumes, volume resizing with `lvextend` and `xfs_growfs`, and storage pooling across multiple disks with `vgextend`, validated through `df -h` and `lsblk` listings. | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -61,3 +68,4 @@ Establishes disk partitioning, file system creation, mounting, and persistent mo
 *   **Backup & Compression:** 3-2-1 backup rule, `tar`, `bzip2`, `gzip`, `du -h`
 *   **Task Scheduling:** `crontab -e`, `crontab -l`, `crontab -r`, cron time syntax, `clock`
 *   **Disk Management:** `fdisk`, `lsblk`, `df -h`, `mkfs.ext4`, `mkfs.xfs`, `mount`, `/etc/fstab`
+*   **Logical Volume Management:** `pvcreate`, `vgcreate`, `vgextend`, `lvcreate`, `lvextend`, `xfs_growfs`, `pvdisplay`, `vgdisplay`, `lvdisplay`

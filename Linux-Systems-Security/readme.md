@@ -83,13 +83,9 @@ Establishes file searching with real-time and database-based tools.
 *   **Platform:** Rocky Linux (RHEL downstream), VMware Workstation Pro, host-only network isolation (`VMnet1`)
 *   **Filesystem & Navigation:** Unified filesystem layout (`/`, `/root`, `/etc`), `pwd`, `cd`, `ls`, `tree`, hidden files, directory metadata auditing (`ls -ld`)
 *   **File & Directory Operations:** `mkdir`, `touch`, `cp`, `mv`, `rm`, recursive operations, wildcards, brace expansion
-*   **Text Editing, Inspection & Configuration:** `vi`, `nano`, `hostnamectl`, `cat`, `more`, `head`, `tail`, `nl`, `grep`, `wc`
+*   **Text Editing, Inspection & Search:** `vi`, `nano`, `hostnamectl`, `cat`, `more`, `head`, `tail`, `nl`, `grep`, `wc`, `find`, `locate`, `updatedb`
 *   **Command Operators:** Output and append redirection (`>`, `>>`), command separator (`;`), pipe, logical OR, logical AND (`&&`)
 *   **Identity & Access Control:** Root and standard user privilege levels, `id`, `passwd`, `useradd`, `usermod`, `userdel`, `chage`, `groupadd`, login shell control (`nologin`), `chmod`, ACLs (`setfacl`, `getfacl`)
-*   **Backup & Compression:** 3-2-1 backup rule, `tar`, `bzip2`, `gzip`, `du -h`
-*   **Task Scheduling:** `crontab -e`, `crontab -l`, `crontab -r`, cron time syntax, `clock`
-*   **Disk Management:** `fdisk`, `lsblk`, `df -h`, `mkfs.ext4`, `mkfs.xfs`, `mount`, `/etc/fstab`
-*   **Logical Volume Management:** `pvcreate`, `vgcreate`, `vgextend`, `lvcreate`, `lvextend`, `xfs_growfs`, `pvdisplay`, `vgdisplay`, `lvdisplay`
-*   **Swap Space:** `free -m`, `mkswap`, `swapon`, `swapoff`
+*   **Backup & Automation:** 3-2-1 backup rule, `tar`, `bzip2`, `gzip`, `du -h`, `crontab`, `clock`
+*   **Storage Management:** `fdisk`, `lsblk`, `df -h`, `mkfs`, `mount`, `/etc/fstab`, LVM (`pvcreate`, `vgcreate`, `vgextend`, `lvcreate`, `lvextend`, `xfs_growfs`, `pvdisplay`, `vgdisplay`, `lvdisplay`), swap (`mkswap`, `swapon`, `swapoff`, `free -m`)
 *   **Kernel & Modules:** `uname -r`, `lsmod`, `modinfo`, `rmmod`, `modprobe`, `/boot`, `/lib/modules`
-*   **File Searching:** `find`, `locate`, `updatedb`

@@ -56,6 +56,13 @@ Establishes flexible storage pooling and online volume resizing with LVM.
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
 | **`Lab 07`** | [Logical Volume Management (LVM)](./07-logical-volume-management/) | Physical volumes, volume groups, and logical volumes (`pvcreate`, `vgcreate`, `lvcreate`), XFS file system creation and mounting on logical volumes, volume resizing with `lvextend` and `xfs_growfs`, and storage pooling across multiple disks with `vgextend`, validated through `df -h` and `lsblk` listings. | ✅ Deployed |
+
+### 🔁 Swap Space
+Establishes swap space as virtual memory, including creating, enabling, and expanding swap partitions.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 08`** | [Swap Space](./08-swap-space/) | Swap space concepts, memory and swap monitoring (`free -m`), swap partition creation (`fdisk`, `mkswap`), enabling and disabling swap (`swapon`, `swapoff`), and adding swap capacity, validated through `lsblk` and `free -m` listings. | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -69,3 +76,4 @@ Establishes flexible storage pooling and online volume resizing with LVM.
 *   **Task Scheduling:** `crontab -e`, `crontab -l`, `crontab -r`, cron time syntax, `clock`
 *   **Disk Management:** `fdisk`, `lsblk`, `df -h`, `mkfs.ext4`, `mkfs.xfs`, `mount`, `/etc/fstab`
 *   **Logical Volume Management:** `pvcreate`, `vgcreate`, `vgextend`, `lvcreate`, `lvextend`, `xfs_growfs`, `pvdisplay`, `vgdisplay`, `lvdisplay`
+*   **Swap Space:** `free -m`, `mkswap`, `swapon`, `swapoff`

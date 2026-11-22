@@ -63,6 +63,20 @@ Establishes swap space as virtual memory, including creating, enabling, and expa
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
 | **`Lab 08`** | [Swap Space](./08-swap-space/) | Swap space concepts, memory and swap monitoring (`free -m`), swap partition creation (`fdisk`, `mkswap`), enabling and disabling swap (`swapon`, `swapoff`), and adding swap capacity, validated through `lsblk` and `free -m` listings. | ✅ Deployed |
+
+### 🧠 Kernel & Modules
+Establishes the kernel's file locations and the management of kernel modules.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 09`** | [Kernel & Modules](./09-kernel-modules/) | Kernel release check (`uname -r`), kernel files in `/boot`, module storage in `/lib/modules`, module listing and inspection (`lsmod`, `modinfo`), and module removal and reloading (`rmmod`, `modprobe`), validated through network connectivity tests (`ping`) with the `vmxnet3` driver unloaded and loaded. | ✅ Deployed |
+
+### 🔍 Finding Files
+Establishes file searching with real-time and database-based tools.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 10`** | [Finding Files: find and locate](./10-find-locate/) | Real-time searching with `find` and database searching with `locate`, database updates (`updatedb`), and `find` filters for name, type, emptiness, owner, and size (`-name`, `-type`, `-empty`, `-user`, `-size`), validated through a side-by-side comparison of both tools. | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -77,3 +91,5 @@ Establishes swap space as virtual memory, including creating, enabling, and expa
 *   **Disk Management:** `fdisk`, `lsblk`, `df -h`, `mkfs.ext4`, `mkfs.xfs`, `mount`, `/etc/fstab`
 *   **Logical Volume Management:** `pvcreate`, `vgcreate`, `vgextend`, `lvcreate`, `lvextend`, `xfs_growfs`, `pvdisplay`, `vgdisplay`, `lvdisplay`
 *   **Swap Space:** `free -m`, `mkswap`, `swapon`, `swapoff`
+*   **Kernel & Modules:** `uname -r`, `lsmod`, `modinfo`, `rmmod`, `modprobe`, `/boot`, `/lib/modules`
+*   **File Searching:** `find`, `locate`, `updatedb`

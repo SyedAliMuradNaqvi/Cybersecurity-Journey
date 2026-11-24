@@ -148,18 +148,3 @@ dnf install atop
 **Lab Observation:** `vmstat` reported `0` for both `si` and `so` with 91-98% CPU idle, confirming no swapping pressure. `uptime` reported `1:34` of uptime with a load average of `0.22, 0.23, 0.17`.
 
 ![vmstat and uptime](rocky-linux-vmstat-uptime.png)
-
----
-
-## 🛠️ Lab Technical Toolkit
-*   **Process Monitoring:** `top`, `htop`, `pstree`, `gnome-system-monitor`
-*   **Process Control:** `pgrep`, `pkill`, `kill`
-*   **Network Monitoring:** `ifconfig`, `iftop`, `nload`
-*   **Historical Reporting:** `sar`, `sysstat`, `systemctl` (`status`, `start`, `enable`)
-*   **Storage & Memory Monitoring:** `iostat`, `vmstat`, `atop`, `uptime`
-*   **Package Installation:** `dnf install`, EPEL repository
-
----
-
-## 🎯 Verification & Status
-*   **Status:** All monitoring tools executed and validated on the Rocky Linux server (`Linux-Server-Corvit`).

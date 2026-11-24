@@ -32,7 +32,7 @@ A graphical alternative is also available through **`gnome-system-monitor`**, th
 
 **Lab Observation:** The `top` snapshot reported 343 total tasks (1 running, 342 sleeping, 0 stopped, 0 zombie), a load average of `0.44, 0.41, 0.21`, and 90.6% CPU idle time. Memory sat at 1410.2 MiB used of 5417.1 MiB, with the 3072 MiB swap space completely unused. The heaviest consumers were `ptyxis` (7.9% CPU) and `gnome-shell` (5.6% CPU).
 
-![top process listing](./screenshots/rocky-linux-top-processes.png)
+![top process listing](rocky-linux-top-processes.png)
 
 ### 🌳 `pstree`: Process Hierarchy
 `pstree` renders the running processes as a parent-child tree, making process ancestry visible at a glance.
@@ -50,7 +50,7 @@ dnf install htop -y
 
 **Lab Observation:** `htop` showed two CPU meters, 1.456G of 5.29G memory in use, 0K of 3.00G swap in use, 117 tasks with 355 threads, a load average of `0.39, 0.50, 0.35`, and an uptime of `00:25:33`.
 
-![htop process viewer](./screenshots/rocky-linux-htop.png)
+![htop process viewer](rocky-linux-htop.png)
 
 ---
 
@@ -66,8 +66,8 @@ Processes can be terminated by **name** or by **process ID (PID)**.
 *   **Dummy process test:** `yes` is a utility that prints the letter `y` in an endless loop, which makes it a safe stand-in for a runaway process. Running `pkill yes` from a second terminal ended the loop, and the first terminal reported `Terminated`.
 *   **Application test:** With Firefox open, `pgrep firefox` returned PID `4562`, and `kill 4562` closed the browser.
 
-![pkill yes](./screenshots/rocky-linux-kill-by-name.png)
-![kill by PID](./screenshots/rocky-linux-kill-by-pid.png)
+![pkill yes](rocky-linux-kill-by-name.png)
+![kill by PID](rocky-linux-kill-by-pid.png)
 
 ---
 
@@ -81,7 +81,7 @@ Processes can be terminated by **name** or by **process ID (PID)**.
 
 **Lab Observation:** `iftop` tracked traffic between `Linux-Server-Corvit` and `_gateway`. Cumulative transfer reached 276B transmitted and 486B received (762B total), with peaks of 1.08Kb TX and 1.90Kb RX.
 
-![iftop](./screenshots/rocky-linux-iftop.png)
+![iftop](rocky-linux-iftop.png)
 
 ### 📶 `nload`: Incoming & Outgoing Traffic
 ```bash
@@ -91,7 +91,7 @@ dnf install nload -y
 
 **Lab Observation:** On `ens160`, the totals reached 398.41 MByte incoming and 4.57 MByte outgoing, with the current rate idle at 0.00 Bit/s.
 
-![nload](./screenshots/rocky-linux-nload.png)
+![nload](rocky-linux-nload.png)
 
 ---
 
@@ -112,7 +112,7 @@ systemctl enable sysstat      # persist across reboots
 
 **Lab Observation:** `sysstat` moved from `inactive (dead)` to `active (exited)` and `enabled` after the start and enable commands. The live `sar -u 1 3` run averaged 2.33% user, 3.00% system, and 94.67% idle, while the daily file averaged 2.26% user, 2.29% system, and 95.44% idle.
 
-![sar reports](./screenshots/rocky-linux-sar-reports.png)
+![sar reports](rocky-linux-sar-reports.png)
 
 ---
 
@@ -123,7 +123,7 @@ systemctl enable sysstat      # persist across reboots
 
 **Lab Observation:** The report showed `0.09%` iowait and `91.08%` idle across 2 CPUs. Devices listed were `dm-0`, `dm-1`, `nvme0n1`, `sda`, `sdb`, and `sr0`, with `nvme0n1` carrying the most activity at 6.87 transfers per second.
 
-![iostat](./screenshots/rocky-linux-iostat.png)
+![iostat](rocky-linux-iostat.png)
 
 ---
 
@@ -136,7 +136,7 @@ dnf install atop
 
 **Lab Observation:** The `atop` view listed 327 processes, a load average of `0.53, 0.19, 0.15`, 5.3G total memory (3.7G available), 3.0G of unused swap, LVM volumes (`rl-root`, `rl-swap`), disks (`nvme0n1`, `sda`, `sdb`), and the network interfaces `ens160`, `ens192`, and `lo`.
 
-![atop](./screenshots/rocky-linux-atop.png)
+![atop](rocky-linux-atop.png)
 
 ---
 
@@ -147,7 +147,7 @@ dnf install atop
 
 **Lab Observation:** `vmstat` reported `0` for both `si` and `so` with 91-98% CPU idle, confirming no swapping pressure. `uptime` reported `1:34` of uptime with a load average of `0.22, 0.23, 0.17`.
 
-![vmstat and uptime](./screenshots/rocky-linux-vmstat-uptime.png)
+![vmstat and uptime](rocky-linux-vmstat-uptime.png)
 
 ---
 

@@ -44,6 +44,7 @@ Focuses on enterprise OS architecture, hypervisor-isolated environments, user ac
 | **🔁 Swap Space** | [Lab 08](./Linux-Systems-Security/08-swap-space/) | Swap space concepts, swap partition creation and activation (`mkswap`, `swapon`), memory and swap monitoring (`free -m`), and adding swap capacity |
 | **🧠 Kernel & Modules** | [Lab 09](./Linux-Systems-Security/09-kernel-modules/) | Kernel release and file locations, kernel module management (`lsmod`, `modinfo`, `rmmod`, `modprobe`), and a network driver removal and reload test |
 | **🔍 Finding Files** | [Lab 10](./Linux-Systems-Security/10-find-locate/) | File searching with `find` and `locate`, database updates with `updatedb`, and `find` filters for name, type, size, and owner |
+| **📈 Performance Management** | [Lab 11](./Linux-Systems-Security/11-performance-management/) | Performance monitoring methodology, process monitoring (`top`, `htop`), process termination (`pkill`, `kill`), network monitoring (`iftop`, `nload`), historical reporting with `sar`, and storage and memory monitoring (`iostat`, `atop`, `vmstat`, `uptime`) |
 
 #### 🤖 [Track 03: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)
 Strategic study notes, framework mappings, and case evaluations aligning enterprise network security with emerging artificial intelligence risk criteria.
@@ -70,7 +71,7 @@ Programmatic threat analysis, application layer parsing, and cryptographic imple
 *   **Platforms & Tools:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI, VMware Workstation Pro, Rocky Linux, Python, SQL, C, Chrome DevTools.
 *   **Frameworks & Standards:** NIST SP 800-63B, OWASP Agentic Top 10, ISO 42001, Google SAIF, CIA Triad, Defense-in-Depth, Model Context Protocol (MCP), Agent-to-Agent (A2A).
 *   **Network Engineering:** Routing design (OSPF, RIP), ACLs, NAT/PAT, VLAN segmentation, inter-VLAN routing, 802.1Q trunking, port security, RSTP, VTP hardening, HSRP, EtherChannel, IPv6 routing, RBAC.
-*   **Linux & Systems Administration:** Filesystem navigation, file and directory management, text editing, command operators and pipelines, user and group management, file permission enforcement, backup and compression, task scheduling with cron, disk management, logical volume management, swap space, kernel modules, file searching.
+*   **Linux & Systems Administration:** Filesystem navigation, file and directory management, text editing, command operators and pipelines, user and group management, file permission enforcement, backup and compression, task scheduling with cron, disk management, logical volume management, swap space, kernel modules, file searching, performance monitoring.
 *   **Incident Response & AI Security:** Forensic kill-chain isolation, network-layer incident remediation, AI pipeline poisoning and exfiltration defense, human-in-the-loop (HITL) policy enforcement, orchestration subnet isolation, shadow AI traffic fingerprinting, multi-agent blast radius segregation, trust-boundary validation, compliance auditing baselines.
 *   **Application & Cryptographic Security:** Threat matrix risk-usability balancing, parameterized query defenses, secure bounds checking, password-space brute-force modeling, cryptographic hashing and salting.
 

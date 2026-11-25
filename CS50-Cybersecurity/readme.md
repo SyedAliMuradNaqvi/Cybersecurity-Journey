@@ -8,22 +8,22 @@ This directory indexes my implementation files, conceptual summaries, and assign
 *   **Directory Location:** `./00-accounts/`
 *   **Reference Asset:** [Harvard CS50 Lecture 0 Video](https://youtu.be)
 *   **Completed Deliverables:**
-    *   [README.md](./00-accounts/README.md): Comprehensive security retrospective mapping AuthN/AuthZ boundaries, Dictionary and Brute-Force metrics, NIST standards, cellular infrastructure SIM exploits, social engineering dynamics, and platform controls (SSO, Passkeys, Vault architectures).
+    *   [README.md](./00-accounts/readme.md): Comprehensive security retrospective mapping AuthN/AuthZ boundaries, Dictionary and Brute-Force metrics, NIST standards, cellular infrastructure SIM exploits, social engineering dynamics, and platform controls (SSO, Passkeys, Vault architectures).
 
 ### 💾 [Module 01: Securing Data](./01-data/) ✅ Completed
 *   **Directory Location:** `./01-data/`
 *   **Completed Deliverables:**
-    *   [README.md](./01-data/README.md): Comprehensive cryptography retrospective mapping password hashing, salting, rainbow tables, symmetric and asymmetric encryption, Diffie-Hellman key exchange, digital signatures, passkeys, encryption in transit vs. end-to-end encryption, secure deletion, full-disk encryption, ransomware, and the quantum computing outlook.
+    *   [README.md](./01-data/readme.md): Comprehensive cryptography retrospective mapping password hashing, salting, rainbow tables, symmetric and asymmetric encryption, Diffie-Hellman key exchange, digital signatures, passkeys, encryption in transit vs. end-to-end encryption, secure deletion, full-disk encryption, ransomware, and the quantum computing outlook.
 
 ### 🖥️ [Module 02: Securing Systems](./02-systems/) ✅ Completed
 *   **Directory Location:** `./02-systems/`
 *   **Completed Deliverables:**
-    *   [README.md](./02-systems/README.md): Comprehensive systems security retrospective mapping Wi-Fi/WPA, HTTP vs. HTTPS interception, packet sniffing, cookie and session hijacking, TLS certificate trust and CA validation, SSL stripping and HSTS, VPN and SSH tunnels, port scanning, penetration testing, firewalls and proxies, malware families, DoS/DDoS, and layered defense architecture.
+    *   [README.md](./02-systems/readme.md): Comprehensive systems security retrospective mapping Wi-Fi/WPA, HTTP vs. HTTPS interception, packet sniffing, cookie and session hijacking, TLS certificate trust and CA validation, SSL stripping and HSTS, VPN and SSH tunnels, port scanning, penetration testing, firewalls and proxies, malware families, DoS/DDoS, and layered defense architecture.
 
 ### 💻 [Module 03: Securing Software](./03-software/) ✅ Completed
 *   **Directory Location:** `./03-software/`
 *   **Completed Deliverables:**
-    *   [README.md](./03-software/README.md): Comprehensive software security retrospective mapping phishing link deception, XSS (reflected and stored), character escaping and Content-Security-Policy, SQL injection and prepared statements, command injection, client-side vs. server-side validation, CSRF tokens, buffer and stack overflows, open vs. closed source trade-offs, app store and package manager signing, bug bounties, and vulnerability tracking (CVE, CVSS, EPSS, KEV).
+    *   [README.md](./03-software/readme.md): Comprehensive software security retrospective mapping phishing link deception, XSS (reflected and stored), character escaping and Content-Security-Policy, SQL injection and prepared statements, command injection, client-side vs. server-side validation, CSRF tokens, buffer and stack overflows, open vs. closed source trade-offs, app store and package manager signing, bug bounties, and vulnerability tracking (CVE, CVSS, EPSS, KEV).
 
 ### 🍪 [Module 04: Preserving Privacy](./04-privacy/)
 *   **Directory Location:** `./04-privacy/`

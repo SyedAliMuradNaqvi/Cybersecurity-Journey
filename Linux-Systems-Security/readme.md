@@ -79,11 +79,11 @@ Establishes file searching with real-time and database-based tools.
 | **`Lab 10`** | [Finding Files: find and locate](./10-find-locate/) | Real-time searching with `find` and database searching with `locate`, database updates (`updatedb`), and `find` filters for name, type, emptiness, owner, and size (`-name`, `-type`, `-empty`, `-user`, `-size`), validated through a side-by-side comparison of both tools. | ✅ Deployed |
 
 ### 📈 Performance Management
-Establishes performance monitoring, bottleneck detection, process termination, and historical system activity reporting.
+Establishes monitoring of CPU, memory, disk, and network performance, along with process control.
 
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
-| **`Lab 11`** | [Performance Management](./11-performance-management/) | Monitor-analyze-tune methodology and bottleneck indicators, real-time process monitoring (`top`, `htop`, `pstree`, `gnome-system-monitor`), process states (running, sleeping, zombie), process termination by name and PID (`pgrep`, `pkill`, `kill`), network monitoring (`ifconfig`, `iftop`, `nload`), historical activity reporting with `sysstat` and `sar`, storage monitoring (`iostat`), all-in-one monitoring (`atop`), and memory and load analysis (`vmstat`, `uptime`), validated through live readings from each tool. | ✅ Deployed |
+| **`Lab 11`** | [Performance Management](./11-performance-management/) | The performance cycle (monitor, analyze, tune), process monitoring (`top`, `htop`, `pstree`), process termination (`pgrep`, `kill`, `pkill`), network monitoring (`iftop`, `nload`), system activity reporting (`sar`, `sysstat`), and storage and memory monitoring (`iostat`, `atop`, `vmstat`, `uptime`), validated through live readings of each tool. | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -96,4 +96,4 @@ Establishes performance monitoring, bottleneck detection, process termination, a
 *   **Backup & Automation:** 3-2-1 backup rule, `tar`, `bzip2`, `gzip`, `du -h`, `crontab`, `clock`
 *   **Storage Management:** `fdisk`, `lsblk`, `df -h`, `mkfs`, `mount`, `/etc/fstab`, LVM (`pvcreate`, `vgcreate`, `vgextend`, `lvcreate`, `lvextend`, `xfs_growfs`, `pvdisplay`, `vgdisplay`, `lvdisplay`), swap (`mkswap`, `swapon`, `swapoff`, `free -m`)
 *   **Kernel & Modules:** `uname -r`, `lsmod`, `modinfo`, `rmmod`, `modprobe`, `/boot`, `/lib/modules`
-*   **Performance Monitoring:** `top`, `htop`, `pstree`, `pgrep`, `pkill`, `kill`, `iftop`, `nload`, `sar`, `iostat`, `atop`, `vmstat`, `uptime`, `dnf install`
+*   **Performance Monitoring:** `top`, `htop`, `pstree`, `pgrep`, `kill`, `pkill`, `iftop`, `nload`, `sar`, `iostat`, `atop`, `vmstat`, `uptime`

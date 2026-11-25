@@ -20,10 +20,10 @@ This directory indexes my implementation files, conceptual summaries, and assign
 *   **Completed Deliverables:**
     *   [README.md](./02-systems/README.md): Comprehensive systems security retrospective mapping Wi-Fi/WPA, HTTP vs. HTTPS interception, packet sniffing, cookie and session hijacking, TLS certificate trust and CA validation, SSL stripping and HSTS, VPN and SSH tunnels, port scanning, penetration testing, firewalls and proxies, malware families, DoS/DDoS, and layered defense architecture.
 
-### 💻 [Module 03: Securing Software](./03-software/)
+### 💻 [Module 03: Securing Software](./03-software/) ✅ Completed
 *   **Directory Location:** `./03-software/`
-*   **What to Put in This Module:**
-    *   `README.md`: Software threat vectors, including input validation errors, Buffer Overflows, and SQL Injection (SQLi) entry mechanisms.
+*   **Completed Deliverables:**
+    *   [README.md](./03-software/README.md): Comprehensive software security retrospective mapping phishing link deception, XSS (reflected and stored), character escaping and Content-Security-Policy, SQL injection and prepared statements, command injection, client-side vs. server-side validation, CSRF tokens, buffer and stack overflows, open vs. closed source trade-offs, app store and package manager signing, bug bounties, and vulnerability tracking (CVE, CVSS, EPSS, KEV).
 
 ### 🍪 [Module 04: Preserving Privacy](./04-privacy/)
 *   **Directory Location:** `./04-privacy/`

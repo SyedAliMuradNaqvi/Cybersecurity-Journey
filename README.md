@@ -44,7 +44,7 @@ Focuses on enterprise OS architecture, hypervisor-isolated environments, user ac
 | **🔁 Swap Space** | [Lab 08](./Linux-Systems-Security/08-swap-space/) | Swap space concepts, swap partition creation and activation (`mkswap`, `swapon`), memory and swap monitoring (`free -m`), and adding swap capacity |
 | **🧠 Kernel & Modules** | [Lab 09](./Linux-Systems-Security/09-kernel-modules/) | Kernel release and file locations, kernel module management (`lsmod`, `modinfo`, `rmmod`, `modprobe`), and a network driver removal and reload test |
 | **🔍 Finding Files** | [Lab 10](./Linux-Systems-Security/10-find-locate/) | File searching with `find` and `locate`, database updates with `updatedb`, and `find` filters for name, type, size, and owner |
-| **📈 Performance Management** | [Lab 11](./Linux-Systems-Security/11-performance-management/) | Performance monitoring methodology, process monitoring (`top`, `htop`), process termination (`pkill`, `kill`), network monitoring (`iftop`, `nload`), historical reporting with `sar`, and storage and memory monitoring (`iostat`, `atop`, `vmstat`, `uptime`) |
+| **📈 Performance Management** | [Lab 11](./Linux-Systems-Security/11-performance-management/) | Process monitoring and termination (`top`, `htop`, `pgrep`, `kill`, `pkill`), network monitoring (`iftop`, `nload`), system activity reporting (`sar`, `sysstat`), and storage and memory monitoring (`iostat`, `atop`, `vmstat`, `uptime`) |
 
 #### 🤖 [Track 03: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)
 Strategic study notes, framework mappings, and case evaluations aligning enterprise network security with emerging artificial intelligence risk criteria.

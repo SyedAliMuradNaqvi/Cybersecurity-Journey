@@ -81,8 +81,7 @@ yum install httpd
 *   **Query:** `rpm -q httpd` reports `package httpd is not installed`.
 *   **Download:** `yum download httpd` saves `httpd-2.4.63-13.el10_2.8.x86_64.rpm`, a 49 kB file, in the current directory.
 *   **`rpm` install:** `rpm -i` fails with `Failed dependencies`, because it needs `httpd-core` and `system-logos(httpd-logo-ng)`.
-*   **`yum` install:** `yum install httpd` resolves the dependencies and lists `httpd`, 7 dependencies, and 3 weak dependencies, all from the `appstream` repository, which makes 11 packages in total.
-
+*   **`yum` install:** `yum install httpd` resolves the dependencies and lists `httpd`, 7 dependencies, and 3 weak dependencies, all from the `appstream` repository, which makes 11 packages in total. All 11 packages are then installed.
 The `wireshark` example follows the same flow:
 ```bash
 rpm -q wireshark

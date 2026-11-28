@@ -84,6 +84,13 @@ Establishes monitoring of CPU, memory, disk, and network performance, along with
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
 | **`Lab 11`** | [Performance Management](./11-performance-management/) | The performance cycle (monitor, analyze, tune), process monitoring (`top`, `htop`, `pstree`), process termination (`pgrep`, `kill`, `pkill`), network monitoring (`iftop`, `nload`), system activity reporting (`sar`, `sysstat`), and storage and memory monitoring (`iostat`, `atop`, `vmstat`, `uptime`), validated through live readings of each tool. | ✅ Deployed |
+
+### 🌐 Network Management
+Establishes IP addressing, interface configuration, connectivity testing, and secure remote access.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 12`** | [Network Management](./12-network-management/) | VMware NAT (VMnet8) and host-only (VMnet1) networks, DHCP and manual addressing, interface inspection (`ip a`, `ifconfig`, `nmcli device`), static IP configuration with `nmcli connection`, connectivity testing (`ping`) in both directions, and SSH remote access with `sshd` configuration, validated through ping tests and a root SSH session. | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -97,3 +104,4 @@ Establishes monitoring of CPU, memory, disk, and network performance, along with
 *   **Storage Management:** `fdisk`, `lsblk`, `df -h`, `mkfs`, `mount`, `/etc/fstab`, LVM (`pvcreate`, `vgcreate`, `vgextend`, `lvcreate`, `lvextend`, `xfs_growfs`, `pvdisplay`, `vgdisplay`, `lvdisplay`), swap (`mkswap`, `swapon`, `swapoff`, `free -m`)
 *   **Kernel & Modules:** `uname -r`, `lsmod`, `modinfo`, `rmmod`, `modprobe`, `/boot`, `/lib/modules`
 *   **Performance Monitoring:** `top`, `htop`, `pstree`, `pgrep`, `kill`, `pkill`, `iftop`, `nload`, `sar`, `iostat`, `atop`, `vmstat`, `uptime`
+*   **Network Management:** `ip a`, `ifconfig`, `nmcli`, `ping`, `ssh`, `sshd`

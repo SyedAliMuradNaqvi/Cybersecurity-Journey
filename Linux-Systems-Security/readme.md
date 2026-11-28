@@ -91,6 +91,13 @@ Establishes IP addressing, interface configuration, connectivity testing, and se
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
 | **`Lab 12`** | [Network Management](./12-network-management/) | VMware NAT (VMnet8) and host-only (VMnet1) networks, DHCP and manual addressing, interface inspection (`ip a`, `ifconfig`, `nmcli device`), static IP configuration with `nmcli connection`, connectivity testing (`ping`) in both directions, and SSH remote access with `sshd` configuration, validated through ping tests and a root SSH session. | ✅ Deployed |
+
+### 📦 Package Management
+Establishes software installation, dependency handling, and package removal.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 13`** | [Package Management](./13-package-management/) | Package queries, installation, and removal with `rpm` (`-q`, `-i`, `-e`), package downloads with `yum download`, dependency failures with `rpm` compared against automatic dependency resolution with `yum install` and `dnf install`, validated through `httpd`, `wireshark`, and `nginx` examples. | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -105,3 +112,4 @@ Establishes IP addressing, interface configuration, connectivity testing, and se
 *   **Kernel & Modules:** `uname -r`, `lsmod`, `modinfo`, `rmmod`, `modprobe`, `/boot`, `/lib/modules`
 *   **Performance Monitoring:** `top`, `htop`, `pstree`, `pgrep`, `kill`, `pkill`, `iftop`, `nload`, `sar`, `iostat`, `atop`, `vmstat`, `uptime`
 *   **Network Management:** `ip a`, `ifconfig`, `nmcli`, `ping`, `ssh`, `sshd`
+*   **Package Management:** `rpm -q`, `rpm -i`, `rpm -e`, `yum download`, `yum install`, `dnf install`

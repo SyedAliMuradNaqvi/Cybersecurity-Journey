@@ -1,7 +1,7 @@
 # Lab 13: Package Management
 
 ## 📝 Lab Overview
-This laboratory documents how software is installed and removed on Rocky Linux. Using the same **Rocky Linux** environment hosted on **VMware Workstation Pro**, this exercise compares installing a package file by hand with `rpm` against installing it with the package managers `yum` and `dnf`, which handle dependencies automatically, and shows how a package is queried and removed. Lab 11 already used `dnf install` to add monitoring tools, and this lab explains how that installation works.
+This laboratory documents how software is installed and removed on Rocky Linux, starting with what package management is and which tools each Linux family uses. Using the same **Rocky Linux** environment hosted on **VMware Workstation Pro**, this exercise compares installing a package file by hand with `rpm` against installing it with the package managers `yum` and `dnf`, which handle dependencies automatically, and shows how a package is queried and removed. Lab 11 already used `dnf install` to add monitoring tools, and this lab explains how that installation works.
 
 ---
 
@@ -18,21 +18,74 @@ This lab reuses the isolated sandbox built in Lab 01.
 
 ## 🔍 Deep-Dive: Understanding Package Management
 
-### 1. Packages, `rpm` & `yum` / `dnf`
-*   **Package:** software distributed as an `.rpm` file.
-*   **Dependencies:** other packages that the software needs in order to run.
-*   **`rpm`:** works on a package file that is already downloaded, to install, query, or erase it. It does not fetch missing dependencies, so it fails with a "Failed dependencies" error when any are missing.
-*   **`yum` and `dnf`:** the package managers. They download the package and everything it depends on from the software repositories, then install it. On Rocky Linux `yum` is an alias for `dnf`.
-*   **Confirmation:** `dnf` asks `Is this ok [y/N]` before installing, and the `-y` switch answers yes automatically, as used in Lab 11.
+### 1. What Package Management Is
+Package management installs, updates, configures, and removes software in a consistent, automated way, using a package manager instead of hunting down programs by hand. A package manager:
+*   **Installs software** from trusted online repositories.
+*   **Resolves dependencies**, pulling in the libraries a program needs.
+*   **Updates everything** on the system with one command.
+*   **Removes software** cleanly, with no leftovers.
+*   **Verifies integrity**, because signed packages prove nothing was tampered with.
 
-### 2. `rpm` Switches
+### 2. Key Concepts
+| Concept | Meaning |
+| :--- | :--- |
+| **Package** | An archive of the program, its metadata, and its dependencies, in formats such as `.deb` and `.rpm` |
+| **Dependencies** | Other packages that the software needs in order to run |
+| **Repository** | A server hosting collections of packages |
+| **Low-level tool** | Handles individual package files, such as `dpkg` and `rpm` |
+| **High-level tool** | Handles repositories and dependencies, such as `apt` and `dnf` |
+
+### 3. Common Package Managers
+| Distro Family | Format | Tools |
+| :--- | :--- | :--- |
+| **Debian / Ubuntu / Kali** | `.deb` | `apt`, `dpkg` |
+| **RHEL / Fedora / Rocky** | `.rpm` | `dnf`, `yum`, `rpm` |
+| **Arch** | `.pkg.tar.zst` | `pacman` |
+| **openSUSE** | `.rpm` | `zypper` |
+
+*   **Debian / Ubuntu example:** this is the lecture slide's example for another distribution, and it was not run in this lab.
+    ```bash
+    sudo apt update          # refresh package lists
+    sudo apt install nmap    # install a package
+    sudo apt upgrade         # upgrade all packages
+    sudo apt remove nmap     # remove a package
+    ```
+*   Rocky Linux belongs to the RHEL family, so this lab uses `rpm`, `yum`, and `dnf`.
+
+### 4. RPM vs. YUM vs. DNF
+| Aspect | `rpm` | `yum` | `dnf` |
+| :--- | :--- | :--- | :--- |
+| **Full form** | Red Hat Package Manager | Yellowdog Updater, Modified | Dandified YUM |
+| **What it does** | Installs individual `.rpm` files | Installs packages and resolves dependencies | Next-generation `yum` with faster dependency resolution |
+| **Dependency handling** | Manual, not resolved automatically | Automatic, from configured repositories | Automatic, with a faster resolver (`libsolv`) |
+| **Example command** | `rpm -ivh package.rpm` | `yum install package` | `dnf install package` |
+
+### 5. Which One to Use
+*   **`rpm`** is like installing software manually, where you track down and install every dependency yourself.
+*   **`yum`** is like an early app store, because it fetches packages and their dependencies for you automatically.
+*   **`dnf`** is the modern replacement for `yum`, with the same convenience, better performance, and cleaner internals.
+
+| Tool | Current Usage |
+| :--- | :--- |
+| **`dnf`** | The modern default on Fedora, RHEL 8/9, and CentOS 8+ |
+| **`yum`** | Legacy, for RHEL 7 and older |
+| **`rpm`** | Still used for local installs and package queries |
+
+*   **Note:** this lab runs Rocky Linux 10, where `dnf` is the default and `yum` is kept as an alias, which is why both `yum download` and `yum install` worked.
+
+### 6. `rpm` Switches
 | Switch | Meaning |
 | :--- | :--- |
 | **`-q`** | Query whether a package is installed |
 | **`-i`** | Install a package file, which needs the complete file name |
 | **`-e`** | Erase a package |
+| **`-ivh`** | Install with verbose output and a progress bar of hash marks, the common combined form |
 
-### 3. Manual vs. Automatic Installation
+### 7. Manual vs. Automatic Installation
+*   `rpm` works on a package file that is already downloaded and does not fetch missing dependencies, so it fails with a "Failed dependencies" error when any are missing.
+*   `yum` and `dnf` download the package and everything it depends on from the software repositories, then install it.
+*   `dnf` asks `Is this ok [y/N]` before installing, and the `-y` switch answers yes automatically, as used in Lab 11.
+
 | Step | With `rpm` | With `yum` / `dnf` |
 | :--- | :--- | :--- |
 | **Check if installed** | `rpm -q [package]` | `rpm -q [package]` |
@@ -58,6 +111,7 @@ The following commands were deployed to query, install, and remove packages:
 | Command & Flags | Technical Purpose & Features | Applied Execution Context |
 | :--- | :--- | :--- |
 | **`rpm -i [complete file name]`** | Installs a package file. The complete file name is required, and missing dependencies cause a "Failed dependencies" error. | `rpm -i httpd-2.4.63-13.el10_2.8.x86_64.rpm` |
+| **`rpm -ivh [complete file name]`** | Installs a package file with verbose output and a progress bar. | `rpm -ivh package.rpm` |
 | **`yum install [package]`** | Downloads and installs a package together with its dependencies. | `yum install httpd` |
 | **`dnf install [package]`** | Does the same as `yum install` and asks for confirmation. The `-y` switch answers yes automatically. | `dnf install nginx` |
 
@@ -82,6 +136,7 @@ yum install httpd
 *   **Download:** `yum download httpd` saves `httpd-2.4.63-13.el10_2.8.x86_64.rpm`, a 49 kB file, in the current directory.
 *   **`rpm` install:** `rpm -i` fails with `Failed dependencies`, because it needs `httpd-core` and `system-logos(httpd-logo-ng)`.
 *   **`yum` install:** `yum install httpd` resolves the dependencies and lists `httpd`, 7 dependencies, and 3 weak dependencies, all from the `appstream` repository, which makes 11 packages in total. All 11 packages are then installed.
+
 The `wireshark` example follows the same flow:
 ```bash
 rpm -q wireshark

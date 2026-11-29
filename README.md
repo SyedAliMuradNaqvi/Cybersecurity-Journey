@@ -46,7 +46,7 @@ Focuses on enterprise OS architecture, hypervisor-isolated environments, user ac
 | **🔍 Finding Files** | [Lab 10](./Linux-Systems-Security/10-find-locate/) | File searching with `find` and `locate`, database updates with `updatedb`, and `find` filters for name, type, size, and owner |
 | **📈 Performance Management** | [Lab 11](./Linux-Systems-Security/11-performance-management/) | Process monitoring and termination (`top`, `htop`, `pgrep`, `kill`, `pkill`), network monitoring (`iftop`, `nload`), system activity reporting (`sar`, `sysstat`), and storage and memory monitoring (`iostat`, `atop`, `vmstat`, `uptime`) |
 | **🌐 Network Management** | [Lab 12](./Linux-Systems-Security/12-network-management/) | Static and DHCP addressing, interface configuration with `nmcli`, connectivity testing with `ping`, and secure remote access over SSH |
-| **📦 Package Management** | [Lab 13](./Linux-Systems-Security/13-package-management/) | Package queries and removal with `rpm`, package downloads with `yum`, dependency handling, and installation with `yum` and `dnf` |
+| **📦 Package Management** | [Lab 13](./Linux-Systems-Security/13-package-management/) | Package management concepts and a comparison of `rpm`, `yum`, and `dnf`, package queries and removal with `rpm`, package downloads with `yum`, dependency handling, and installation with `yum` and `dnf` |
 
 #### 🤖 [Track 03: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)
 Strategic study notes, framework mappings, and case evaluations aligning enterprise network security with emerging artificial intelligence risk criteria.

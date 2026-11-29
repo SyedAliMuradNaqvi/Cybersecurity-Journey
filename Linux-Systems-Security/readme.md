@@ -97,7 +97,7 @@ Establishes software installation, dependency handling, and package removal.
 
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
-| **`Lab 13`** | [Package Management](./13-package-management/) | Package queries, installation, and removal with `rpm` (`-q`, `-i`, `-e`), package downloads with `yum download`, dependency failures with `rpm` compared against automatic dependency resolution with `yum install` and `dnf install`, validated through `httpd`, `wireshark`, and `nginx` examples. | ✅ Deployed |
+| **`Lab 13`** | [Package Management](./13-package-management/) | Package management concepts (packages, repositories, low-level and high-level tools), a comparison of `rpm`, `yum`, and `dnf`, package queries, installation, and removal with `rpm` (`-q`, `-i`, `-e`), package downloads with `yum download`, dependency failures with `rpm` compared against automatic dependency resolution with `yum install` and `dnf install`, validated through `httpd`, `wireshark`, and `nginx` examples. | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit

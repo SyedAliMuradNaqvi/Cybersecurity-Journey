@@ -25,10 +25,10 @@ This directory indexes my implementation files, conceptual summaries, and assign
 *   **Completed Deliverables:**
     *   [README.md](./03-software/readme.md): Comprehensive software security retrospective mapping phishing link deception, XSS (reflected and stored), character escaping and Content-Security-Policy, SQL injection and prepared statements, command injection, client-side vs. server-side validation, CSRF tokens, buffer and stack overflows, open vs. closed source trade-offs, app store and package manager signing, bug bounties, and vulnerability tracking (CVE, CVSS, EPSS, KEV).
 
-### 🍪 [Module 04: Preserving Privacy](./04-privacy/)
+### 🍪 [Module 04: Preserving Privacy](./04-privacy/) ✅ Completed
 *   **Directory Location:** `./04-privacy/`
-*   **What to Put in This Module:**
-    *   `README.md`: Deep dive into tracking cookies, web browser session token handling, and anonymization limits.
+*   **Completed Deliverables:**
+    *   [README.md](./04-privacy/readme.md): Comprehensive privacy retrospective mapping browsing history and server logs, the Referer header and referrer policies, browser fingerprinting, session, tracking, third-party and super cookies, URL tracking parameters, private browsing limits, DNS exposure with DoH/DoT, VPN and Tor anonymization limits, and permission management.
 
 ### 🚀 [Capstone: CS50 Cybersecurity Final Project](./final-project/)
 *   **Directory Location:** `./final-project/`

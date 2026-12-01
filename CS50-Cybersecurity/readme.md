@@ -30,7 +30,7 @@ This directory indexes my implementation files, conceptual summaries, and assign
 *   **Completed Deliverables:**
     *   [README.md](./04-privacy/readme.md): Comprehensive privacy retrospective mapping browsing history and server logs, the Referer header and referrer policies, browser fingerprinting, session, tracking, third-party and super cookies, URL tracking parameters, private browsing limits, DNS exposure with DoH/DoT, VPN and Tor anonymization limits, and permission management.
 
-### 🚀 [Capstone: CS50 Cybersecurity Final Project](./final-project/)
+### 🚀 [Capstone: CS50 Cybersecurity Final Project](./final-project/) ✅ Completed
 *   **Directory Location:** `./final-project/`
-*   **What to Put in This Module:**
-    *   `README.md`: Exhaustive project write-up detailing the core architecture, functional scope, and defensive capabilities of your independent final asset.
+*   **Completed Deliverables:**
+    *   [README.md](./final-project/README.md): Final project write-up for a narrated slideshow report on the June 2026 Chick-fil-A credential stuffing attack, mapping the incident timeline, exposed data and response, how credential stuffing works, why hashing and HTTPS did not help, the earlier 2022 to 2023 incident, and defensive recommendations for users and companies.

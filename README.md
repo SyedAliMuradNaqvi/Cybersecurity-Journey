@@ -68,13 +68,6 @@ Programmatic threat analysis, application layer parsing, and cryptographic imple
 | **🍪 Module 04: Privacy** | [Assignment 4](./CS50-Cybersecurity/04-privacy/) | Cookie Auditing, Tracking & Anonymization Limits, Fingerprinting, DoH/DoT Encrypted DNS, Tor Onion Routing ✅ |
 | **🚀 Capstone Report** | [Final Project](./CS50-Cybersecurity/final-project/) | Chick-fil-A Credential Stuffing Incident Analysis (June 2026), Account Takeover, MFA, Passkeys, Rate Limiting, Breached-Password Screening ✅ |
 
-#### 🧪 [Track 05: TryHackMe — Cyber Security 101 Track](./TryHackMe-Cyber-Security-101/)
-Hands-on labs from TryHackMe's Cyber Security 101 path, completed in an authorised environment and paired with the defensive lesson behind each technique.
-
-| Module / Category | Lab | Focus & Key Technologies |
-| :--- | :--- | :--- |
-| **🚀 Module 01: Start Your Cyber Security Journey** | [Room 01+](./TryHackMe-Cyber-Security-101/01-start-your-cyber-security-journey/) | Offensive vs. Defensive Roles, Directory Enumeration (`dirb`), HTTP Status Codes, URL Manipulation, Broken Access Control, Admin Authentication 🔄 |
-
 ---
 
 ### 💻 Primary Technical Toolkit
@@ -84,6 +77,5 @@ Hands-on labs from TryHackMe's Cyber Security 101 path, completed in an authoris
 *   **Linux & Systems Administration:** Filesystem navigation, file and directory management, text editing, command operators and pipelines, user and group management, file permission enforcement, backup and compression, task scheduling with cron, disk management, logical volume management, swap space, kernel modules, file searching, performance monitoring, network management, package management.
 *   **Incident Response & AI Security:** Forensic kill-chain isolation, network-layer incident remediation, AI pipeline poisoning and exfiltration defense, human-in-the-loop (HITL) policy enforcement, orchestration subnet isolation, shadow AI traffic fingerprinting, multi-agent blast radius segregation, trust-boundary validation, compliance auditing baselines.
 *   **Application & Cryptographic Security:** Threat matrix risk-usability balancing, parameterized query defenses, secure bounds checking, password-space brute-force modeling, cryptographic hashing and salting.
-*   **Hands-On Security Labs (TryHackMe):** TryHackMe OS, `dirb`, web content discovery, forced browsing, access control validation, offensive vs. defensive security mindsets.
 
      "Security is a journey, not a destination.”

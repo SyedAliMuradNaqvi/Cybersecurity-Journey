@@ -34,3 +34,4 @@ This directory indexes my implementation files, conceptual summaries, and assign
 *   **Directory Location:** `./final-project/`
 *   **Completed Deliverables:**
     *   [README.md](./final-project/README.md): Final project write-up for a narrated slideshow report on the June 2026 Chick-fil-A credential stuffing attack, mapping the incident timeline, exposed data and response, how credential stuffing works, why hashing and HTTPS did not help, the earlier 2022 to 2023 incident, and defensive recommendations for users and companies.
+    *   [CS50_Final_Project_Slides.pptx](./final-project/CS50_Final_Project_Slides.pptx): Nine-slide PowerPoint deck used for the narrated video report.

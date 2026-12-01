@@ -67,6 +67,13 @@ Programmatic threat analysis, application layer parsing, and cryptographic imple
 | **💻 Module 03: Software** | [Assignment 3](./CS50-Cybersecurity/03-software/) | Cross-Site Scripting (XSS), CSRF, Buffer Overflows, Input Validation, SQL Injection (SQLi), Parameterized Queries ✅ |
 | **🍪 Module 04: Privacy** | [Assignment 4](./CS50-Cybersecurity/04-privacy/) | Cookie Auditing, Tracking & Anonymization Limits, Fingerprinting, DoH/DoT Encrypted DNS, Tor Onion Routing ✅ |
 | **🚀 Capstone Report** | [Final Project](./CS50-Cybersecurity/final-project/) | Chick-fil-A Credential Stuffing Incident Analysis (June 2026), Account Takeover, MFA, Passkeys, Rate Limiting, Breached-Password Screening ✅ |
+
+#### 🧪 [Track 05: TryHackMe — Cyber Security 101 Track](./TryHackMe-Cyber-Security-101/)
+Hands-on labs from TryHackMe's Cyber Security 101 path, completed in an authorised environment and paired with the defensive lesson behind each technique.
+
+| Module / Category | Lab | Focus & Key Technologies |
+| :--- | :--- | :--- |
+| **🚀 Module 01: Start Your Cyber Security Journey** | [Room 01+](./TryHackMe-Cyber-Security-101/01-start-your-cyber-security-journey/) | Offensive vs. Defensive Roles, Directory Enumeration (`dirb`), HTTP Status Codes, URL Manipulation, Broken Access Control, Admin Authentication 🔄 |
 ---
 
 ### 💻 Primary Technical Toolkit

@@ -32,15 +32,15 @@ Offensive security is about thinking like an attacker to find weaknesses before 
 | **Sarah** | Tries logging in to the bank website with common passwords on a test account to see whether it accepts weak ones | 🔴 **Offensive** — probing for weaknesses |
 | **Mike** | Adds a firewall rule that blocks suspicious login attempts | 🔵 **Defensive** — preventing and blocking attacks |
 
-[![Offensive vs defensive scenario](/images/m01-r01-offensive-vs-defensive.png)](/images/m01-r01-offensive-vs-defensive.png)
-*📷 [View full image](/images/m01-r01-offensive-vs-defensive.png)*
+[![Offensive vs defensive scenario](./images/m01-r01-offensive-vs-defensive.png)](./images/m01-r01-offensive-vs-defensive.png)
+*📷 [View full image](./images/m01-r01-offensive-vs-defensive.png)*
 
 ### 🏦 Task 2: Exploring the Fake Bank Application
 
 I opened `http://fakebank.thm/` in the lab browser and reviewed the customer view: the logged-in user's account number (`8881`), a current account with a negative balance, and a credit card with approval pending. This established the starting state before any testing.
 
-[![Fakebank customer view](../images/m01-r01-fakebank-home.png)](../images/m01-r01-fakebank-home.png)
-*📷 [View full image](../images/m01-r01-fakebank-home.png)*
+[![Fakebank customer view](./images/m01-r01-fakebank-home.png)](./images/m01-r01-fakebank-home.png)
+*📷 [View full image](./images/m01-r01-fakebank-home.png)*
 
 ### 🔎 Task 3: Discovering Hidden Pages with `dirb`
 
@@ -57,15 +57,15 @@ The scan found **2 pages**:
 | `/bank-transfer` | `CODE:200` | Page exists and is directly accessible |
 | `/images` | `CODE:301` | Redirect — an images directory |
 
-[![dirb scan results](../images/m01-r01-dirb-scan.png)](../images/m01-r01-dirb-scan.png)
-*📷 [View full image](../images/m01-r01-dirb-scan.png)*
+[![dirb scan results](./images/m01-r01-dirb-scan.png)](./images/m01-r01-dirb-scan.png)
+*📷 [View full image](./images/m01-r01-dirb-scan.png)*
 
 ### 🚪 Task 4: Accessing the Hidden Admin Page
 
 I browsed directly to the discovered path by editing the URL to `http://fakebank.thm/bank-transfer`. The page loaded as an **Admin Portal** with no login prompt at all. From there I deposited **$2,000** into account `8881`, which changed the account's balance.
 
-[![Admin portal reached by URL manipulation](../images/m01-r01-admin-portal.png)](../images/m01-r01-admin-portal.png)
-*📷 [View full image](../images/m01-r01-admin-portal.png)*
+[![Admin portal reached by URL manipulation](./images/m01-r01-admin-portal.png)](./images/m01-r01-admin-portal.png)
+*📷 [View full image](./images/m01-r01-admin-portal.png)*
 
 > The page was never linked from the public site, but hiding a page is not the same as protecting it. Anyone who guesses or discovers the URL gets full admin functionality.
 

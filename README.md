@@ -66,7 +66,7 @@ Programmatic threat analysis, application layer parsing, and cryptographic imple
 | **🖥️ Module 02: Systems** | [Assignment 2](./CS50-Cybersecurity/02-systems/) | Packet Inspection, Chrome DevTools, HTTP vs. HTTPS Plaintext Analysis, TLS Certificates, Session Hijacking, VPN Tunnel Topology, Port Blocking, Firewalls, CIA Triad Threat Matrices, Defense-In-Depth ✅ |
 | **💻 Module 03: Software** | [Assignment 3](./CS50-Cybersecurity/03-software/) | Cross-Site Scripting (XSS), CSRF, Buffer Overflows, Input Validation, SQL Injection (SQLi), Parameterized Queries ✅ |
 | **🍪 Module 04: Privacy** | [Assignment 4](./CS50-Cybersecurity/04-privacy/) | Cookie Auditing, Tracking & Anonymization Limits, Fingerprinting, DoH/DoT Encrypted DNS, Tor Onion Routing ✅ |
-| **🚀 Capstone Implementation** | [Final Project](./CS50-Cybersecurity/final-project/) | End-to-End Secure Software or Automated Infrastructure Defensive Tooling |
+| **🚀 Capstone Report** | [Final Project](./CS50-Cybersecurity/final-project/) | Chick-fil-A Credential Stuffing Incident Analysis (June 2026), Account Takeover, MFA, Passkeys, Rate Limiting, Breached-Password Screening ✅ |
 ---
 
 ### 💻 Primary Technical Toolkit

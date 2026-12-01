@@ -32,8 +32,8 @@ Offensive security is about thinking like an attacker to find weaknesses before 
 | **Sarah** | Tries logging in to the bank website with common passwords on a test account to see whether it accepts weak ones | 🔴 **Offensive** — probing for weaknesses |
 | **Mike** | Adds a firewall rule that blocks suspicious login attempts | 🔵 **Defensive** — preventing and blocking attacks |
 
-[![Offensive vs defensive scenario](../images/m01-r01-offensive-vs-defensive.png)](../images/m01-r01-offensive-vs-defensive.png)
-*📷 [View full image](../images/m01-r01-offensive-vs-defensive.png)*
+[![Offensive vs defensive scenario](/images/m01-r01-offensive-vs-defensive.png)](/images/m01-r01-offensive-vs-defensive.png)
+*📷 [View full image](/images/m01-r01-offensive-vs-defensive.png)*
 
 ### 🏦 Task 2: Exploring the Fake Bank Application
 

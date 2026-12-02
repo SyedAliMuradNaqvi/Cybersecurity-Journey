@@ -98,6 +98,13 @@ Establishes software installation, dependency handling, and package removal.
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
 | **`Lab 13`** | [Package Management](./13-package-management/) | Package management concepts (packages, repositories, low-level and high-level tools), a comparison of `rpm`, `yum`, and `dnf`, package queries, installation, and removal with `rpm` (`-q`, `-i`, `-e`), package downloads with `yum download`, dependency failures with `rpm` compared against automatic dependency resolution with `yum install` and `dnf install`, validated through `httpd`, `wireshark`, and `nginx` examples. | ✅ Deployed |
+
+### 📜 Shell Scripting
+Establishes how the shell works and how to automate tasks with bash scripts.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 14`** | [Shell Scripting](./14-shell-scripting/) | Shell architecture and shell types (`bash`, `sh`, `ksh`, `csh`), script structure (shebang, comments, commands, statements), script creation and execution (`nano`, `chmod a+x`, `./`), variables, user input (`read`) and output (`echo`), and control flow with `if`/`else` and `for` loops, validated through seven working scripts. | ✅ Deployed |
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -113,3 +120,4 @@ Establishes software installation, dependency handling, and package removal.
 *   **Performance Monitoring:** `top`, `htop`, `pstree`, `pgrep`, `kill`, `pkill`, `iftop`, `nload`, `sar`, `iostat`, `atop`, `vmstat`, `uptime`
 *   **Network Management:** `ip a`, `ifconfig`, `nmcli`, `ping`, `ssh`, `sshd`
 *   **Package Management:** `rpm -q`, `rpm -i`, `rpm -e`, `yum download`, `yum install`, `dnf install`
+*   **Shell Scripting:** `bash`, shebang, `echo`, `read`, variables, `if`/`else`, `for`, `chmod a+x`

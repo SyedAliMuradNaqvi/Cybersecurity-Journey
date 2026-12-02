@@ -62,12 +62,9 @@ Programmatic threat analysis, application layer parsing, and cryptographic imple
 
 | Module / Category | Lab / Assignment | Focus & Key Technologies |
 | :--- | :--- | :--- |
-| **🔐 Module 00: Accounts** | [Assignment 0](./CS50-Cybersecurity/00-accounts/) | Authentication Engineering, Brute-Force Math, MFA, Passkeys, NIST SP 800-63B ✅ |
-| **💾 Module 01: Data** | [Assignment 1](./CS50-Cybersecurity/01-data/) | Hashing (SHA-256), Salting, Asymmetric Key Pairs (RSA), Ransomware Forensics ✅ |
-| **🖥️ Module 02: Systems** | [Assignment 2](./CS50-Cybersecurity/02-systems/) | Packet Inspection, Chrome DevTools, HTTP vs. HTTPS Plaintext Analysis, TLS Certificates, Session Hijacking, VPN Tunnel Topology, Port Blocking, Firewalls, CIA Triad Threat Matrices, Defense-In-Depth ✅ |
-| **💻 Module 03: Software** | [Assignment 3](./CS50-Cybersecurity/03-software/) | Cross-Site Scripting (XSS), CSRF, Buffer Overflows, Input Validation, SQL Injection (SQLi), Parameterized Queries ✅ |
-| **🍪 Module 04: Privacy** | [Assignment 4](./CS50-Cybersecurity/04-privacy/) | Cookie Auditing, Tracking & Anonymization Limits, Fingerprinting, DoH/DoT Encrypted DNS, Tor Onion Routing ✅ |
-| **🚀 Capstone Report** | [Final Project](./CS50-Cybersecurity/final-project/) | Chick-fil-A Credential Stuffing Incident Analysis (June 2026), Account Takeover, MFA, Passkeys, Rate Limiting, Breached-Password Screening ✅ |
+| **🔐 Accounts & Data Security** | [Modules 00-01](./CS50-Cybersecurity/) | Authentication Engineering, Brute-Force Math, MFA, Passkeys, NIST SP 800-63B, Hashing, Salting, Asymmetric Key Pairs (RSA), Ransomware Forensics ✅ |
+| **🖥️ Systems & Software Security** | [Modules 02-03](./CS50-Cybersecurity/) | Packet Inspection, HTTP vs. HTTPS, TLS Certificates, Session Hijacking, VPN, Firewalls, Defense-In-Depth, XSS, CSRF, SQL Injection (SQLi), Buffer Overflows, Parameterized Queries ✅ |
+| **🍪 Privacy & Capstone Report** | [Module 04 + Final Project](./CS50-Cybersecurity/) | Cookie Auditing, Fingerprinting, DoH/DoT Encrypted DNS, Tor Onion Routing, Chick-fil-A Credential Stuffing Incident Analysis (June 2026) ✅ |
 
 ---
 

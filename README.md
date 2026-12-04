@@ -59,11 +59,9 @@ Programmatic threat analysis, application layer parsing, and cryptographic imple
 ---
 
 ### 💻 Primary Technical Toolkit
-*   **Platforms & Tools:** Cisco Packet Tracer, Huawei eNSP, Cisco IOS CLI, Huawei VRP CLI, VMware Workstation Pro, Rocky Linux, Python, SQL, C, Chrome DevTools.
-*   **Frameworks & Standards:** NIST SP 800-63B, OWASP Agentic Top 10, ISO 42001, Google SAIF, CIA Triad, Defense-in-Depth, Model Context Protocol (MCP), Agent-to-Agent (A2A).
-*   **Network Engineering:** Routing design (OSPF, RIP), ACLs, NAT/PAT, VLAN segmentation, inter-VLAN routing, 802.1Q trunking, port security, RSTP, VTP hardening, HSRP, EtherChannel, IPv6 routing, RBAC.
-*   **Linux & Systems Administration:** Filesystem navigation, file and directory management, text editing, command operators and pipelines, user and group management, file permission enforcement, backup and compression, task scheduling with cron, disk management, logical volume management, swap space, kernel modules, file searching, performance monitoring, network management, package management, shell scripting.
-*   **Incident Response & AI Security:** Forensic kill-chain isolation, network-layer incident remediation, AI pipeline poisoning and exfiltration defense, human-in-the-loop (HITL) policy enforcement, orchestration subnet isolation, shadow AI traffic fingerprinting, multi-agent blast radius segregation, trust-boundary validation, compliance auditing baselines.
-*   **Application & Cryptographic Security:** Threat matrix risk-usability balancing, parameterized query defenses, secure bounds checking, password-space brute-force modeling, cryptographic hashing and salting.
+*   **Networking:** Cisco Packet Tracer, Huawei eNSP, OSPF and RIP routing, VLANs and 802.1Q trunking, ACLs, NAT/PAT, RSTP, HSRP, EtherChannel, IPv6, port security.
+*   **Linux & Systems Administration:** Rocky Linux, VMware Workstation Pro, user and permission management (including ACLs), disk and LVM management, cron scheduling, backup and compression, performance and network monitoring, package management, shell scripting.
+*   **Command Line & Tools:** Cisco IOS CLI, Huawei VRP CLI, Linux command line, Bash scripting.
+*   **Security Knowledge (Coursework):** Authentication and MFA, cryptography (hashing, salting, public-key encryption), TLS/HTTPS, firewalls and VPNs, web application vulnerabilities (XSS, CSRF, SQL injection), privacy risks, and frameworks including NIST SP 800-63B, OWASP, ISO 42001, Google SAIF, CIA Triad, Defense-in-Depth, and AI risk governance (agentic AI, MCP, A2A).
 
      "Security is a journey, not a destination.”

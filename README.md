@@ -50,7 +50,7 @@ Study notes, framework mappings, and case evaluations on AI security risks and g
 #### 🎓 [Track 04: Introduction to Cybersecurity — Harvard University (CS50)](./CS50-Cybersecurity/)
 Coursework on securing accounts, data, systems, software, and privacy, including a final project analyzing a real-world breach.
 
-| Module / Category | Lab / Assignment | Focus & Key Technologies |
+| Module / Category | Assignment | Focus & Key Technologies |
 | :--- | :--- | :--- |
 | **🔐 Accounts & Data Security** | [Modules 00-01](./CS50-Cybersecurity/) | Authentication Engineering, Brute-Force Math, MFA, Passkeys, NIST SP 800-63B, Hashing, Salting, Asymmetric Key Pairs (RSA), Ransomware Forensics ✅ |
 | **🖥️ Systems & Software Security** | [Modules 02-03](./CS50-Cybersecurity/) | Packet Inspection, HTTP vs. HTTPS, TLS Certificates, Session Hijacking, VPN, Firewalls, Defense-In-Depth, XSS, CSRF, SQL Injection (SQLi), Buffer Overflows, Parameterized Queries ✅ |

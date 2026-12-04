@@ -7,113 +7,115 @@ Tracks hands-on labs and topology files completed at Corvit Systems.
 ## 🛠️ Core Routing & Infrastructure Fundamentals
 
 *   [Lab 01: Configuring Static Routing with Two Routers](./01-static-routing-2r/)
-    *   **Description:** Manual path configuration across distinct subnets using FastEthernet connections. Fully verified using CMD diagnostics.
-    *   **Included Assets:** Network topology screenshot and full CLI configuration documentation.
+    *   **Description:** Configured static routes between two routers to connect separate subnets over FastEthernet links. Verified with CMD ping tests.
+    *   **Included Assets:** Network topology screenshot and CLI configuration documentation.
 
 *   [Lab 02: Configuring a Cisco Router as a DHCP Server](./02-router-dhcp-server/)
-    *   **Description:** Configuring a router to dynamically distribute IP parameters to local subnet hosts via a network switch for infrastructure resilience. Fully verified via CMD client pings.
-    *   **Included Assets:** Operational markdown configurations.
+    *   **Description:** Configured a router as a DHCP server that assigns IP settings to hosts on a local subnet through a switch. Verified with CMD ping tests from the clients.
+    *   **Included Assets:** Configuration documentation in markdown.
 
-*   [Lab 03: Centralized WLAN Architecture via Cisco 2504 WLC](./03-wlc-wireless-lan/)
-    *   **Description:** Enterprise wireless access layer deployment utilizing a Cisco 2504 WLC and a Lightweight Access Point (LAP). Centralized administration configured via a Management PC Web GUI, implementing secure WPA2-PSK encryption, and leveraging a centralized router gateway for dynamic DHCP host addressing.
-    *   **Included Assets:** Centralized controller deployment markdown configurations.
+*   [Lab 03: Centralized WLAN with a Cisco 2504 WLC](./03-wlc-wireless-lan/)
+    *   **Description:** Deployed a wireless network with a Cisco 2504 WLC and a lightweight access point (LAP). Configured the controller through its web GUI from a management PC, secured the WLAN with WPA2-PSK, and used a router as the DHCP gateway for wireless clients.
+    *   **Included Assets:** WLC configuration documentation.
 
-*   [Lab 04: Advanced Static Routing with Three Routers](./04-static-routing-3r/)
-    *   **Description:** Engineering a multi-hop transit network topology leveraging three interconnected routers and multiple LAN segments. Path navigation across hidden subnet spaces was completely established utilizing manually injected static routing sequences.
-    *   **Included Assets:** Multi-hop configuration markup documents.
+*   [Lab 04: Static Routing with Three Routers](./04-static-routing-3r/)
+    *   **Description:** Built a multi-hop network with three routers and several LAN segments, using static routes to reach remote subnets.
+    *   **Included Assets:** Multi-hop configuration documentation.
 
 *   [Lab 05: Dynamic Routing Configuration using RIP](./05-rip-routing-3r/)
-    *   **Description:** Implementing a dynamic routing architecture across a three-router backbone. Manual routes are completely removed and replaced with the Routing Information Protocol (RIP), enabling autonomous network discovery and automatic path updates across all LAN environments.
-    *   **Included Assets:** Network topology screenshot and full RIP CLI configuration markup documentation.
+    *   **Description:** Replaced static routes with RIP on a three-router network, so the routers learn and update paths to all LANs automatically.
+    *   **Included Assets:** Network topology screenshot and RIP configuration documentation.
 
 *   [Lab 06: Single-Area OSPF Dynamic Routing Configuration](./06-ospf-routing-3r/)
-    *   **Description:** Setting up an enterprise-grade dynamic routing environment across three routers using Open Shortest Path First (OSPF) Process ID 1 within Area 1. Fully verified via neighbor status checks and multi-hop ICMP diagnostics.
-    *   **Included Assets:** Network topology screenshot and full operational CLI configuration logs.
+    *   **Description:** Configured single-area OSPF (process ID 1, Area 1) across three routers. Verified with neighbor status checks and multi-hop ping tests.
+    *   **Included Assets:** Network topology screenshot and CLI configuration logs.
 
 *   [Lab 07: Multi-Area OSPF Dynamic Routing Configuration](./07-multi-area-ospf-3r/)
-    *   **Description:** Implementing an advanced dynamic hierarchical routing architecture using Multi-Area OSPF Process ID 1. Isolated localized subnets into distinct backbone (Area 0) and non-backbone (Area 1 and Area 2) areas, fully verified via Area Border Router (ABR) validation and dynamic path tracking.
-    *   **Included Assets:** Network topology screenshot and full multi-area CLI configuration documentation.
+    *   **Description:** Configured multi-area OSPF (process ID 1) with Area 0 as the backbone and Areas 1 and 2 as non-backbone areas. Verified the Area Border Routers (ABRs) and traced paths between areas.
+    *   **Included Assets:** Network topology screenshot and multi-area CLI configuration documentation.
 
 *   [Lab 08: OSPF DR/BDR Election and Priority Tuning](./08-ospf-dr-bdr-election/)
-    *   **Description:** Testing protocol behaviors over a multi-access PT-Switch broadcast fabric. Manipulated OSPF Designated Router (DR) and Backup Designated Router (BDR) election paths by adjusting interface priorities and performing real-time process clears.
-    *   **Included Assets:** Sequential topology screenshots and manual tuning CLI configuration markdown logs.
+    *   **Description:** Tested OSPF Designated Router (DR) and Backup Designated Router (BDR) election on a multi-access switched network by changing interface priorities and clearing the OSPF process.
+    *   **Included Assets:** Sequential topology screenshots and CLI configuration logs.
 
 ---
 
 ## 🛡️ Network Layer Firewalls & Perimeter Security
 
-*   [Lab 09: Hardening Infrastructure via Standard and Extended Access Control Lists (ACLs)](./09-standard-extended-acls/)
-    *   **Description:** Implementing granular security filters over a local switch infrastructure. Deployed standard ACL policies to block targeted host ICMP traffic and deployed extended port-based ACL rules utilizing Port 23 parameters to mitigate unauthorized administrative sessions.
-    *   **Included Assets:** Contextual step-by-step screenshots and complete port-filtering CLI logs.
+*   [Lab 09: Standard and Extended Access Control Lists (ACLs)](./09-standard-extended-acls/)
+    *   **Description:** Configured a standard ACL to block ICMP traffic from a specific host, and an extended ACL on port 23 to block unauthorized Telnet sessions.
+    *   **Included Assets:** Step-by-step screenshots and ACL CLI logs.
 
-*   [Lab 10: Deploying Edge Perimeter Protection via Static, Dynamic, and PAT Address Translation](./10-static-dynamic-nat-pat/)
-    *   **Description:** Architecting external identity masking perimeters on an edge gateway router. Deployed static one-to-one mapping allocations, dynamic pool matching matrices, and port address overload filters to secure internal subnets from public mapping collection.
-    *   **Included Assets:** Chronological architecture screenshots and complete translation rule CLI logs.
+*   [Lab 10: Static NAT, Dynamic NAT, and PAT](./10-static-dynamic-nat-pat/)
+    *   **Description:** Configured static NAT, dynamic NAT with an address pool, and PAT (overload) on an edge router, so internal hosts reach outside networks through translated addresses.
+    *   **Included Assets:** Step-by-step screenshots and NAT rule CLI logs.
 
-*   [Lab 11: Gateway Redundancy and High-Availability Hardening via Hot Standby Router Protocol (HSRP)](./11-hsrp-gateway-redundancy/)
-    *   **Description:** Securing edge gateway parameters against single-point-of-failure vulnerabilities. Configured a high-availability active/standby router cluster sharing a unified virtual IP mapping perimeter, assigned custom bridge weights to force traffic paths, and deployed preemptive recovery controls to automate failover convergence across OSPF Area 1 environments.
-    *   **Included Assets:** Physical interface blackout failover screenshots and active standby role verification logs.
+*   [Lab 11: Gateway Redundancy with Hot Standby Router Protocol (HSRP)](./11-hsrp-gateway-redundancy/)
+    *   **Description:** Configured HSRP with an active and a standby router sharing a virtual gateway IP address. Set priorities and preemption, and tested failover in an OSPF Area 1 network.
+    *   **Included Assets:** Interface-down failover screenshots and HSRP role verification logs.
 
 ---
 
 ## 🔌 Layer-2 Switching Security & Loop Optimization
 
-*   [Lab 12: Layer-2 Broadcast Isolation via VLAN Segmentation and PortFast Optimization](./12-vlan-segmentation-portfast/)
-    *   **Description:** Provisioning logical security boundaries over a multilayer switch infrastructure. Structured discrete VLAN environments to prevent horizontal broadcast propagation and injected STP PortFast commands to enforce instantaneous link convergence on endpoint ports.
-    *   **Included Assets:** Sequential forwarding screenshots and VLAN assignment CLI markup configurations.
+*   [Lab 12: VLAN Segmentation and PortFast](./12-vlan-segmentation-portfast/)
+    *   **Description:** Created VLANs on a multilayer switch to separate broadcast domains, and enabled STP PortFast on endpoint ports for faster link start-up.
+    *   **Included Assets:** Forwarding screenshots and VLAN assignment CLI configurations.
 
-*   [Lab 13: Inter-VLAN Routing and Layer-3 Access Hardening via Multilayer Switch Virtual Interfaces (SVIs)](./13-inter-vlan-routing-3560/)
-    *   **Description:** Orchestrating dynamic inter-zone communication vectors using a 3560 Multilayer Switch core. Initialized isolated SVI gateways for segmented HR, ADMIN, and GUEST subnets, deployed edge PortFast fast-start link mappings, and engaged layer-3 routing maps to achieve secure intra-switch data conveyance.
-    *   **Included Assets:** Localized segment breakdown screenshot and advanced inter-vlan hardware configuration logs.
+*   [Lab 13: Inter-VLAN Routing with Multilayer Switch SVIs](./13-inter-vlan-routing-3560/)
+    *   **Description:** Configured inter-VLAN routing with switch virtual interfaces (SVIs) on a Cisco 3560 multilayer switch for the HR, ADMIN, and GUEST VLANs, with PortFast on edge ports.
+    *   **Included Assets:** Segment screenshot and inter-VLAN CLI configuration logs.
 
-*   [Lab 14: Configuring IEEE 802.1Q VLAN Trunking Protocols Between Multilayer Switches](./14-vlan-trunking-3560/)
-    *   **Description:** Engineering a core backbone interconnection fabric between two 3560 switches. Implemented explicit manual dot1q encapsulation rules and forced administrative trunking modes to multiplex multi-VLAN broadcast domains across a unified data pathway.
-    *   **Included Assets:** Backbone link connectivity screenshot and explicit trunk verification diagnostics.
+*   [Lab 14: Configuring IEEE 802.1Q VLAN Trunking Between Multilayer Switches](./14-vlan-trunking-3560/)
+    *   **Description:** Configured an IEEE 802.1Q trunk between two Cisco 3560 switches, using manual dot1q encapsulation and forced trunk mode to carry multiple VLANs over one link.
+    *   **Included Assets:** Link connectivity screenshot and trunk verification output.
 
-*   [Lab 15: Layer-2 Access Port Hardening via MAC Address Binding and Flood Mitigation (Port Security)](./15-port-security-hardening/)
-    *   **Description:** Hardening access interfaces against layer-2 hardware profile attacks. Formulated explicit Port Security parameters on a 3560 switch (SW1) following a global interface purge strategy. Applied manual static MAC address white-listing, forced access port parameters, rapid edge port convergence optimization (PortFast), and strict maximum host caps. Validated real-time err-disable port lockouts during cross-port testing and implemented administrative shutdown/no-shutdown recovery sequences.
-    *   **Included Assets:** Accurate topology routing mapping screenshot and full interface isolation CLI logs.
+*   [Lab 15: Port Security: MAC Address Binding and Flood Mitigation](./15-port-security-hardening/)
+    *   **Description:** Configured port security on a Cisco 3560 switch (SW1) with static MAC address entries, access mode, PortFast, and a maximum number of hosts per port. Tested violations that put a port into err-disabled state, then recovered it with shutdown and no shutdown. This reduces the risk of Layer-2 attacks such as MAC flooding.
+    *   **Included Assets:** Topology screenshot and interface CLI logs.
 
-*   [Lab 16: Layer-2 Loop Mitigation, Rapid STP (RSTP) Convergence, and Spanning Tree Path Engineering](./16-rapid-stp-priority-tuning/)
-    *   **Description:** Hardening redundant network topologies against Layer-2 loop degradation. Upgraded the spanning-tree engine to IEEE 802.1w Rapid-PVST parameters to enforce sub-second fail-over convergence and injected manual bridge priorities, port priorities, and interface costs to execute deterministic path selection.
-    *   **Included Assets:** Parallel trunk link status screenshots and complete RSTP role mapping CLI logs.
+*   [Lab 16: Rapid STP (RSTP) and Spanning Tree Path Control](./16-rapid-stp-priority-tuning/)
+    *   **Description:** Upgraded spanning tree to Rapid-PVST (IEEE 802.1w) for faster failover, and set bridge priorities, port priorities, and interface costs to control which paths are used.
+    *   **Included Assets:** Parallel trunk status screenshots and RSTP role CLI logs.
 
-*   [Lab 17: Centralized VLAN Orchestration and Infrastructure Hardening via VLAN Trunking Protocol (VTP)](./17-vtp-domain-hardening/)
-    *   **Description:** Securing dynamic database automation protocols across a multi-switch backbone environment. Established explicit domain MD5 authentication parameters and systematically evaluated Server, Client role constraints, and Transparent isolation states to protect database revisions from external disruption.
-    *   **Included Assets:** Localized database verification maps and complete VTP diagnostic state logs.
+*   [Lab 17: VLAN Trunking Protocol (VTP) with Domain Authentication](./17-vtp-domain-hardening/)
+    *   **Description:** Configured VTP with a domain password (MD5 authentication) and tested Server, Client, and Transparent modes to control how VLAN information is shared across switches.
+    *   **Included Assets:** VLAN database verification screenshots and VTP status logs.
 
-*   [Lab 18: High-Availability Link Aggregation and Interface Bundling via EtherChannel](./18-etherchannel-link-aggregation/)
-    *   **Description:** Engineering logical high-bandwidth trunk pathways using Cisco EtherChannel technologies. Configured dynamic link aggregation across redundant physical ports using Link Aggregation Control Protocol (LACP), established path load-balancing parameters, and analyzed loop-free logical bundle behaviors in a multi-switch distribution fabric.
-    *   **Included Assets:** Dynamic trunk aggregation verification screenshots and operational etherchannel summary CLI logs.
+*   [Lab 18: Link Aggregation with EtherChannel (LACP)](./18-etherchannel-link-aggregation/)
+    *   **Description:** Configured EtherChannel with LACP to bundle redundant physical ports into one logical link, set load-balancing parameters, and checked loop-free behavior across multiple switches.
+    *   **Included Assets:** Aggregation verification screenshots and EtherChannel summary CLI logs.
 
 ---
 
 ## 🌐 Next-Generation Routing Architecture
 
-*   [Lab 19: Multi-Hop Transit Infrastructure and Network Navigation via IPv6 Static Routing](./19-ipv6-static-routing-multi-hop/)
-    *   **Description:** Migrating infrastructure architecture to next-generation addressing principles. Activated global IPv6 unicast routing engines across three interconnected routers, manually engineered static route profiles to span intermediate transit boundaries, and verified end-to-end multi-hop data forwarding via cross-network ICMPv6 diagnostics.
-    *   **Included Assets:** Verified multi-subnet ICMPv6 completion screenshots and advanced next-hop routing lookups.
+*   [Lab 19: IPv6 Static Routing Across Multiple Hops](./19-ipv6-static-routing-multi-hop/)
+    *   **Description:** Enabled IPv6 unicast routing on three routers and configured static IPv6 routes across intermediate hops. Verified end-to-end connectivity with ICMPv6 ping.
+    *   **Included Assets:** ICMPv6 success screenshots and next-hop routing lookups.
 
 ---
 
 ## 🇨🇳 Huawei Enterprise Networking (eNSP)
 
-*   [Lab 20: Cross-Vendor Command Translation and Infrastructure Navigation via Huawei VRP](./20-huawei-vrp-routing-fundamentals/)
-    *   **Description:** Adapting infrastructure engineering methodologies to the Huawei Versatile Routing Platform (VRP) environment within the eNSP simulation ecosystem. Initialized system-view controls, managed platform privilege levels, mapped interface IP parameters, and documented cross-vendor command matrices to establish baseline management compatibility.
-    *   **Included Assets:** Huawei eNSP `.topo` network emulation layout file, operational topology screenshots, and verified `display` routing matrix diagnostic outputs.
-      
+*   [Lab 20: Huawei VRP Routing Fundamentals (Cisco-to-Huawei Commands)](./20-huawei-vrp-routing-fundamentals/)
+    *   **Description:** Applied Cisco routing skills to the Huawei Versatile Routing Platform (VRP) in the eNSP simulator: used system-view, managed privilege levels, configured interface IP addresses, and documented the Cisco-to-Huawei command equivalents.
+    *   **Included Assets:** Huawei eNSP `.topo` topology file, topology screenshots, and `display` command outputs.
+
 ---
 
 ## 🛡️ Administrative Plane Hardening & Access Control
 
-*   [Lab 21: Infrastructure Access Control Hardening via Local Privilege Tiers, Customized RBAC, and Line Authentication Mappings](./21-privilege-levels-rbac-hardening/)
-    *   **Description:** Enforcing the cryptographic Principle of Least Privilege over device management planes. Provisioned distinct localized user database profiles, isolated administrative access bounds across explicit custom privilege tiers, and restricted operational command sets per user profile to protect the core infrastructure control planes from unauthorized configuration actions.
-    *   **Included Assets:** Privilege tier verification diagrams and local AAA line authentication logs.
+*   [Lab 21: Privilege Levels, Custom RBAC, and Line Authentication](./21-privilege-levels-rbac-hardening/)
+    *   **Description:** Applied the Principle of Least Privilege to device management access: created local user accounts, defined custom privilege levels, and limited the commands each user can run.
+    *   **Included Assets:** Privilege level verification diagrams and local AAA line authentication logs.
 
 ---
 
 ## 🏆 Practical Engineering Assessments & Milestones
 
-*   [Test Lab 01: CCNA Mid-Term Comprehensive Practical Skills Examination](./Test-lab-01/)
-    *   **Description:** A rigorous, independent capstone evaluation reviewing and consolidating all technical network competencies from Labs 01 to 10, 12 to 15. Integrated enterprise wireless topologies (WLC/LAP), a multi-hop OSPF link-state routing backbone, dynamic NAT/PAT perimeter obfuscation, HSRP high-availability gateways, Router-on-a-Stick subinterface grouping matrices, and access layer switch port-security/PortFast hardening on a singular converged deployment.
-    *   **Included Assets:** Multi-hop topology mapping diagram and full end-to-end interface lookup validation counters.
+*   [Test Lab 01: CCNA Mid-Term Practical Exam](./Test-lab-01/)
+    *   **Description:** A practical CCNA mid-term exam lab that combines skills from Labs 01 to 10 and 12 to 15 on one network: wireless (WLC/LAP), a multi-hop OSPF backbone, dynamic NAT/PAT, Router-on-a-Stick inter-VLAN routing, and access-layer port security with PortFast.
+    *   **Included Assets:** Multi-hop topology diagram and end-to-end validation output.
+
+---

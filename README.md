@@ -1,26 +1,26 @@
 # 🛡️ Cybersecurity Journey Portfolio
 
-Welcome to my cybersecurity repository. This portfolio documents my theoretical knowledge, practical skills, and hands-on laboratory exercises in infrastructure configuration, vulnerability identification, and defensive security.
+Welcome to my cybersecurity portfolio. It documents my hands-on networking and Linux administration labs, together with coursework in cybersecurity fundamentals and security governance.
 
 ---
 
 ### 👤 About This Portfolio
-My name is **Syed Ali Murad Abbas**, and this repository serves as the definitive engineering journal for my transition into the cybersecurity sector. 
+My name is **Syed Ali Murad Abbas**. This repository documents my training as I build a career in cybersecurity and IT infrastructure.
 
-Rather than focusing solely on theoretical models, this portfolio stands as a practical testament to my hands-on configuration skills. Every directory represents fully validated labs developed through rigorous technical instruction at **Corvit Systems**, supplemented by advanced global security governance frameworks from **Columbia Engineering**, and core computer science security fundamentals from **Harvard University**.
+The hands-on labs come from instructor-led training at **Corvit Systems** (CCNA networking and Linux administration). The coursework tracks come from **Columbia University** (AI cybersecurity and governance) and **Harvard University** (CS50's Introduction to Cybersecurity).Tracks 01 and 02 contain hands-on labs. Tracks 03 and 04 are theory coursework.
 
 #### 🎯 Key Objectives
-*   **Infrastructure Mastery:** Architecting, routing, and securing local and enterprise subnetworks.
-*   **Defensive Alignment:** Building structural network baselines to effectively identify and mitigate systemic vulnerabilities.
-*   **Emerging Threat Governance:** Aligning enterprise infrastructure with modern risk management, compliance architectures, secure orchestration protocols (MCP, A2A), and OWASP validation ledgers.
-*   **Academic & Programmatic Foundations:** Evaluating risk profiles against usability trade-offs, defensive layers, and secure code implementation.
+*   **Networking:** Configure and secure routed and switched networks using routing, VLANs, ACLs, and NAT.
+*   **Linux Administration:** Manage users, storage, networking, and automation on Rocky Linux.
+*   **Security Fundamentals:** Understand accounts, cryptography, network and software threats, and privacy risks.
+*   **Governance:** Understand how frameworks such as NIST, OWASP, and ISO 42001 guide security and AI risk management.
 
 ---
 
 ### 🗺️ Portfolio Architecture & Modules
 
 #### 🌐 [Track 01: Network Engineering](./Network%20Engineering/)
-Focuses on core infrastructure routing, switching environments, and automated enterprise network security services.
+Focuses on routing, switching, and network security fundamentals, including ACLs, NAT, and port security.
 
 | Module / Category | Lab | Focus & Key Technologies |
 | :--- | :--- | :--- |
@@ -30,7 +30,7 @@ Focuses on core infrastructure routing, switching environments, and automated en
 | **🌐 Next-Generation Routing Architecture** | [Lab 19-21 + Test](./Network%20Engineering/) | IPv6 Transit Mappings, Huawei VRP CLI, Privilege Levels RBAC, Integrated Exams |
 
 #### 🐧 [Track 02: Linux & Systems Security](./Linux-Systems-Security/)
-Focuses on enterprise OS architecture, hypervisor-isolated environments, user access boundaries, and command-line forensics.
+Focuses on Linux system administration: file systems, users and permissions, storage, networking, and automation.
 
 | Module / Category | Lab | Focus & Key Technologies |
 | :--- | :--- | :--- |
@@ -40,15 +40,15 @@ Focuses on enterprise OS architecture, hypervisor-isolated environments, user ac
 | **🧰 System Operations & Administration** | [Lab 09-14](./Linux-Systems-Security/) | Kernel modules (`lsmod`, `modprobe`), `find` and `locate`, performance monitoring (`top`, `htop`, `sar`, `iostat`), network management (`nmcli`, SSH), package management (`rpm`, `yum`, `dnf`), shell scripting (variables, user input, `if` conditions, `for` loops) |
 
 #### 🤖 [Track 03: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)
-Strategic study notes, framework mappings, and case evaluations aligning enterprise network security with emerging artificial intelligence risk criteria.
+Study notes, framework mappings, and case evaluations on AI security risks and governance.
 
-| Resource Module / Case Study | Target Blueprint | Focus & Applied Frameworks |
+| Module / Category | Coursework | Key Concepts |
 | :--- | :--- | :--- |
 | **🧠 Algorithmic Attack Surfaces** | [Modules 1-4](./AI-Cybersecurity-Governance/) | Root Cause Analysis, Neural Network Threats, Agentic AI Risks, OWASP Top 10 |
 | **⚔️ Systemic Risk & Controls** | [Modules 5-6 + Project](./AI-Cybersecurity-Governance/) | IP Theft, Model Extraction, Financial Deepfakes, ISO 42001, Google SAIF |
 
 #### 🎓 [Track 04: Introduction to Cybersecurity — Harvard University (CS50)](./CS50-Cybersecurity/)
-Programmatic threat analysis, application layer parsing, and cryptographic implementations exploring the trade-offs between relative security risk and system usability.
+Coursework on securing accounts, data, systems, software, and privacy, including a final project analyzing a real-world breach.
 
 | Module / Category | Lab / Assignment | Focus & Key Technologies |
 | :--- | :--- | :--- |

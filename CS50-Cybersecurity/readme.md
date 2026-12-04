@@ -1,8 +1,8 @@
 # 🎓 Harvard CS50 Introduction to Cybersecurity Track
 
-This directory indexes my implementation files, conceptual summaries, and assignment tracking for Harvard University's CS50 Cybersecurity curriculum. The primary focus centers on exploring how to secure real-world systems while balancing adversarial risk against system usability.
+This directory indexes my conceptual summaries and assignment tracking for Harvard University's CS50 Cybersecurity curriculum. The primary focus centers on exploring how to secure real-world systems while balancing adversarial risk against system usability.
 
-## 🗂️ Lab Index & Module Manual
+## 🗂️ Module Index & Assignment Tracker
 
 ### 🔐 [Module 00: Securing Accounts](./00-accounts/) ✅ Completed
 *   **Directory Location:** `./00-accounts/`

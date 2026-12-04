@@ -6,7 +6,6 @@ This directory indexes my conceptual summaries and assignment tracking for Harva
 
 ### 🔐 [Module 00: Securing Accounts](./00-accounts/) ✅ Completed
 *   **Directory Location:** `./00-accounts/`
-*   **Reference Asset:** [Harvard CS50 Lecture 0 Video](https://youtu.be)
 *   **Completed Deliverables:**
     *   [README.md](./00-accounts/readme.md): Comprehensive security retrospective mapping AuthN/AuthZ boundaries, Dictionary and Brute-Force metrics, NIST standards, cellular infrastructure SIM exploits, social engineering dynamics, and platform controls (SSO, Passkeys, Vault architectures).
 

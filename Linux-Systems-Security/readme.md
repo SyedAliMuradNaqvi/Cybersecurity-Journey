@@ -1,8 +1,8 @@
 # 🐧 Linux & Systems Security Track
 
-Welcome to the Systems Security track of my engineering portfolio. This module documents my engineering knowledge regarding enterprise-grade Linux distributions, operating system security baselines, and access control models.
+Welcome to the Systems Security track of my engineering portfolio. This track documents my hands-on Linux administration labs on Rocky Linux, covering the command line, users and permissions, storage, networking, and scripting.
 
-To ensure strict network isolation and maintain a controlled threat blast radius, all systems in this track are deployed within segmented, host-only virtualized hypervisor topologies.
+To maintain network isolation, systems in this track are deployed in virtualized hypervisor topologies, primarily using host-only networks.
 
 ---
 
@@ -105,6 +105,7 @@ Establishes how the shell works and how to automate tasks with bash scripts.
 | Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
 | :--- | :--- | :--- | :--- |
 | **`Lab 14`** | [Shell Scripting](./14-shell-scripting/) | Shell architecture and shell types (`bash`, `sh`, `ksh`, `csh`), script structure (shebang, comments, commands, statements), script creation and execution (`nano`, `chmod a+x`, `./`), variables, user input (`read`) and output (`echo`), and control flow with `if`/`else` and `for` loops, validated through seven working scripts. | ✅ Deployed |
+
 ---
 
 ## 🛠️ Track Technical Toolkit

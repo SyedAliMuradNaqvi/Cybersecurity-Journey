@@ -44,7 +44,7 @@ Study notes, framework mappings, and case evaluations on AI security risks and g
 
 | Module / Category | Coursework | Key Concepts |
 | :--- | :--- | :--- |
-| **🧠 Algorithmic Attack Surfaces** | [Modules 1-4](./AI-Cybersecurity-Governance/) | Root Cause Analysis, Neural Network Threats, Agentic AI Risks, OWASP Top 10 |
+| **🧠 Algorithmic Attack Surfaces** | [Modules 1-4](./AI-Cybersecurity-Governance/) | Root Cause Analysis, Neural Network Threats, Agentic AI Risks, OWASP Agentic Top 10 |
 | **⚔️ Systemic Risk & Controls** | [Modules 5-6 + Project](./AI-Cybersecurity-Governance/) | IP Theft, Model Extraction, Financial Deepfakes, ISO 42001, Google SAIF |
 
 #### 🎓 [Track 04: Introduction to Cybersecurity — Harvard University (CS50)](./CS50-Cybersecurity/)
@@ -52,9 +52,9 @@ Coursework on securing accounts, data, systems, software, and privacy, including
 
 | Module / Category | Assignment | Focus & Key Technologies |
 | :--- | :--- | :--- |
-| **🔐 Accounts & Data Security** | [Modules 00-01](./CS50-Cybersecurity/) | Authentication Engineering, Brute-Force Math, MFA, Passkeys, NIST SP 800-63B, Hashing, Salting, Asymmetric Key Pairs (RSA), Ransomware Forensics ✅ |
-| **🖥️ Systems & Software Security** | [Modules 02-03](./CS50-Cybersecurity/) | Packet Inspection, HTTP vs. HTTPS, TLS Certificates, Session Hijacking, VPN, Firewalls, Defense-In-Depth, XSS, CSRF, SQL Injection (SQLi), Buffer Overflows, Parameterized Queries ✅ |
-| **🍪 Privacy & Capstone Report** | [Module 04 + Final Project](./CS50-Cybersecurity/) | Cookie Auditing, Fingerprinting, DoH/DoT Encrypted DNS, Tor Onion Routing, Chick-fil-A Credential Stuffing Incident Analysis (June 2026) ✅ |
+| **🔐 Accounts & Data Security** | [Modules 00-01](./CS50-Cybersecurity/) | Authentication Engineering, Brute-Force Math, MFA, Passkeys, NIST SP 800-63B, Hashing, Salting, Asymmetric Key Pairs (RSA), Ransomware ✅ |
+| **🖥️ Systems & Software Security** | [Modules 02-03](./CS50-Cybersecurity/) | Packet Sniffing, HTTP vs. HTTPS, TLS Certificates, Session Hijacking, VPN, Firewalls, Defense-In-Depth, XSS, CSRF, SQL Injection (SQLi), Buffer Overflows, Parameterized Queries ✅ |
+| **🍪 Privacy & Capstone Report** | [Module 04 + Final Project](./CS50-Cybersecurity/) | Cookies and Tracking, Fingerprinting, DoH/DoT Encrypted DNS, Tor Onion Routing, Chick-fil-A Credential Stuffing Incident Analysis (June 2026) ✅ |
 
 ---
 

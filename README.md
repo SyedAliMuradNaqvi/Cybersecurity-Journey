@@ -27,7 +27,7 @@ Focuses on routing, switching, and network security fundamentals, including ACLs
 | **🛠️ Core Routing & Infrastructure Fundamentals** | [Lab 01-08](./Network%20Engineering/) | Static & Dynamic Routing (OSPF, RIP), WLAN Architecture, DHCP |
 | **🛡️ Network Layer Firewalls & Perimeter Security** | [Lab 09-11](./Network%20Engineering/) | Standard & Extended ACLs, Static/Dynamic NAT, PAT, HSRP Redundancy |
 | **🔌 Layer-2 Switching Security & Loop Optimization** | [Lab 12-18](./Network%20Engineering/) | VLAN, RSTP Tuning, Inter-VLAN SVI, Port Security Hardening, VTP, LACP |
-| **🌐 IPv6, Huawei & Access Control** | [Lab 19-21 + Test](./Network%20Engineering/) | IPv6 Transit Mappings, Huawei VRP CLI, Privilege Levels RBAC, Integrated Exams |
+| **🌐 IPv6, Huawei & Access Control** | [Lab 19-21 + Test](./Network%20Engineering/) | IPv6 Static Routing, Huawei VRP CLI, Privilege Levels RBAC, CCNA Mid-Term Practical Exam |
 
 #### 🐧 [Track 02: Linux & Systems Security](./Linux-Systems-Security/)
 Focuses on Linux system administration: file systems, users and permissions, storage, networking, and automation.

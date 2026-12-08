@@ -37,7 +37,7 @@ Focuses on Linux system administration: file systems, users and permissions, sto
 | **🛠️ Core System Architecture & Command Line** | [Lab 01-02](./Linux-Systems-Security/) | Rocky Linux deployment, hypervisor-isolated sandboxing (`VMnet1`), filesystem hierarchy, navigation and file management, text editing (`vi`), content inspection and pattern matching (`cat`, `grep`, `wc`), redirection, pipes, and logical operators (`&&`, `\|\|`) |
 | **🔐 Access Control, Backup & Automation** | [Lab 03-05](./Linux-Systems-Security/) | User and group management, UID ranges, account expiry (`chage`, `nologin`), Least Privilege with `chmod` and ACLs (`setfacl`), 3-2-1 backup strategy, `tar` with bzip2 and gzip compression, cron scheduling |
 | **💽 Storage & Memory Management** | [Lab 06-08](./Linux-Systems-Security/) | Partitioning (`fdisk`, `lsblk`), `ext4` and `xfs` file systems, persistent mounts (`/etc/fstab`), LVM (`lvextend`, `vgextend`, `xfs_growfs`), swap space (`mkswap`, `swapon`) |
-| **🧰 System Operations & Administration** | [Lab 09-14](./Linux-Systems-Security/) | Kernel modules (`lsmod`, `modprobe`), `find` and `locate`, performance monitoring (`top`, `htop`, `sar`, `iostat`), network management (`nmcli`, SSH), package management (`rpm`, `yum`, `dnf`), shell scripting (variables, user input, `if` conditions, `for` loops) |
+| **🧰 System Operations & Administration** | Labs 09-16](./Linux-Systems-Security/) | Kernel modules (`lsmod`, `modprobe`), `find` and `locate`, performance monitoring (`top`, `htop`, `sar`, `iostat`), network management (`nmcli`, SSH), package management (`rpm`, `yum`, `dnf`), shell scripting (variables, user input, `if` conditions, `for` loops), host security with firewalld and SELinux, Docker containers. |
 
 #### 🤖 [Track 03: AI Cybersecurity & Governance — Columbia University](./AI-Cybersecurity-Governance/)
 Study notes, framework mappings, and case evaluations on AI security risks and governance.
@@ -60,7 +60,7 @@ Coursework on securing accounts, data, systems, software, and privacy, including
 
 ### 💻 Primary Technical Toolkit
 *   **Networking:** Cisco Packet Tracer, Huawei eNSP, OSPF and RIP routing, VLANs and 802.1Q trunking, ACLs, NAT/PAT, RSTP, HSRP, EtherChannel, IPv6, port security.
-*   **Linux & Systems Administration:** Rocky Linux, VMware Workstation Pro, user and permission management (including ACLs), disk and LVM management, cron scheduling, backup and compression, performance and network monitoring, package management, shell scripting.
+*   **Linux & Systems Administration:** Rocky Linux, VMware Workstation Pro, user and permission management (including ACLs), disk and LVM management, cron scheduling, backup and compression, performance and network monitoring, package management, shell scripting., firewall and SELinux host security, Docker containers
 *   **Command Line & Tools:** Cisco IOS CLI, Huawei VRP CLI, Linux command line, Bash scripting.
 *   **Security Knowledge (Coursework):** Authentication and MFA, cryptography (hashing, salting, public-key encryption), TLS/HTTPS, firewalls and VPNs, web application vulnerabilities (XSS, CSRF, SQL injection), privacy risks, and frameworks including NIST SP 800-63B, OWASP, ISO 42001, Google SAIF, CIA Triad, Defense-in-Depth, and AI risk governance (agentic AI, MCP, A2A).
 

@@ -113,6 +113,13 @@ Establishes host-based network filtering and mandatory access control.
 | :--- | :--- | :--- | :--- |
 | **`Lab 15`** | [Linux Host Security: Firewall & SELinux](./15-firewall-selinux/) | The move from `iptables` to `firewalld`, zones and default services, firewall service management (`systemctl`), permanent service and port rules (`firewall-cmd`), listening port checks (`netstat -atnp`), SELinux modes (enforcing, permissive, disabled), mode changes through the configuration file and `setenforce`, and SELinux booleans (`getsebool`, `setsebool -P`), validated through live rule and mode changes. | ✅ Deployed |
 
+### 🐳 Docker Containers
+Establishes container concepts and running containers with Docker.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 16`** | [Docker Containers](./16-docker-containers/) | Container concepts and benefits, containers compared with virtual machines, Docker and its container lifecycle, Docker installation through the Docker repository (`dnf config-manager`, `dnf install`), Docker service management (`systemctl`), and running a first container (`docker run`, `docker ps -a`), validated through the `hello-world` container. | ✅ Deployed |
+
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -130,3 +137,4 @@ Establishes host-based network filtering and mandatory access control.
 *   **Package Management:** `rpm -q`, `rpm -i`, `rpm -e`, `yum download`, `yum install`, `dnf install`
 *   **Shell Scripting:** `bash`, shebang, `echo`, `read`, variables, `if`/`else`, `for`, `chmod a+x`
 *   **Host Security:** `firewalld`, `firewall-cmd`, `netstat`, `sestatus`, `getenforce`, `setenforce`, `getsebool`, `setsebool`
+*   **Docker Containers:** `dnf config-manager`, `docker --version`, `docker run`, `docker ps -a`, `systemctl` for the Docker service

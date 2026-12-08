@@ -106,6 +106,13 @@ Establishes how the shell works and how to automate tasks with bash scripts.
 | :--- | :--- | :--- | :--- |
 | **`Lab 14`** | [Shell Scripting](./14-shell-scripting/) | Shell architecture and shell types (`bash`, `sh`, `ksh`, `csh`), script structure (shebang, comments, commands, statements), script creation and execution (`nano`, `chmod a+x`, `./`), variables, user input (`read`) and output (`echo`), and control flow with `if`/`else` and `for` loops, validated through seven working scripts. | ✅ Deployed |
 
+### 🔥 Linux Host Security
+Establishes host-based network filtering and mandatory access control.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 15`** | [Linux Host Security: Firewall & SELinux](./15-firewall-selinux/) | The move from `iptables` to `firewalld`, zones and default services, firewall service management (`systemctl`), permanent service and port rules (`firewall-cmd`), listening port checks (`netstat -atnp`), SELinux modes (enforcing, permissive, disabled), mode changes through the configuration file and `setenforce`, and SELinux booleans (`getsebool`, `setsebool -P`), validated through live rule and mode changes. | ✅ Deployed |
+
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -122,3 +129,4 @@ Establishes how the shell works and how to automate tasks with bash scripts.
 *   **Network Management:** `ip a`, `ifconfig`, `nmcli`, `ping`, `ssh`, `sshd`
 *   **Package Management:** `rpm -q`, `rpm -i`, `rpm -e`, `yum download`, `yum install`, `dnf install`
 *   **Shell Scripting:** `bash`, shebang, `echo`, `read`, variables, `if`/`else`, `for`, `chmod a+x`
+*   **Host Security:** `firewalld`, `firewall-cmd`, `netstat`, `sestatus`, `getenforce`, `setenforce`, `getsebool`, `setsebool`

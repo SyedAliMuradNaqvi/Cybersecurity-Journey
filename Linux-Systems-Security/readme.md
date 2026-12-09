@@ -120,6 +120,13 @@ Establishes container concepts and running containers with Docker.
 | :--- | :--- | :--- | :--- |
 | **`Lab 16`** | [Docker Containers](./16-docker-containers/) | Container concepts and benefits, containers compared with virtual machines, Docker and its container lifecycle, Docker installation through the Docker repository (`dnf config-manager`, `dnf install`), Docker service management (`systemctl`), and running a first container (`docker run`, `docker ps -a`), validated through the `hello-world` container. | ✅ Deployed |
 
+### 👑 Sudo Access
+Establishes controlled administrative access for standard users.
+
+| Lab Code | Laboratory Exercise | Focus & Core Technical Tenants | Status |
+| :--- | :--- | :--- | :--- |
+| **`Lab 17`** | [Sudo Access](./17-sudo-access/) | Granting `sudo` through the `wheel` group and the sudoers file, safe editing with `visudo`, sudoers rule syntax, `sudo` with and without a password (`NOPASSWD`, `sudo -k`), limiting a user to a specific command, and auditing `sudo` use in `/var/log/secure`, validated through allowed and refused commands. | ✅ Deployed |
+
 ---
 
 ## 🛠️ Track Technical Toolkit
@@ -138,3 +145,4 @@ Establishes container concepts and running containers with Docker.
 *   **Shell Scripting:** `bash`, shebang, `echo`, `read`, variables, `if`/`else`, `for`, `chmod a+x`
 *   **Host Security:** `firewalld`, `firewall-cmd`, `netstat`, `sestatus`, `getenforce`, `setenforce`, `getsebool`, `setsebool`
 *   **Docker Containers:** `dnf config-manager`, `docker --version`, `docker run`, `docker ps -a`, `systemctl` for the Docker service
+*   **Sudo Access:** `sudo`, `sudo -k`, `visudo`, `/etc/sudoers`, `wheel` group, `/var/log/secure`
